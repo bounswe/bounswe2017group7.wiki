@@ -1,5 +1,7 @@
 Hello! I am Irmak and I am the communicator of this group. I hope you like what we have in this repository. :)
 
+![picture](https://pbs.twimg.com/profile_images/809349157014110208/vojYHCPj.jpg)
+
 **Some personal info**
 
   This is my 7th semester in Bogazici University. I am studying computer engineering here and I am really excited about pretty much everything related to computer science. I have fallen in love with algorithms and data structures while I was in high school, and found myself preparing for the computer science olympiads of Tubitak. I attended some camps, met amazing people and decided that this was what I wanted in life as a profession.
