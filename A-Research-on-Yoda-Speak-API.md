@@ -2,7 +2,7 @@
 ***
 ## What is an API?
 
-[Çağdaş]
+To be able to comprehend the Yoda Speak API, one needs to know what an API stands for. API is the abbreviation for Application Programming Interface. “API is a precise specification written by providers of a service that programmers must follow when using that service,” Kevin Stanton says. “It describes what functionality is available, how it must be used and what formats it will accept as input or return as output.”<sup>1</sup> More proper definition for it would be that “API is a set of clearly defined methods of communication between various software components.”<sup>2</sup> This means that when programs need to communicate with each other, APIs let them do so. In other words, APIs allow you to write applications that use other applications.
 
 ## Some Widely Known API Examples
 
@@ -41,4 +41,6 @@
 [TBA]
 
 ### References:
+<sup>1 http://sproutsocial.com/insights/what-is-an-api/ </sup>    
+<sup>2 https://en.wikipedia.org/wiki/Application_programming_interface </sup>
 
