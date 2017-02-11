@@ -10,7 +10,7 @@ We are 10 computer engineering students. Meet the team!
 * Akın Arpacıoğlu
 * Ali Göksu Özkan
 * Çağdaş Tombul
-* Ebru Zorlu
+* [Ebru Zorlu](https://github.com/bounswe/bounswe2017group7/wiki/Ebru-Zorlu)
 * Fatih Kiriş
 * [Irmak Kavasoğlu](https://github.com/bounswe/bounswe2017group7/wiki/Irmak-Kavaso%C4%9Flu)
 * Melih Mutlu
