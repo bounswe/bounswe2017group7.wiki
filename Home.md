@@ -9,7 +9,7 @@ We are 10 computer engineering students. Meet the team!
 * [Ahmet Cihat Toplutaş](https://github.com/bounswe/bounswe2017group7/wiki/Ahmet-Cihat-Topluta%C5%9F)
 * Akın Arpacıoğlu
 * Ali Göksu Özkan
-* Çağdaş Tombul
+* [Çağdaş Tombul](https://github.com/bounswe/bounswe2017group7/wiki/%C3%87a%C4%9Fda%C5%9F-Tombul)
 * [Ebru Zorlu](https://github.com/bounswe/bounswe2017group7/wiki/Ebru-Zorlu)
 * Fatih Kiriş
 * [Irmak Kavasoğlu](https://github.com/bounswe/bounswe2017group7/wiki/Irmak-Kavaso%C4%9Flu)
