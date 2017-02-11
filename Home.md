@@ -1,6 +1,7 @@
 # Welcome to the bounswe2017group7 wiki!
 
-Here you can find useful information about us and our teamwork.
+Here you can find useful information about us and our teamwork.  
+***
 
 ## Who are we?
 We are 10 computer engineering students. Meet the team!
@@ -14,4 +15,8 @@ We are 10 computer engineering students. Meet the team!
 * [Irmak Kavasoğlu](https://github.com/bounswe/bounswe2017group7/wiki/Irmak-Kavaso%C4%9Flu)
 * Melih Mutlu
 * Seçkin Tayfun
-* Salih Sevgican
+* Salih Sevgican  
+
+***  
+## Meeting Notes  
+* [09 Feb 2017](https://github.com/bounswe/bounswe2017group7/wiki/Meeting-Note:-09-Feb-2017)  
