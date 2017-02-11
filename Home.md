@@ -1,1 +1,17 @@
-Welcome to the bounswe2017group7 wiki!
+# Welcome to the bounswe2017group7 wiki!
+
+Here you can find useful information about us and our teamwork.
+
+## Who are we?
+We are 10 computer engineering students. Meet the team!
+
+* [Ahmet Cihat Toplutaş](https://github.com/bounswe/bounswe2017group7/wiki/Ahmet-Cihat-Topluta%C5%9F)
+* Akın Arpacıoğlu
+* Ali Göksu Özkan
+* Çağdaş Tombul
+* Ebru Zorlu
+* Fatih Kiriş
+* Irmak Kavasoğlu
+* Melih Mutlu
+* Seçkin Tayfun
+* Salih Sevgican
