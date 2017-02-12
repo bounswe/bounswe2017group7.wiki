@@ -22,23 +22,23 @@ To be able to comprehend the Yoda Speak API, one needs to know what an API stand
 
 ## What is Yoda Speak API?
 
-[TBA]
+[Ali Goksu]
 
 ## Some Cases to Avoid
 
-[TBA]
+[Salih]
 
 ## Where Can We Use Yoda Speak API?
 
-[TBA]
+[Seckin]
 
 ## What Do People Think About Yoda Speak API?
 
-[TBA]
+[Akin]
 
 ## What Do We Think About This API?
 
-[TBA]
+[Irmak]
 
 ### References:
 <sup>1 http://sproutsocial.com/insights/what-is-an-api/ </sup>    
