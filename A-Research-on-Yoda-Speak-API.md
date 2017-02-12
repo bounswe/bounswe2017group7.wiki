@@ -14,7 +14,7 @@ To be able to comprehend the Yoda Speak API, one needs to know what an API stand
 
 ## Yoda Speaks in a Different Syntax
 
-[Ahmet Cihat]
+As it’s known from the series, Yoda speaks in a very strange order. The first conversation between Luke and Yoda says it all. When Luke says “I’m looking for someone,” Yoda replies “Looking? Found someone, you have, I would say?” Most-spoken languages in the world are constructed in the same manner: subject, verb and object. But Yoda forms his sentences in a very unusual way: object, subject and verb. Some examples would be “Much to learn, you still have.” or “Lost a planet, Master Obi-Wan has.” Sometimes Yoda also speaks in regular order. This odd-mix makes him kind of unpredictable and more alien-like.
 
 ## Some Examples
 
