@@ -22,7 +22,7 @@ As it’s known from the series, Yoda speaks in a very strange order. The first 
 
 ## What is Yoda Speak API?
 
-[Ali Goksu]
+Yoda talks a little different language than formal English. So, Yoda Speak API helps to converting from formal English to Yodish. The service accepts user-submitted text and returns a translation. Output text rephrases jokes, email text, song lyrics, etc. API methods support submission of a text string or passage and return a translated version.
 
 ## Some Cases to Avoid
 
@@ -43,4 +43,3 @@ As it’s known from the series, Yoda speaks in a very strange order. The first 
 ### References:
 <sup>1 http://sproutsocial.com/insights/what-is-an-api/ </sup>    
 <sup>2 https://en.wikipedia.org/wiki/Application_programming_interface </sup>
-
