@@ -22,7 +22,13 @@ As it’s known from the series, Yoda speaks in a very strange order. The first 
 
 ## What is Yoda Speak API?
 
-Yoda talks a little different language than formal English. So, Yoda Speak API helps to converting from formal English to Yodish. The service accepts user-submitted text and returns a translation. Output text rephrases jokes, email text, song lyrics, etc. API methods support submission of a text string or passage and return a translated version.
+Yoda talks a little different language than formal English. So, Yoda Speak API helps to converting from formal English to Yodish. The service accepts user-submitted text and returns a translation. Output text rephrases jokes, email text, song lyrics, etc. API methods support submission of a text string or passage and return a translated version. This is the link where you can find the Yoda API, [https://market.mashape.com/ismaelc/yoda-speak](https://market.mashape.com/ismaelc/yoda-speak). This is the code snippet that includes necessary http request in Java language:
+
+// These code snippets use an open-source library. http://unirest.io/java
+HttpResponse<String> response = Unirest.get("https://yoda.p.mashape.com/yoda?sentence=You+will+learn+how+to+speak+like+me+someday.++Oh+wait.")
+.header("X-Mashape-Key", "<required>")
+.header("Accept", "text/plain")
+.asString();
 
 ## Some Cases to Avoid
 
@@ -43,3 +49,4 @@ Yoda talks a little different language than formal English. So, Yoda Speak API h
 ### References:
 <sup>1 http://sproutsocial.com/insights/what-is-an-api/ </sup>    
 <sup>2 https://en.wikipedia.org/wiki/Application_programming_interface </sup>
+<sup>3 https://market.mashape.com/ismaelc/yoda-speak </sup>
