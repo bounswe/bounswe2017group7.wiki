@@ -71,7 +71,8 @@ At first, proper punctuation is very important(commas, apostrophes etc.) in orde
 
 ## What Do People Think About Yoda Speak API?
 
-	On the internet, people seem to like this Yoda Speak Api very much. Surely, the vast majority of them are Star Wars fans. Most of the feedbacks are fun. According to the users of Quora, Yoda Speak API is one of the coolest API’s and here are some tweets about this:
+On the internet, people seem to like this Yoda Speak Api very much. Surely, the vast majority of them are Star Wars fans. Most of the feedbacks are fun. According to the users of Quora, Yoda Speak API is one of the coolest API’s and here are some tweets about this:
+
 * Piers Batchelor  @piersbatch
 Try this, you must
 * Rouge Noir T  @Jules_Clarke
