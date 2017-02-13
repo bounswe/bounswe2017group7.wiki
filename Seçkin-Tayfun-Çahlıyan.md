@@ -8,4 +8,5 @@ In addition, I like watching movies and criticizing them. Also, I try to taste d
 Information:
 
 E-mail: seckintayfun_caglayan@hotmail.com
+
 Phone: +90 545 568 6363
