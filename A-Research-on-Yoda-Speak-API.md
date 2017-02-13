@@ -31,9 +31,10 @@ HttpResponse<String> response = Unirest.get("https://yoda.p.mashape.com/yoda?sen
 .header("Accept", "text/plain")
 .asString();
 
-## Some Cases to Avoid
+## Some Cases to Avoid (or to Pay Attention)
 
-[Salih]
+Using single word sentences doesn’t give any result because there is nothing to change in the structure of sentences. However, long sentences might result to total garbage so there are some cases to pay much attention or to avoid using them.
+At first, proper punctuation is very important(commas, apostrophes etc.) in order for this API to work. Second point is English grammar, API cannot process the sentence unless it is written with proper grammar. Another point is the rule of dividing the sentence into the clauses, user should use commas after using conjunctions. The last thing that needs to be avoided is parentheses, the API most likely doesn’t work properly with a sentence which contains parentheses. 
 
 ## Where Can We Use Yoda Speak API?
 
