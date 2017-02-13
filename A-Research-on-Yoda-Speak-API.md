@@ -51,14 +51,14 @@ First we tried "This is an example for the assignment".
 
 ## What is Yoda Speak API?
 
-Yoda talks a little different language than formal English. So, Yoda Speak API helps to converting from formal English to Yodish. The service accepts user-submitted text and returns a translation. Output text rephrases jokes, email text, song lyrics, etc. API methods support submission of a text string or passage and return a translated version. This is the link where you can find the Yoda API, [https://market.mashape.com/ismaelc/yoda-speak](https://market.mashape.com/ismaelc/yoda-speak). This is the code snippet that includes necessary http request in Java language:
+Yoda talks a little different language than formal English. So, Yoda Speak API helps to converting from formal English to Yodish. The service accepts user-submitted text and returns a translation. Output text rephrases jokes, email text, song lyrics, etc. API methods support submission of a text string or passage and return a translated version. This is the link where you can find the Yoda API, [https://market.mashape.com/ismaelc/yoda-speak](https://market.mashape.com/ismaelc/yoda-speak). Here you can see a code snippet that includes necessary http request in Java language:
 
-// These code snippets use an open-source library. http://unirest.io/java
+`// These code snippets use an open-source library. http://unirest.io/java`
 
-HttpResponse<String> response = Unirest.get("https://yoda.p.mashape.com/yoda?sentence=You+will+learn+how+to+speak+like+me+someday.++Oh+wait.")
-.header("X-Mashape-Key", "<required>")
-.header("Accept", "text/plain")
-.asString();
+`HttpResponse<String> response = Unirest.get("https://yoda.p.mashape.com/yoda?sentence=You+will+learn+how+to+speak+like+me+someday.++Oh+wait.")`
+`.header("X-Mashape-Key", "<required>")`
+`.header("Accept", "text/plain")`
+`.asString();`
 
 ## Some Cases to Avoid (or to Pay Attention)
 
@@ -67,9 +67,7 @@ At first, proper punctuation is very important(commas, apostrophes etc.) in orde
 
 ## Where Can We Use Yoda Speak API?
 
-We can use Yoda Speak API to convert our sentences to YODA SPEAK. This is useful for any user especially Star Wars fans who want to translate their sentences in order to talk like YODA!
-
-Yoda Speak can accept anything such as jokes, song lyrics, etc. If you brave enough...
+We can use Yoda Speak API to convert any sentence to YODA SPEAK. This includes anything such as jokes, song lyrics, etc. Wouldn't it be nice to have a personal assistant that speaks Yodish? We could choose one of the existing personal assistants like Siri or Cortana, convert their responses using this API and we could have Yoda as our personal assistant! "Set an alarm at 8:30 AM, I have."
 
 ## What Do People Think About Yoda Speak API?
 
@@ -88,14 +86,14 @@ To express yourself like Master Yoda excellent tool for learning how.
 
 ## What Do We Think About This API?
 
-[Irmak]
-
+We think that this API is working better than expected, considering it is just the beta version. It is simple, just takes a string and returns the converted one, so everybody could easily use it. It targets a huge fanbase, and it has a huge potential usage area (it can be used in any app or website that has text content in it). The feedback it got is extremely positive, people are happy with this work. So are we.
+ 
 ### References:
 <sup>1 http://sproutsocial.com/insights/what-is-an-api/ </sup>    
 <sup>2 https://en.wikipedia.org/wiki/Application_programming_interface </sup>
 <sup>3 https://market.mashape.com/ismaelc/yoda-speak </sup><br>
-<sup>4 https://webdam.com/blog/top-10-web-apis_bridging-todays-technology/</sup>
-<sup>5 https://www.quora.com/What-are-the-coolest-free-APIs-as-of-January-2015/answer/Benjo-Libor </sup> 
-<sup>6 https://twitter.com/ViolaSupernova/status/745632465847521280 </sup> 
-<sup>7 https://twitter.com/piersbatch/status/807184905402810368 </sup> 
-<sup>8 https://twitter.com/Jules_Clarke/status/809767638054346752 </sup> 
+<sup>4 https://webdam.com/blog/top-10-web-apis_bridging-todays-technology/</sup><br>
+<sup>5 https://www.quora.com/What-are-the-coolest-free-APIs-as-of-January-2015/answer/Benjo-Libor </sup><br> 
+<sup>6 https://twitter.com/ViolaSupernova/status/745632465847521280 </sup><br>
+<sup>7 https://twitter.com/piersbatch/status/807184905402810368 </sup><br>
+<sup>8 https://twitter.com/Jules_Clarke/status/809767638054346752 </sup><br>
