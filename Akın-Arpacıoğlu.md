@@ -6,5 +6,6 @@ Hi, I'm Akın Arpacıoğlu. I study in Boğaziçi University and this is my 8th 
 ## **Contact**
 
 **E-mail:** akinarpacioglu@gmail.com
+
 **Phone:** +90 555 604 1844
 
