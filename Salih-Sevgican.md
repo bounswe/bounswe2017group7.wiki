@@ -6,7 +6,7 @@ I'm into computer games, and I'd like to channel myself into game developing in 
 At last, I'm passionate about cars, If you ever want to talk about cars you can contact me with the information at below:
 
 ##Contact Info
-E-mail: sevgicansalih@gmail.com
-Facebook: facebook.com/salihsevgican
-Tel: +90 507 661 4242
+*E-mail: sevgicansalih@gmail.com
+*Facebook: facebook.com/salihsevgican
+*Tel: +90 507 661 4242
   
