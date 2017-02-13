@@ -4,10 +4,25 @@
 
 To be able to comprehend the Yoda Speak API, one needs to know what an API stands for. API is the abbreviation for Application Programming Interface. “API is a precise specification written by providers of a service that programmers must follow when using that service,” Kevin Stanton says. “It describes what functionality is available, how it must be used and what formats it will accept as input or return as output.”<sup>1</sup> More proper definition for it would be that “API is a set of clearly defined methods of communication between various software components.”<sup>2</sup> This means that when programs need to communicate with each other, APIs let them do so. In other words, APIs allow you to write applications that use other applications.
 
+<br>
 ## Some Widely Known API Examples
 
-[Fatih]
+### 1. Google API
+In the past decade, Google has moved far beyond mere search to maps, social networking, email, and more.
 
+### 2. Facebook API
+With the Facebook API, programmers can integrate a more personalized social experience on their own websites, including the ability to “Like” and share pages.
+
+### 3. Amazon API
+You can store your files in Amazon’s data center and manage access using the Amazon API, which has both a REST and SOAP interface.
+
+### 4. YouTube API
+YouTube provides both a YouTube Data API and a YouTube Player API, allowing programmers great flexibility and control over YouTube’s functionality and content.
+
+### 5. Dropbox API
+the Dropbox API grants access to Dropbox data from other business applications for easy revisions, file sharing, search, even restoration of previous file versions. 
+
+<br>
 ## Who is Yoda?
 
 <img src="https://www.sideshowtoy.com/photo_400302_thumb.jpg" alt="Yoda"  width="350px" height="350px" /><p>
