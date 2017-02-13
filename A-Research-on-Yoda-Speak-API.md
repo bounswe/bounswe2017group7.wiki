@@ -20,7 +20,7 @@ You can store your files in Amazon’s data center and manage access using the A
 YouTube provides both a YouTube Data API and a YouTube Player API, allowing programmers great flexibility and control over YouTube’s functionality and content.
 
 ### 5. Dropbox API
-the Dropbox API grants access to Dropbox data from other business applications for easy revisions, file sharing, search, even restoration of previous file versions. <a href="#four"><sup>4</sup></a>
+the Dropbox API grants access to Dropbox data from other business applications for easy revisions, file sharing, search, even restoration of previous file versions. <sup>4</sup>
 
 <br>
 ## Who is Yoda?
@@ -81,4 +81,4 @@ At first, proper punctuation is very important(commas, apostrophes etc.) in orde
 <sup>1 http://sproutsocial.com/insights/what-is-an-api/ </sup>    
 <sup>2 https://en.wikipedia.org/wiki/Application_programming_interface </sup>
 <sup>3 https://market.mashape.com/ismaelc/yoda-speak </sup><br>
-<sup><span id="four">4 https://webdam.com/blog/top-10-web-apis_bridging-todays-technology/</span></sup>
+<sup>4 https://webdam.com/blog/top-10-web-apis_bridging-todays-technology/</sup>
