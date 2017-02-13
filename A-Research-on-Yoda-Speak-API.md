@@ -23,7 +23,16 @@ As it’s known from the series, Yoda speaks in a very strange order. The first 
 
 ## Some Examples
 
-[Melih]
+You've already seen the examples of Yoda's syntax from the series. This API allows users to convert any sentence into Yoda's syntax. Yoda Speak API uses the service that is provided by [The Yoda-Speak Generator](http://www.yodaspeak.co.uk/index.php). This generator is free and open to use by users and developers.
+
+Here some examples created by using The Yoda-Speak Generator:
+First we tried "This is an example for the assignment".
+
+> An example for the assignment, this is.  
+
+"We may hope that machines will eventually compete with men in all purely intellectual fields."
+
+> Eventually compete with men in all purely intellectual fields, we may hope that machines will. 
 
 ## What is Yoda Speak API?
 
