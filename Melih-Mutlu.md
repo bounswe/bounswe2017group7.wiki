@@ -1,4 +1,4 @@
-Hi! I'm Melih, junior student in Computer Engineering
+Hi! I'm Melih, junior student in Computer Engineering.
 
 **Contact**
 * m.melihmutlu@gmail.com
