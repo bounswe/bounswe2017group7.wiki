@@ -10,7 +10,12 @@ To be able to comprehend the Yoda Speak API, one needs to know what an API stand
 
 ## Who is Yoda?
 
-[Ebru]
+<img src="https://www.sideshowtoy.com/photo_400302_thumb.jpg" alt="Yoda"  width="350px" height="350px" /><p>
+Yoda is a fictional character in the Star Wars universe. Yoda is nine hundred years old and he trained Jedi for over 800 years. Yoda has green skinned with sharp ears. He is small in size but wise and the most powerful master of the Jedi. Also, within the films, he is stronger than most of the Jedi in his connection with the Force.
+ He says philosophical statements by using inverted sentences in object-subject-verb word order. For example;
+"Death is a natural part of life. Rejoice for those around you who transform into the Force. Mourn them do not. Miss them do not. Attachment leads to jealously. The shadow of greed, that is. "
+
+
 
 ## Yoda Speaks in a Different Syntax
 
