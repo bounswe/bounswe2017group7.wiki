@@ -67,7 +67,9 @@ At first, proper punctuation is very important(commas, apostrophes etc.) in orde
 
 ## Where Can We Use Yoda Speak API?
 
-[Seckin]
+We can use Yoda Speak API to convert our sentences to YODA SPEAK. This is useful for any user especially Star Wars fans who want to translate their sentences in order to talk like YODA!
+
+Yoda Speak can accept anything such as jokes, song lyrics, etc. If you brave enough...
 
 ## What Do People Think About Yoda Speak API?
 
