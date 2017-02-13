@@ -15,7 +15,7 @@ We are 10 computer engineering students. Meet the team!
 * [Irmak Kavasoğlu](https://github.com/bounswe/bounswe2017group7/wiki/Irmak-Kavaso%C4%9Flu)
 * Melih Mutlu
 * Seçkin Tayfun
-* Salih Sevgican  
+* [Salih Sevgican] (https://github.com/bounswe/bounswe2017group7/wiki/Salih-Sevgican) 
 
 ***  
 ## Meeting Notes  
