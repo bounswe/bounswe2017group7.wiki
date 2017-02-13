@@ -90,7 +90,7 @@ We think that this API is working better than expected, considering it is just t
  
 ### References:
 <sup>1 http://sproutsocial.com/insights/what-is-an-api/ </sup>    
-<sup>2 https://en.wikipedia.org/wiki/Application_programming_interface </sup>
+<sup>2 https://en.wikipedia.org/wiki/Application_programming_interface </sup>    
 <sup>3 https://market.mashape.com/ismaelc/yoda-speak </sup><br>
 <sup>4 https://webdam.com/blog/top-10-web-apis_bridging-todays-technology/</sup><br>
 <sup>5 https://www.quora.com/What-are-the-coolest-free-APIs-as-of-January-2015/answer/Benjo-Libor </sup><br> 
