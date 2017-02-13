@@ -71,7 +71,14 @@ At first, proper punctuation is very important(commas, apostrophes etc.) in orde
 
 ## What Do People Think About Yoda Speak API?
 
-[Akin]
+	On the internet, people seem to like this Yoda Speak Api very much. Surely, the vast majority of them are Star Wars fans. Most of the feedbacks are fun. According to the users of Quora, Yoda Speak API is one of the coolest API’s and here are some tweets about this:
+* Piers Batchelor  @piersbatch
+Try this, you must
+* Rouge Noir T  @Jules_Clarke
+And that old favourite , Yoda Speech Generator too
+* Viola Supernova  ‏@ViolaSupernova 
+To express yourself like Master Yoda excellent tool for learning how.
+
 
 ## What Do We Think About This API?
 
@@ -82,3 +89,7 @@ At first, proper punctuation is very important(commas, apostrophes etc.) in orde
 <sup>2 https://en.wikipedia.org/wiki/Application_programming_interface </sup>
 <sup>3 https://market.mashape.com/ismaelc/yoda-speak </sup><br>
 <sup>4 https://webdam.com/blog/top-10-web-apis_bridging-todays-technology/</sup>
+<sup>5 https://www.quora.com/What-are-the-coolest-free-APIs-as-of-January-2015/answer/Benjo-Libor </sup> 
+<sup>6 https://twitter.com/ViolaSupernova/status/745632465847521280 </sup> 
+<sup>7 https://twitter.com/piersbatch/status/807184905402810368 </sup> 
+<sup>8 https://twitter.com/Jules_Clarke/status/809767638054346752 </sup> 
