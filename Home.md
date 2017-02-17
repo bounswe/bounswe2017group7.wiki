@@ -20,3 +20,4 @@ We are 10 computer engineering students. Meet the team!
 ***  
 ## Meeting Notes  
 * [09 Feb 2017](https://github.com/bounswe/bounswe2017group7/wiki/Meeting-Note:-09-Feb-2017)  
+* [17 Feb 2017](https://github.com/bounswe/bounswe2017group7/wiki/Meeting-Note:-17-Feb-2017)
