@@ -1,41 +1,43 @@
 *Note: This page is a draft. Will be updated.*
 
-##1. Functional Requirements 
-	1. System Requirements
-		1. It shall use Telegram Chatbot API
-		1. It shall use Google Books API and/or Goodreads API  
-		1. It shall have a use profile structure.  
-			1. Guests shall be able to search for books and read feedback. 
-			1. Logged in users shall be able to comment and give feedback.   
-		1. It shall be able to understand the requests from the natural language.  
-		1. It shall hold a database for feedbacks   
-	1. User Requirements  
-		1. User shall get information about books.
-			1. User shall filter the books;
-				1. By name
-				1. By genre  
-				1. By language  
-				1. By price  
-				1. By author  
-				1. By publish date  
-				1. By publisher  
- 			1. User should be able to find books by famous quotes.  
-			1. User should be able to find bestseller books of a given time.  
-			1. Found books shall be sorted by;
-				1. Popularity  
-				1. Alphabetically
-				1. Publish date
-		1. User shall give information about books.
-			1. User shall rate a book by;
-				1. Overall experience
-				1. Translation quality
-				1. Price (is it worth the price?)
-			1. User shall comment on a book.
-				1. User shall comment on a spesific page or quote.
-##1. Non Functional Requirements  
-	1. Response time shall be fast enough for an average dialog.  
-	1. App size shall be reasonable for mobile versions. (Say, less than 40mb)
-	1. It should be easy to use. Training time should be less than 2 mins.
-	1. It needs internet connection to work.
-	1. It shall restart less than 5 seconds in case of a failure.
-	1. Target devices are all devices that have internet connection and a browser.
+## 1. Functional Requirements 
+	1.1. System Requirements 
+		1.1.1. It shall use Telegram Chatbot API
+		1.1.2. It shall use Google Books API and/or Goodreads API  
+		1.1.3. It shall have a use profile structure.  
+			1.1.3.1. Guests shall be able to search for books and read feedback. 
+			1.1.3.2. Logged in users shall be able to comment and give feedback.   
+		1.1.4. It shall be able to understand the requests from the natural language.  
+		1.1.5. It shall hold a database for feedbacks   
+	1.2. User Requirements  
+		1.2.1. User shall get information about books.
+			1.2.1.1. User shall filter the books;
+				1.2.1.1.1. By name
+				1.2.1.1.2. By genre  
+				1.2.1.1.3. By language  
+				1.2.1.1.4. By price  
+				1.2.1.1.5. By author  
+				1.2.1.1.6. By publish date  
+				1.2.1.1.7. By publisher 
+				1.2.1.1.8. By newest
+				1.2.1.1.9. By bestseller
+ 			1.2.1.2. User should be able to find books by famous quotes.  
+			1.2.1.3. User should be able to find bestseller books of a given time.  
+			1.2.1.4. Found books shall be sorted by;
+				1.2.1.4.1. Popularity  
+				1.2.1.4.2. Alphabetically
+				1.2.1.4.3. Publish date
+		1.2.2. User shall give information about books.
+			1.2.2.1. User shall rate a book by;
+				1.2.2.1.1. Overall experience
+				1.2.2.1.2. Translation quality
+				1.2.2.1.3. Price (is it worth the price?)
+			1.2.2.2. User shall comment on a book.
+				1.2.2.2.1. User shall comment on a spesific page or quote.
+## 2. Non Functional Requirements  
+	2.1 Response time shall be fast enough for an average dialog.  
+	2.2 App size shall be reasonable for mobile versions. (Say, less than 40mb)
+	2.3 It should be easy to use. Training time should be less than 2 mins.
+	2.4 It needs internet connection to work.
+	2.5 It shall restart less than 5 seconds in case of a failure.
+	2.6 Target devices are all devices that have internet connection and a browser.
