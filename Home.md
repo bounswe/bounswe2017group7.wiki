@@ -16,8 +16,3 @@ We are 10 computer engineering students. Meet the team!
 * [Melih Mutlu](https://github.com/bounswe/bounswe2017group7/wiki/Melih-Mutlu)
 * [Seçkin Tayfun] (https://github.com/bounswe/bounswe2017group7/wiki/Se%C3%A7kin-Tayfun-%C3%87ahl%C4%B1yan)
 * [Salih Sevgican] (https://github.com/bounswe/bounswe2017group7/wiki/Salih-Sevgican) 
-
-***  
-## Meeting Notes  
-* [09 Feb 2017](https://github.com/bounswe/bounswe2017group7/wiki/Meeting-Note:-09-Feb-2017)  
-* [17 Feb 2017](https://github.com/bounswe/bounswe2017group7/wiki/Meeting-Note:-17-Feb-2017)
