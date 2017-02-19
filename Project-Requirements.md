@@ -18,7 +18,9 @@
 				1. By price  
 				1. By author  
 				1. By publish date  
-				1. By publisher
+				1. By publisher  
+                                1. By newest  
+                                1. By bestseller
  			1. User should be able to find books by famous quotes.  
 			1. User should be able to find bestseller books of a given time.  
 			1. Found books shall be sorted by;
