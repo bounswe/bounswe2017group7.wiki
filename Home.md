@@ -11,7 +11,7 @@ We are 10 computer engineering students. Meet the team!
 * [Ali Göksu Özkan] (https://github.com/bounswe/bounswe2017group7/wiki/Ali-Goksu-Ozkan)
 * [Çağdaş Tombul](https://github.com/bounswe/bounswe2017group7/wiki/%C3%87a%C4%9Fda%C5%9F-Tombul)
 * [Ebru Zorlu](https://github.com/bounswe/bounswe2017group7/wiki/Ebru-Zorlu)
-* [Fatih Kiriş](https://github.com/bounswe/bounswe2017group7/wiki/Fatih-Mehmet-Kiri%C5%9F)
+* [Fatih Mehmet Kiriş](https://github.com/bounswe/bounswe2017group7/wiki/Fatih-Mehmet-Kiri%C5%9F)
 * [Irmak Kavasoğlu](https://github.com/bounswe/bounswe2017group7/wiki/Irmak-Kavaso%C4%9Flu)
 * [Melih Mutlu](https://github.com/bounswe/bounswe2017group7/wiki/Melih-Mutlu)
 * [Seçkin Tayfun] (https://github.com/bounswe/bounswe2017group7/wiki/Se%C3%A7kin-Tayfun-%C3%87ahl%C4%B1yan)
