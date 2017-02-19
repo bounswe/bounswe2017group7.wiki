@@ -1,7 +1,7 @@
 *Note: This page is a draft. Will be updated.*
 
 ##1. Functional Requirements 
-	**1. System Requirements**
+	1. System Requirements
 		1. It shall use Telegram Chatbot API
 		1. It shall use Google Books API and/or Goodreads API  
 		1. It shall have a use profile structure.  
@@ -9,7 +9,7 @@
 			1. Logged in users shall be able to comment and give feedback.   
 		1. It shall be able to understand the requests from the natural language.  
 		1. It shall hold a database for feedbacks   
-	**1. User Requirements** 
+	1. User Requirements  
 		1. User shall get information about books.
 			1. User shall filter the books;
 				1. By name
