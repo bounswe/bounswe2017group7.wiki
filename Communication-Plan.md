@@ -1,10 +1,10 @@
 <table>
   <tr>
-    <th>Type of Communication</th>
-    <th>Objective</th>
-    <th>Audience</th>
-    <th>Frequency</th>
-    <th>Means</th>
+    <th width="80">Type of Communication</th>
+    <th width="130">Objective</th>
+    <th width="70">Audience</th>
+    <th width="70">Frequency</th>
+    <th width="70">Means</th>
 
   </tr>
   <tr>
@@ -12,7 +12,7 @@
     <td>Discuss our progress and decide on the new tasks.</td>
     <td>Team</td>
     <td>Weekly</td>
-    <td>Face-to-Face</td>
+    <td>Face-to-face</td>
   
   </tr>
 
@@ -43,7 +43,7 @@
     <td>Keeping customer updated about the project, and goals up-to-date. These meetings can also be useful to clearify some blurry points about the project that were not mentioned or clear in the project description.</td>
     <td>Customer + Team</td>
     <td>When needed</td>
-    <td>Piazza/Face-to-face</td>
+    <td>Piazza / Face-to-face</td>
   </tr>
 
   <tr>
