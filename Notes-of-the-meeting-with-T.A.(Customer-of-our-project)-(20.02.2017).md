@@ -1,7 +1,7 @@
 # Meeting Note: 20 Feb 2017
 
 **Attendees:** Irmak,Ebru,Cagdas,Salih and Arda Celebi(T.A. and customer)  
-**Place:** Eta AVS room.
+**Place:** BM AVS room.
 ***
 **Guidelines**
 * Our objective for this meeting is to clarify project specifications.
