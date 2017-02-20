@@ -1,43 +1,52 @@
 *Note: This page is a draft. Will be updated.*
+<ol>
+ <li> Functional Requirements</li>
+<ol>
+	 <li> System Requirements </li>
+<ol>
+<li>It shall use Telegram Chatbot API</li>
+<li>It shall use Google Books API and/or Goodreads API  </li>
+<li> It shall have a use profile structure. </li>
+<ol>
+  <li>Guests shall be able to search for books and read feedback.</li>
+  <li>Logged in users shall be able to comment and give feedback.</li></ol>
+<li> It shall be able to understand the requests from the natural language.</li>  
+<li> It shall hold a database for feedbacks </li>
+</ol>
+<li>User Requirements  </li>
+<ol>
+                  <li> User shall get information about books.</li>
+			<ol> <li>User shall filter the books;</li>
+				<ol><li> By name </li>
+				<li> By genre  </li>
+				<li> By language </li> 
+				<li> By price  </li>
+				<li> By author  </li>
+				<li> By publish date </li> 
+				<li> By publisher </li>
+				<li> By newest</li>
+				<li> By bestseller</li></ol>
+ 			<li> User should be able to find books by famous quotes. </li> 
+			<li> User should be able to find bestseller books of a given time.</li>
+			<li> Found books shall be sorted </li>
+                           <ol><li> Popularity </li> 
+                               <li> Alphabetically </li>
+                               <li> Publish date </li></ol>
+                    </ol>
+	        <li> User shall give information about books.</li>
+	  <ol><li> User shall rate a book by;</li>
+			        <ol><li>Overall experience</li>
+				<li>Translation quality</li>
+				 <li>Price (is it worth the price?)</li></ol>
+		<li> User shall comment on a book.</li>
+			<ol><li>User shall comment on a spesific page or quote.</li></ol>
+ </ol></ol></ol>
 
-## 1. Functional Requirements 
-	1.1. System Requirements 
-		1.1.1. It shall use Telegram Chatbot API
-		1.1.2. It shall use Google Books API and/or Goodreads API  
-		1.1.3. It shall have a use profile structure.  
-			1.1.3.1. Guests shall be able to search for books and read feedback. 
-			1.1.3.2. Logged in users shall be able to comment and give feedback.   
-		1.1.4. It shall be able to understand the requests from the natural language.  
-		1.1.5. It shall hold a database for feedbacks   
-	1.2. User Requirements  
-		1.2.1. User shall get information about books.
-			1.2.1.1. User shall filter the books;
-				1.2.1.1.1. By name
-				1.2.1.1.2. By genre  
-				1.2.1.1.3. By language  
-				1.2.1.1.4. By price  
-				1.2.1.1.5. By author  
-				1.2.1.1.6. By publish date  
-				1.2.1.1.7. By publisher 
-				1.2.1.1.8. By newest
-				1.2.1.1.9. By bestseller
- 			1.2.1.2. User should be able to find books by famous quotes.  
-			1.2.1.3. User should be able to find bestseller books of a given time.  
-			1.2.1.4. Found books shall be sorted by;
-				1.2.1.4.1. Popularity  
-				1.2.1.4.2. Alphabetically
-				1.2.1.4.3. Publish date
-		1.2.2. User shall give information about books.
-			1.2.2.1. User shall rate a book by;
-				1.2.2.1.1. Overall experience
-				1.2.2.1.2. Translation quality
-				1.2.2.1.3. Price (is it worth the price?)
-			1.2.2.2. User shall comment on a book.
-				1.2.2.2.1. User shall comment on a spesific page or quote.
-## 2. Non Functional Requirements  
-	2.1 Response time shall be fast enough for an average dialog.  
-	2.2 App size shall be reasonable for mobile versions. (Say, less than 40mb)
-	2.3 It should be easy to use. Training time should be less than 2 mins.
-	2.4 It needs internet connection to work.
-	2.5 It shall restart less than 5 seconds in case of a failure.
-	2.6 Target devices are all devices that have internet connection and a browser.
+<li> Non Functional Requirements  </li>
+	<ol><li>Response time shall be fast enough for an average dialog. </li> 
+	<li> App size shall be reasonable for mobile versions. (Say, less than 40mb)</li>
+	<li> It should be easy to use. Training time should be less than 2 mins.</li>
+	<li> It needs internet connection to work.</li>
+	<li> It shall restart less than 5 seconds in case of a failure.</li>
+	<li> Target devices are all devices that have internet connection and a browser.</li></ol>
+</ol>
