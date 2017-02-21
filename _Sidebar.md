@@ -1,5 +1,5 @@
 #[Home](https://github.com/bounswe/bounswe2017group7/wiki)
-[Project Description](https://github.com/bounswe/bounswe2017group7/wiki/Project-Description)
+* [Project Description](https://github.com/bounswe/bounswe2017group7/wiki/Project-Description)
 
 ##Group Members
 * [Ahmet Cihat Toplutaş](https://github.com/bounswe/bounswe2017group7/wiki/Ahmet-Cihat-Topluta%C5%9F)
