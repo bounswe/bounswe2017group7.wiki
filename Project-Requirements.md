@@ -40,11 +40,11 @@
 				<li>Translation quality</li>
 				 <li>Price (is it worth the price?)</li></ol>
 		<li> User shall <b>comment</b> on a book.</li>
-			<ol><li>User shall _comment on a spesific page_ or quote.</li></ol>
+			<ol><li>User shall <i>comment on a spesific page</i> or quote.</li></ol>
  </ol></ol></ol>
 
 <li> Non Functional Requirements  </li>
-	<ol><li>Response time shall be _fast_ enough for an average dialog. </li> 
+	<ol><li>Response time shall be <i>fast</i> enough for an average dialog. </li> 
 	<li> App size shall be reasonable for mobile versions. (Say, less than 40mb)</li>
 	<li> It should be <i>easy to use</i>. Training time should be less than 2 mins.</li>
 	<li> It needs internet connection to work.</li>
