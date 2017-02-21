@@ -1,6 +1,7 @@
 # Meeting Note: 09 Feb 2017
 
-**Attendees:** Everyone in the team.  
+**Attendees:** Ahmet Cihat Toplutaş, Akın Arpacıoğlu, Ali Göksu Özkan, Çağdaş Tombul, Ebru Zorlu, Fatih Mehmet Kiriş, Irmak Kavasoğlu, Melih Mutlu, Seçkin Tayfun, Salih Sevgican. 
+  
 **Place:** Eta student lounge.
 ***
 **Guidelines**
