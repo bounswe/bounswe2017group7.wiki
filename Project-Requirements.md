@@ -4,12 +4,12 @@
 <ol>
 	 <li> System Requirements </li>
 <ol>
-<li>It shall use Telegram Chatbot API</li>
-<li>It shall use Google Books API and/or Goodreads API  </li>
+<li>It shall use <i>Telegram Chatbot API</i></li>
+<li>It shall use <i>Google Books API</i> and/or <i>Goodreads API</i></li>
 <li> It shall have a use profile structure. </li>
 <ol>
-  <li>Guests shall be able to search for books and read feedback.</li>
-  <li>Logged in users shall be able to comment and give feedback.</li></ol>
+  <li>Guests shall be able to <b>search for books</b> and <b>read feedback</b>.</li>
+  <li>Logged in users shall be able to <b>comment</b> and <b>give feedback</b>.</li></ol>
 <li> It shall be able to understand the requests from the natural language.</li>  
 <li> It shall hold a database for feedbacks </li>
 <ol><li>Conservation Graph </li></ol>
@@ -17,7 +17,7 @@
 <li>User Requirements  </li>
 <ol>
                   <li> User shall get information about books.</li>
-			<ol> <li>User shall filter the books;</li>
+			<ol> <li>User shall <b>filter</b> the books;</li>
 				<ol><li> By name </li>
 				<li> By genre  </li>
 				<li> By language </li> 
@@ -29,24 +29,24 @@
 				<li> By bestseller</li></ol>
  			<li> User should be able to find books by famous quotes. </li> 
 			<li> User should be able to find bestseller books of a given time.</li>
-			<li> Found books shall be sorted </li>
+			<li> Found books shall be <b>sorted</b> by </li>
                            <ol><li> Popularity </li> 
                                <li> Alphabetically </li>
                                <li> Publish date </li></ol>
                     </ol>
 	        <li> User shall give information about books.</li>
-	  <ol><li> User shall rate a book by;</li>
+	  <ol><li> User shall <b>rate</b> a book by;</li>
 			        <ol><li>Overall experience</li>
 				<li>Translation quality</li>
 				 <li>Price (is it worth the price?)</li></ol>
-		<li> User shall comment on a book.</li>
-			<ol><li>User shall comment on a spesific page or quote.</li></ol>
+		<li> User shall <b>comment</b> on a book.</li>
+			<ol><li>User shall _comment on a spesific page_ or quote.</li></ol>
  </ol></ol></ol>
 
 <li> Non Functional Requirements  </li>
-	<ol><li>Response time shall be fast enough for an average dialog. </li> 
+	<ol><li>Response time shall be _fast_ enough for an average dialog. </li> 
 	<li> App size shall be reasonable for mobile versions. (Say, less than 40mb)</li>
-	<li> It should be easy to use. Training time should be less than 2 mins.</li>
+	<li> It should be <i>easy to use</i>. Training time should be less than 2 mins.</li>
 	<li> It needs internet connection to work.</li>
 	<li> It shall restart less than 5 seconds in case of a failure.</li>
 	<li> Target devices are all devices that have internet connection and a browser.</li></ol>
