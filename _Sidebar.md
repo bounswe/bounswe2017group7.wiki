@@ -20,5 +20,6 @@
 
 ##Meeting Notes
 * [Meeting 1 (09.02.2017)](https://github.com/bounswe/bounswe2017group7/wiki/Meeting-Note:-09-Feb-2017)  
-* [Meeting 2 (17.02.2017)](https://github.com/bounswe/bounswe2017group7/wiki/Meeting-Note:-17-Feb-2017)
-* [Meeting with T.A.(Customer of our project) (20.02.2017)](https://github.com/bounswe/bounswe2017group7/wiki/Notes-of-the-meeting-with-T.A.(Customer-of-our-project)-(20.02.2017))
+* [Meeting 2 (17.02.2017)](https://github.com/bounswe/bounswe2017group7/wiki/Meeting-Note:-17-Feb-2017)  
+* [Meeting with T.A.(Customer of our project) (20.02.2017)](https://github.com/bounswe/bounswe2017group7/wiki/Notes-of-the-meeting-with-T.A.(Customer-of-our-project)-(20.02.2017))  
+* [Meeting 3 (24.02.2017)](https://github.com/bounswe/bounswe2017group7/wiki/Meeting-Note:-24-Feb-2017)
