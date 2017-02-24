@@ -41,7 +41,13 @@
 				 <li>Price (is it worth the price?)</li></ol>
 		<li> User shall <b>comment</b> on a book.</li>
 			<ol><li>User shall <i>comment on a spesific page</i> or quote.</li></ol>
- </ol></ol></ol>
+ </ol></ol>
+<li>Admin Requirements  </li>
+<ol>
+<li> Admins should be able to login to the system </l>
+<li> Admins should be able to create, edit and delete templates </l>
+</ol> 
+</ol>
 
 <li> Non Functional Requirements  </li>
 	<ol><li>Response time shall be <i>fast</i> enough for an average dialog. </li> 
