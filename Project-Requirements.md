@@ -54,3 +54,13 @@
 	2.4 It needs internet connection to work.
 	2.5 It shall restart less than 5 seconds in case of a failure.
 	2.6 Target devices are all devices that have internet connection and a browser;
+
+***
+
+## Glossary
+
+* template
+* action
+* user
+* admin
+* chatbot
