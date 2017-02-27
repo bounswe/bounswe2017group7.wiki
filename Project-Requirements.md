@@ -64,3 +64,5 @@
 * user
 * admin
 * chatbot
+* comment
+* rating
