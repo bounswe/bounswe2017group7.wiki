@@ -66,3 +66,4 @@
 * chatbot
 * comment
 * rating
+* recommendation
