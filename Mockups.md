@@ -17,3 +17,6 @@ If user wants to add or edit a template, s/he clicks on the button next to the t
 
 ![](https://image.ibb.co/i6Q8iv/edit.jpg)
 
+# Telegram Mockup
+https://ibb.co/dRMaVa
+![](https://ibb.co/dRMaVa)
