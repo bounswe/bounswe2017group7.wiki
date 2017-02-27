@@ -34,6 +34,12 @@
 				1.2.2.1.3. Price (is it worth the price?)
 			1.2.2.2. User shall comment on a book.
 				1.2.2.2.1. User shall comment on a spesific page or quote.
+	1.3. Admin Requirements 
+		1.3.1. Admins should be able to login to the system.  
+		1.3.2. Admins should be able to change the template section;  
+			1.3.2.1. Admins should be able to add new templates  
+			1.3.2.2. Admins should be able to change the existing templates  
+			1.3.2.3. Admin should be able to delete any existing template   
 ## 2. Non Functional Requirements  
 	2.1 Response time shall be fast enough for an average dialog.  
 	2.2 App size shall be reasonable for mobile versions. (Say, less than 40mb)
