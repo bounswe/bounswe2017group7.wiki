@@ -34,6 +34,9 @@
 				1.2.2.1.3. Price (is it worth the price?)
 			1.2.2.2. User shall comment on a book.
 				1.2.2.2.1. User shall comment on a spesific page or quote.
+		1.2.3 User shall get user recommendation.
+			1.2.3.1 User can get user recommendations by their book ratings.
+			1.2.3.2 User can see recommended users' book ratings and comments.
 	1.3. Admin Requirements 
 		1.3.1. Admins should be able to login to the system.  
 			1.3.1.1. Admins shall fill the username and password section to login.
