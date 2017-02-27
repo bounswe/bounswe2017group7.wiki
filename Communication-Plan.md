@@ -42,7 +42,7 @@
    <td>Customer Meeting</td>
     <td>Keeping customer updated about the project, and goals up-to-date. These meetings can also be useful to clearify some blurry points about the project that were not mentioned or clear in the project description.</td>
     <td>Customer + Team</td>
-    <td>When needed</td>
+    <td>Biweekly, can be more if needed.</td>
     <td>Piazza / Face-to-face</td>
   </tr>
 
