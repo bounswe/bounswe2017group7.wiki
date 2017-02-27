@@ -9,21 +9,21 @@
 			1.1.3.2. Logged in users shall be able to comment and give feedback.   
 		1.1.4. It shall be able to understand the requests from the natural language.  
 		1.1.5. It shall hold a database for feedbacks   
+			1.1.5.1. Conversation graph
 	1.2. User Requirements  
 		1.2.1. User shall get information about books.
 			1.2.1.1. User shall filter the books;
-				1.2.1.1.1. By name
-				1.2.1.1.2. By genre  
-				1.2.1.1.3. By language  
-				1.2.1.1.4. By price  
-				1.2.1.1.5. By author  
-				1.2.1.1.6. By publish date  
-				1.2.1.1.7. By publisher 
-				1.2.1.1.8. By newest
-				1.2.1.1.9. By bestseller
+				1.2.1.1.1. User should be able to search books by given name. 
+				1.2.1.1.2. User should be able to search books by specified genre.
+				1.2.1.1.3. User should be able to search books by written language of the book.
+				1.2.1.1.4. User should be able to search books being priced lower, higher, or around a given price value. 
+				1.2.1.1.5. User should be able to search books by specified author. 
+				1.2.1.1.6. User should be able to search books by an exact publish date or around a given date. 
+				1.2.1.1.7. User should be able to search books by specified publisher.
+				1.2.1.1.8. User should be able to search the current newest books. 
+				1.2.1.1.9. User should be able to search the current bestseller books. 
  			1.2.1.2. User should be able to find books by famous quotes.  
-			1.2.1.3. User should be able to find bestseller books of a given time.  
-			1.2.1.4. Found books shall be sorted by;
+			1.2.1.3. Found books shall be sorted by;
 				1.2.1.4.1. Popularity  
 				1.2.1.4.2. Alphabetically
 				1.2.1.4.3. Publish date
@@ -36,14 +36,18 @@
 				1.2.2.2.1. User shall comment on a spesific page or quote.
 	1.3. Admin Requirements 
 		1.3.1. Admins should be able to login to the system.  
+			1.3.1.1. Admins shall fill the username and password section to login.
+			1.3.1.2. Admins should be able to check their account settings.
+				1.3.1.2.1. Admins should be able to change their password from their account settings.
+		1.3.2. Admins should be able to edit conversation graph.  
 		1.3.2. Admins should be able to change the template section;  
-			1.3.2.1. Admins should be able to add new templates  
-			1.3.2.2. Admins should be able to change the existing templates  
-			1.3.2.3. Admin should be able to delete any existing template   
+			1.3.2.1. Admins should be able to add new templates.  
+			1.3.2.2. Admins should be able to change the existing templates.  
+			1.3.2.3. Admin should be able to delete any existing template.   
 ## 2. Non Functional Requirements  
-	2.1 Response time shall be fast enough for an average dialog.  
+	2.1 Response time shall be fast enough for an average dialog. (No more than 5 sec delay.)  
 	2.2 App size shall be reasonable for mobile versions. (Say, less than 40mb)
-	2.3 It should be easy to use. Training time should be less than 2 mins.
+	2.3 It should be easy to use. (There is no training time for this app.)
 	2.4 It needs internet connection to work.
 	2.5 It shall restart less than 5 seconds in case of a failure.
-	2.6 Target devices are all devices that have internet connection and a browser.
+	2.6 Target devices are all devices that have internet connection and a browser;
