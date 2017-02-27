@@ -65,5 +65,6 @@
 * admin
 * chatbot
 * comment
-* rating
+* rate
 * recommendation
+* label
