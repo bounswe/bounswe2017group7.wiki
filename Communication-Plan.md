@@ -43,7 +43,7 @@
     <td>Keeping customer updated about the project, and goals up-to-date. These meetings can also be useful to clearify some blurry points about the project that were not mentioned or clear in the project description.</td>
     <td>Customer + Team</td>
     <td>Biweekly, can be more if needed.</td>
-    <td>Piazza / Face-to-face</td>
+    <td>Piazza / <br> Face-to-face</td>
   </tr>
 
   <tr>
@@ -57,3 +57,7 @@
 </table>
 
 
+***
+Customers : the instructor of the course, Suzan Üsküdarlı and our assistant, Arda Çelebi<br>
+Team members : Ahmet Cihat Toplutaş, Akın Arpacıoğlu, Ali Göksu Özkan, Çağdaş Tombul, Ebru Zorlu
+Fatih Mehmet Kiriş, Irmak Kavasoğlu, Melih Mutlu, Seçkin Tayfun, Salih Sevgican
