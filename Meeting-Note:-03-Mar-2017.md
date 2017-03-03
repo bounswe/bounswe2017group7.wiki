@@ -25,6 +25,6 @@
 * Admin use case diagram is assigned to Akin and Seckin.
 * User case diagram is assigned to Ali and Melih.
 * Admin and user use case scenario is assigned to Salih and Ahmet and Cagdas.
-* Telegram mockup updates Ebru ve Irmak.
+* Telegram mockup updates Ebru ve Irmak and Ali.
 * Website mockup updates Fatih and Cagdas and Ali.
 * EVERYBODY will update requirements.
