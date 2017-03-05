@@ -5,10 +5,10 @@
 * [Project Requirements](https://github.com/bounswe/bounswe2017group7/wiki/Project-Requirements)
 * [Communication Plan](https://github.com/bounswe/bounswe2017group7/wiki/Communication-Plan)  
 
-####Diagrams
+###Diagrams
 * Use Case and Diagrams
 
-#####Mockups
+###Mockups
 * [Web Mockup] (https://github.com/bounswe/bounswe2017group7/wiki/Mockups)
 * Android Mockup
 
