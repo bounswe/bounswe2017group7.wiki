@@ -41,12 +41,13 @@
 		1.3.1. Admins should be able to login to the system.  
 			1.3.1.1. Admins shall fill the username and password section to login.
 			1.3.1.2. Admins should be able to check their account settings.
-				1.3.1.2.1. Admins should be able to change their password from their account settings.
-		1.3.2. Admins should be able to edit conversation graph.  
-		1.3.2. Admins should be able to change the template section;  
-			1.3.2.1. Admins should be able to add new templates.  
-			1.3.2.2. Admins should be able to change the existing templates.  
-			1.3.2.3. Admin should be able to delete any existing template.   
+				1.3.1.2.1. Admins should be able to change their password from their account settings. 
+                1.3.2. Admins should be able sign up to the system via invitation code.
+		1.3.3. Admins should be able to edit conversation graph.  
+		1.3.4. Admins should be able to change the template section;  
+			1.3.4.1. Admins should be able to add new templates.  
+			1.3.4.2. Admins should be able to change the existing templates.  
+			1.3.4.3. Admin should be able to delete any existing template.   
 ## 2. Non Functional Requirements  
 	2.1 Response time shall be fast enough for an average dialog. (No more than 5 sec delay.)  
 	2.2 App size shall be reasonable for mobile versions. (Say, less than 40mb)
