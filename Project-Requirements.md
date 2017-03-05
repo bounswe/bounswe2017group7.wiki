@@ -61,8 +61,8 @@
 ## Glossary
 
 * **System:** The software that is being developed.
-* **Guest User:** An unregistered user, only able to display and search the books.  
-* **Registered User:** A user who is registered to the system.   
+* **Guest User (Guest):** An unregistered user, only able to display and search the books.  
+* **Registered User (User):** A user who is registered to the system.   
 * **Comment:** Opinions of the registered users about the books. 
 * **Rate:** The impressions of the books that the registered users have read. 
 * **Admin:** A person who responsible for managing the templates and actions.
