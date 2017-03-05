@@ -69,8 +69,8 @@
 * **Comment:** Impressions about the book.
 * **Register (Sign up):** Signing up with an email or username and password.
 * **Log in (Sign in):** Registered users login to the system via e-mail or username and password.
-* **Template:**
-* **Action:**
-* **Chatbot:**
-* **Recommendation:**
-* **Label:**
+* **Template:** Sentences that matches the user's sentences sent during chat
+* **Action:** How to answer requests of the users in terms of the system
+* **Chatbot:** A bot automatically understand and answers chat messages
+* **Recommendation:** suggesting books to the users according to the search parameters
+* **Label:** Categorization of the books(?)
