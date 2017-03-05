@@ -8,7 +8,7 @@
 ####Diagrams
 * Use Case and Diagrams
 
-####Mockups
+#####Mockups
 * [Web Mockup] (https://github.com/bounswe/bounswe2017group7/wiki/Mockups)
 * Android Mockup
 
