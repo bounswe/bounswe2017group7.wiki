@@ -42,7 +42,7 @@
 			1.3.1.1. Admins shall fill the username and password section to login.
 			1.3.1.2. Admins should be able to check their account settings.
 				1.3.1.2.1. Admins should be able to change their password from their account settings. 
-                1.3.2. Admins should be able sign up to the system via invitation code.
+          1.3.2. Admins should be able sign up to the system via invitation code.
 		1.3.3. Admins should be able to edit conversation graph.  (Remove?)
 		1.3.4. Admins should be able to change the template section;  
 			1.3.4.1. Admins should be able to add new templates.  
