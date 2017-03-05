@@ -59,12 +59,17 @@
 
 ## Glossary
 
-* template
-* action
-* user
-* admin
-* chatbot
-* comment
-* rate
-* recommendation
-* label
+* **System:** The software that is being developed.
+* **Guest User:** An unregistered user, only able to display and search the books.  
+* **Registered User:** A user who is registered to the system.   
+* **Comment:** Opinions of the registered users about the books. 
+* **Rate:** The impressions of the books that the registered users have read. 
+* **Admin:** A person who responsible for managing the templates and actions.
+* **Comment:** Impressions about the book.
+* **Register (Sign up):** Signing up with an email or username and password.
+* **Log in (Sign in):** Registered users login to the system via e-mail or username and password.
+* **Template:**
+* **Action:**
+* **Chatbot:**
+* **Recommendation:**
+* **Label:**
