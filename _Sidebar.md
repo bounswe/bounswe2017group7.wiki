@@ -1,5 +1,26 @@
 #[Home](https://github.com/bounswe/bounswe2017group7/wiki)
+
+##Project
 * [Project Description](https://github.com/bounswe/bounswe2017group7/wiki/Project-Description)
+* [Project Requirements](https://github.com/bounswe/bounswe2017group7/wiki/Project-Requirements)
+* [Communication Plan](https://github.com/bounswe/bounswe2017group7/wiki/Communication-Plan)  
+
+####Diagrams
+* Use Case and Diagrams
+
+####Mockups
+* [Web Mockup] (https://github.com/bounswe/bounswe2017group7/wiki/Mockups)
+* Android Mockup
+
+##Research
+* [API Research Assignment](https://github.com/bounswe/bounswe2017group7/wiki/A-Research-on-Yoda-Speak-API)  
+
+##Meeting Notes
+* [Meeting 1 (09.02.2017)](https://github.com/bounswe/bounswe2017group7/wiki/Meeting-Note:-09-Feb-2017)  
+* [Meeting 2 (17.02.2017)](https://github.com/bounswe/bounswe2017group7/wiki/Meeting-Note:-17-Feb-2017)  
+* [Meeting with T.A.(Customer of our project) (20.02.2017)](https://github.com/bounswe/bounswe2017group7/wiki/Notes-of-the-meeting-with-T.A.(Customer-of-our-project)-(20.02.2017))  
+* [Meeting 3 (24.02.2017)](https://github.com/bounswe/bounswe2017group7/wiki/Meeting-Note:-24-Feb-2017)
+* [Meeting 4 (03.03.2017)](https://github.com/bounswe/bounswe2017group7/wiki/Meeting-Note:-03-Mar-2017)
 
 ##Group Members
 * [Ahmet Cihat Toplutaş](https://github.com/bounswe/bounswe2017group7/wiki/Ahmet-Cihat-Topluta%C5%9F)
@@ -12,16 +33,3 @@
 * [Melih Mutlu](https://github.com/bounswe/bounswe2017group7/wiki/Melih-Mutlu)
 * [Seçkin Tayfun] (https://github.com/bounswe/bounswe2017group7/wiki/Se%C3%A7kin-Tayfun-%C3%87ahl%C4%B1yan)
 * [Salih Sevgican] (https://github.com/bounswe/bounswe2017group7/wiki/Salih-Sevgican) 
-
-##Assignments
-* [API Research Assignment](https://github.com/bounswe/bounswe2017group7/wiki/A-Research-on-Yoda-Speak-API)  
-* [Communication Plan](https://github.com/bounswe/bounswe2017group7/wiki/Communication-Plan)  
-* [Project Requirements](https://github.com/bounswe/bounswe2017group7/wiki/Project-Requirements)
-* [Mockups] (https://github.com/bounswe/bounswe2017group7/wiki/Mockups)
-
-##Meeting Notes
-* [Meeting 1 (09.02.2017)](https://github.com/bounswe/bounswe2017group7/wiki/Meeting-Note:-09-Feb-2017)  
-* [Meeting 2 (17.02.2017)](https://github.com/bounswe/bounswe2017group7/wiki/Meeting-Note:-17-Feb-2017)  
-* [Meeting with T.A.(Customer of our project) (20.02.2017)](https://github.com/bounswe/bounswe2017group7/wiki/Notes-of-the-meeting-with-T.A.(Customer-of-our-project)-(20.02.2017))  
-* [Meeting 3 (24.02.2017)](https://github.com/bounswe/bounswe2017group7/wiki/Meeting-Note:-24-Feb-2017)
-* [Meeting 4 (03.03.2017)](https://github.com/bounswe/bounswe2017group7/wiki/Meeting-Note:-03-Mar-2017)
