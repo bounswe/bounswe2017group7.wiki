@@ -9,7 +9,7 @@
 
 ###Mockups
 * [Web Mockup] (https://github.com/bounswe/bounswe2017group7/wiki/Mockups)
-* Telegram Mockup
+* [Telegram Mockup] (https://github.com/bounswe/bounswe2017group7/wiki/Telegram-Mockup)
 
 ##Research
 * [API Research Assignment](https://github.com/bounswe/bounswe2017group7/wiki/A-Research-on-Yoda-Speak-API)  
