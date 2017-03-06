@@ -5,7 +5,7 @@ Here you can see an example dialog between user and the bot.
 
 
 ***
-### Conservation Samples
+### Conservation Sample 1 
 
 **Ebru:** Hi BookBot.
 
@@ -58,3 +58,31 @@ I showed you last three comments. Do you want to see more?
 
 **Bot:** OK. You also leave a comment after read the book. I will be here if you need me!
 
+
+***
+### Conservation Sample 2
+
+
+**Ebru:** Hi BookBot.
+
+**Bot:** Hi Ebru. Do you want me to recommend you some books or do you want to give feedback on some books?
+
+**Ebru:** I want to give feedback on the book Crime and Punishment written by Fyodor Dostoyevsky. 
+
+**Bot:** Sure, your comments about the book provide insight to other users.
+
+**Ebru**: It was a hard read at first.. With all the russian names. The author has the habit of using the first names, last names and even nicknames of the characters alternately.However, once you get into the story, it is a fascinating to delve into the inner workings of a man's mind when he commits a murderous act and how his guilt and paranoia takes over. 
+
+**Bot:** Thanks Ebru. Is there anything else I can help you with?
+
+**Ebru:** Actually, I like this book. So, I want to read a similar one.
+
+**Bot:** What is your similarity criterion about the book? Author or genre or publish date?
+
+**Ebru:** I want to read more psychological fiction books.
+
+**Bot:** I found you 47 books about psychological fiction. But I recommend you "Eylül" witten by Mehmet Rauf. Eylül is the first example of psychological fiction in Turkish literature. 
+
+**Ebru:** OK. Thanks, I will read it.
+
+**Bot:** OK. I will be here if you need me!
