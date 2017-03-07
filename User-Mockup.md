@@ -1,4 +1,4 @@
-## Telegram Mockup
+## User Mockup
 Here you can see an example dialog between user and the bot.  
 
 ![](https://cloud.githubusercontent.com/assets/7192055/23611149/78a69564-027e-11e7-92fa-8a6fd9d232bc.gif)
@@ -85,4 +85,15 @@ I showed you last three comments. Do you want to see more?
 
 **Ebru:** OK. Thanks, I will read it.
 
-**Bot:** OK. I will be here if you need me!
+**Bot:** OK. I will be here if you need me!  
+
+***
+
+It is also available on Telegram Web. 
+
+![](https://preview.ibb.co/bPy0wF/2.png)
+
+Bot also has various features to make conversations more useful. It allows users to rate books and use more specific queries.
+
+![](https://preview.ibb.co/jypUqa/3.jpg)
+
