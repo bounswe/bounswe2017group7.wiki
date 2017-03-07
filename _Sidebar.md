@@ -5,7 +5,7 @@
 * [Project Requirements](https://github.com/bounswe/bounswe2017group7/wiki/Project-Requirements)
 * [Communication Plan](https://github.com/bounswe/bounswe2017group7/wiki/Communication-Plan)  
 * [Use Case Diagram](https://github.com/bounswe/bounswe2017group7/wiki/Use-Case-Diagrams)
-* [Use Case Scenarios](https://github.com/bounswe/bounswe2017group7/wiki/Use-Case-Scenarios)
+* [Use Cases](https://github.com/bounswe/bounswe2017group7/wiki/Use-Cases)
 
 ###Mockups
 * [Admin Mockup] (https://github.com/bounswe/bounswe2017group7/wiki/Mockups)
