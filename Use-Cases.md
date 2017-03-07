@@ -1,4 +1,3 @@
-# Scenarios
 ## Admin 
 ### 1. Website Login  
 **Actor(s):** Admin  
