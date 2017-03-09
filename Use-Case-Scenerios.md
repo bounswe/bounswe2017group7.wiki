@@ -1,6 +1,6 @@
 ## Use Case Scenerios
 
-Here you can see Leonardo's journey, starting where he meets our Book Bot first and ends where he becomes an admin and contributes to the Bot.
+Here you can see several scenerios where the Book Bot's different features are used.
 ***
 
 ### Scenerio 1, Leonardo meets the Book Bot  
