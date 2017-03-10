@@ -1,6 +1,6 @@
 # Meeting Note: 10 Mar 2017
 
-**Attendees:** Ahmet Cihat Toplutaş, Akın Arpacıoğlu, Ali Göksu Özkan, Ebru Zorlu, Fatih Mehmet Kiriş, Irmak Kavasoğlu, Melih Mutlu, Seçkin Tayfun, Salih Sevgican. 
+**Attendees:** Ahmet Cihat Toplutaş, Akın Arpacıoğlu, Ali Göksu Özkan, Ebru Zorlu, Fatih Mehmet Kiriş, Irmak Kavasoğlu, Melih Mutlu, Seçkin Tayfun, Salih Sevgican, Çağdaş Tombul. 
   
 **Place:** Eta student lounge.
 ***
