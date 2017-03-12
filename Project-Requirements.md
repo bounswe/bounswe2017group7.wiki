@@ -5,29 +5,30 @@
 &emsp;&emsp;1.1.1. It shall use Telegram Chatbot API to communicate with *users* via Telegram.  
 &emsp;&emsp;1.1.2. It shall use Google Books API and/or Goodreads API to gather information about books.  
 &emsp;&emsp;1.1.3. It shall have a user profile structure.  
-&emsp;&emsp;&emsp;&emsp;1.1.3.1. There shall be a generic *user* type, which is the type that allows users to chat with the *bot* through Telegram.  
-&emsp;&emsp;&emsp;&emsp;1.1.3.2. There shall be an *admin* type, which is the type that allows admins to manage the *conversation graphs*, edit *templates* and *nodes* and modify everything in the system.    
+&emsp;&emsp;&emsp;1.1.3.1. There shall be a generic *user* type, which is the type that allows users to chat with the *bot* through Telegram.  
+&emsp;&emsp;&emsp;1.1.3.2. There shall be an *admin* type, which is the type that allows admins to manage the *conversation graphs*, edit *templates* and *nodes* and modify everything in the system.    
 &emsp;&emsp;1.1.4. It shall be able to understand the requests from the natural language. This will be done by using *templates*.     
 &emsp;&emsp;1.1.5. It shall hold a *database* for feedbacks and user information.    
 &emsp;&emsp;1.1.6. It shall have a *conversation graph* to have a general track of the conversation.    
 &emsp;1.2. User Requirements  
 &emsp;&emsp;1.2.1 There will be Telegram users, referred as '**users**'.    
-&emsp;&emsp;&emsp;1.2.1.1. User shall get information about books.  
-&emsp;&emsp;&emsp;&emsp;&emsp;1.2.1.1.1. User shall filter the books;  
-&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;1.2.1.1.1.1. User should be able to search books by given name.  
-&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;1.2.1.1.1.2. User should be able to search books by specified genre.  
-&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;1.2.1.1.1.3. User should be able to search books by written language of the book.  
-&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;1.2.1.1.1.4. User should be able to search books being priced lower, higher, or around a given price value.   
-&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;1.2.1.1.1.5. User should be able to search books by specified author.   
-&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;1.2.1.1.1.6. User should be able to search books by an exact publish date or around a given date.  
-&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;1.2.1.1.1.7. User should be able to search books by specified publisher.  
-&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;1.2.1.1.1.8. User should be able to search the current newest books.  
-&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;1.2.1.1.1.9. User should be able to search the current bestseller books.   
-&emsp;&emsp;&emsp;&emsp;&emsp;1.2.1.1.2. User should be able to find books by famous quotes.   
-&emsp;&emsp;&emsp;&emsp;&emsp;1.2.1.1.3. Found books shall be sorted by;  
-&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;1.2.1.1.4.1. Popularity    
-&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;1.2.1.1.4.2. Alphabetically  
-&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;1.2.1.1.4.3. Publish date  
+&emsp;&emsp;&emsp;1.2.1.1. User shall be able to get information about books.  
+&emsp;&emsp;&emsp;&emsp;1.2.1.1.1. User shall be able to find books.  
+&emsp;&emsp;&emsp;&emsp;&emsp;1.2.1.1.1.1. User shall be able to **filter** books by a given spesification.  
+&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;1.2.1.1.1.1.1. User should be able to search books by given name.  
+&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;1.2.1.1.1.1.2. User should be able to search books by specified genre.  
+&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;1.2.1.1.1.1.3. User should be able to search books by written language of the book.  
+&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;1.2.1.1.1.1.4. User should be able to search books being priced lower, higher, or around a given price value.   
+&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;1.2.1.1.1.1.5. User should be able to search books by specified author.   
+&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;1.2.1.1.1.1.6. User should be able to search books by an exact publish date or around a given date.  
+&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;1.2.1.1.1.1.7. User should be able to search books by specified publisher.  
+&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;1.2.1.1.1.1.8. User should be able to search the current newest books.  
+&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;1.2.1.1.1.1.9. User should be able to search the current bestseller books.   
+&emsp;&emsp;&emsp;&emsp;&emsp;1.2.1.1.1.2. Found books shall be **sorted** by;  
+&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;1.2.1.1.4.1. Popularity    
+&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;1.2.1.1.4.2. Alphabetically  
+&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;1.2.1.1.4.3. Publish date  
+&emsp;&emsp;&emsp;&emsp;1.2.1.1.2. User shall be able to get feedback about a book.  
 &emsp;&emsp;&emsp;1.2.1.2. User shall give information about books.  
 &emsp;&emsp;&emsp;&emsp;&emsp;1.2.1.2.1. User shall rate a book by;  
 &emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;1.2.1.2.1.1. Overall experience  
