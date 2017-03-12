@@ -71,7 +71,6 @@
 * **Conversation Graph:** A preferred tree of the conversation. User may or may not follow the possible paths. The graph helps us with the performance, that is, we first search the templates that are more possible.  
 * **Comment:** Opinions of the registered users about the books. 
 * **Rate:** The impressions of the books that the registered users have read. 
-* **Admin:** A person who responsible for managing the templates and actions.
 * **Comment:** Impressions about the book.
 * **Register (Sign up):** Signing up with an email or username and password.
 * **Log in (Sign in):** Registered users login to the system via e-mail or username and password.
