@@ -2,14 +2,14 @@
 
 1. Functional Requirements  
 &emsp;1.1. System Requirements  
-&emsp;&emsp;&emsp;1.1.1. It shall use Telegram Chatbot API  
-&emsp;&emsp;&emsp;1.1.2. It shall use Google Books API and/or Goodreads API   
-&emsp;&emsp;&emsp;1.1.3. It shall have a use profile structure.   
-&emsp;&emsp;&emsp;&emsp;&emsp;1.1.3.1. Guests shall be able to search for books and read feedback.  
-&emsp;&emsp;&emsp;&emsp;&emsp;1.1.3.2. Logged in users shall be able to comment and give feedback.    
-&emsp;&emsp;&emsp;1.1.4. It shall be able to understand the requests from the natural language.   
-&emsp;&emsp;&emsp;1.1.5. It shall hold a database for feedbacks    
-&emsp;&emsp;&emsp;&emsp;&emsp;1.1.5.1. Conversation graph  
+&emsp;&emsp;1.1.1. It shall use Telegram Chatbot API to communicate with *users* via Telegram.  
+&emsp;&emsp;1.1.2. It shall use Google Books API and/or Goodreads API to gather information about books.  
+&emsp;&emsp;1.1.3. It shall have a user profile structure.  
+&emsp;&emsp;&emsp;&emsp;1.1.3.1. There shall be a generic *user* type, which is the type that allows users to chat with the *bot* through Telegram.  
+&emsp;&emsp;&emsp;&emsp;1.1.3.2. There shall be an *admin* type, which is the type that allows admins to manage the *conversation graphs*, edit *templates* and *nodes* and modify everything in the system.    
+&emsp;&emsp;1.1.4. It shall be able to understand the requests from the natural language. This will be done by using *templates*.     
+&emsp;&emsp;1.1.5. It shall hold a *database* for feedbacks and user information.    
+&emsp;&emsp;1.1.6. It shall have a *conversation graph* to have a general track of the conversation.    
 &emsp;1.2. User Requirements  
 &emsp;&emsp;1.2.1 There will be Telegram users, referred as '**users**'.    
 &emsp;&emsp;&emsp;1.2.1.1. User shall get information about books.  
@@ -62,16 +62,19 @@
 ## Glossary
 
 * **System:** The software that is being developed.
-* **Guest User (Guest):** An unregistered user, only able to display and search the books.  
-* **Registered User (User):** A user who is registered to the system.   
+* **Chatbot:** Our Book Bot which understands and answers chat messages.
+* **Bot:** Short for Book Bot / Chatbot.
+* **Telegram User:** Also referred as *user*, any user that chats with the *Bot* through Telegram.  
+* **Admin User:** Alse referred as *admin*, any user that has the privilige of modifying the system.   
+* **Template:** Sentences that match the user sentences during chat.  
+* **Node:** A group of sentences that have approximately the same meaning. Nodes make up the *conversation graph*.  
+* **Conversation Graph:** A preferred tree of the conversation. User may or may not follow the possible paths. The graph helps us with the performance, that is, we first search the templates that are more possible.  
 * **Comment:** Opinions of the registered users about the books. 
 * **Rate:** The impressions of the books that the registered users have read. 
 * **Admin:** A person who responsible for managing the templates and actions.
 * **Comment:** Impressions about the book.
 * **Register (Sign up):** Signing up with an email or username and password.
 * **Log in (Sign in):** Registered users login to the system via e-mail or username and password.
-* **Template:** Sentences that matches the user's sentences sent during chat
 * **Action:** How to answer requests of the users in terms of the system
-* **Chatbot:** A bot automatically understand and answers chat messages
 * **Recommendation:** suggesting books to the users according to the search parameters
 * **Label:** Categorization of the books(?)
