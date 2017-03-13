@@ -15,15 +15,15 @@
 &emsp;&emsp;&emsp;1.2.1.1. User shall be able to get information about books.  
 &emsp;&emsp;&emsp;&emsp;1.2.1.1.1. User shall be able to find books.  
 &emsp;&emsp;&emsp;&emsp;&emsp;1.2.1.1.1.1. User shall be able to **filter** books by a given spesification.  
-&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;1.2.1.1.1.1.1. User should be able to search books by given name.  
-&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;1.2.1.1.1.1.2. User should be able to search books by specified genre.  
-&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;1.2.1.1.1.1.3. User should be able to search books by written language of the book.  
-&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;1.2.1.1.1.1.4. User should be able to search books being priced lower, higher, or around a given price value.   
-&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;1.2.1.1.1.1.5. User should be able to search books by specified author.   
-&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;1.2.1.1.1.1.6. User should be able to search books by an exact publish date or around a given date.  
-&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;1.2.1.1.1.1.7. User should be able to search books by specified publisher.  
-&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;1.2.1.1.1.1.8. User should be able to search the current newest books.  
-&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;1.2.1.1.1.1.9. User should be able to search the current bestseller books.   
+&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;1.2.1.1.1.1.1. User should be able to search books by given *name*.  
+&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;1.2.1.1.1.1.2. User should be able to search books by specified *genre*.  
+&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;1.2.1.1.1.1.3. User should be able to search books by written *language* of the book.  
+&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;1.2.1.1.1.1.4. User should be able to search books being *priced* lower, higher, or around a given price value.   
+&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;1.2.1.1.1.1.5. User should be able to search books by specified *author*.   
+&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;1.2.1.1.1.1.6. User should be able to search books by an exact *publish date* or around a given date.  
+&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;1.2.1.1.1.1.7. User should be able to search books by specified *publisher*.  
+&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;1.2.1.1.1.1.8. User should be able to search the current *newest* books.  
+&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;1.2.1.1.1.1.9. User should be able to search the current *bestseller* books.   
 &emsp;&emsp;&emsp;&emsp;&emsp;1.2.1.1.1.2. Found books shall be **sorted** by;  
 &emsp;&emsp;&emsp;&emsp;&emsp;&emsp;1.2.1.1.4.1. Popularity    
 &emsp;&emsp;&emsp;&emsp;&emsp;&emsp;1.2.1.1.4.2. Alphabetically  
@@ -48,6 +48,20 @@
 &emsp;&emsp;&emsp;&emsp;1.2.2.2.1. Admins shall be able to change their password.  
 &emsp;&emsp;&emsp;&emsp;1.2.2.2.2. Admins shall be able to change their profile photo.  
 &emsp;&emsp;&emsp;1.2.2.3. Admins shall be able to edit the **conversation graph**.      
+&emsp;&emsp;&emsp;&emsp;1.2.2.3.1. Admins shall be able to manage **nodes**.  
+&emsp;&emsp;&emsp;&emsp;&emsp;1.2.2.3.1.1. Admins shall be able to *add* new nodes.  
+&emsp;&emsp;&emsp;&emsp;&emsp;1.2.2.3.1.2. Admins shall be able to *remove* nodes.  
+&emsp;&emsp;&emsp;&emsp;&emsp;1.2.2.3.1.3. Admins shall be able to *edit* nodes.    
+&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;1.2.2.3.1.3.1. Admins shall be able to manage **templates** of a node.  
+&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;1.2.2.3.1.3.1.1. Admins shall be able to *add* new templates to a node.  
+&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;1.2.2.3.1.3.1.2. Admins shall be able to *remove* templates from a node.  
+&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;1.2.2.3.1.3.2. Admins shall be able to manage the **reply** of a node.  
+&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;1.2.2.3.1.3.2.1 Admins shall be able to edit the *reply sentence*.  
+&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;1.2.2.3.1.3.2.2 Admins shall be able to edit the *reply images*.  
+&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;1.2.2.3.1.3.2.3 Admins shall be able to edit the *reply buttons*.  
+&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;1.2.2.3.1.3.2.4 Admins shall be able to edit the *reply hyperlinks*.  
+      
+      
 2. Non Functional Requirements   
 &emsp;2.1 Response time shall be fast enough for an average dialog. (No more than 5 sec delay.)   
 &emsp;2.2 App size shall be reasonable for mobile versions. (Say, less than 40mb)  
