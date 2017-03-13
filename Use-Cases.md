@@ -1,5 +1,5 @@
 ## Admin 
-### 1. Website Login  
+### 1. Login to Website  
 **Actor(s):** Admin  
 **Goal:** To login the admin website   
 **Preconditions:** To have a valid username and password  
@@ -11,7 +11,7 @@
 **Postconditions:** The user enters the main page.
 
 
-### 2. Website Sign up  
+### 2. Sign up to Website  
 **Actor(s):** Non-registered Admin  
 **Goal:** To register the system  
 **Preconditions:** To have an invitation code  
@@ -27,7 +27,7 @@
 
 **Postconditions:** The non-registered admin becomes an admin.  
 
-### 3. Admin Settings  
+### 3. Change Admin Settings  
 **Actor(s):** Admin  
 **Goal:** To change the current settings.  
 **Preconditions:** Having a valid admin account.
@@ -47,7 +47,7 @@
 
 **Postconditions:** The admin has new profile settings.  
 
-### 4. New Template  
+### 4. Create New Template  
 **Actor(s):** Admin  
 **Goal:** To create a new template.  
 **Preconditions:**  To be logged-in to the system.  
@@ -132,7 +132,7 @@
 **Postconditions:** Action is added.  
 
 ## User  
-### 1. Getting information about a book  
+### 1. Get information about a book  
 **Actor(s):** User  
 **Goal:** To find a book that is specified by users criteria.  
 **Preconditions:** Having a telegram account.    
@@ -144,7 +144,7 @@
     
 **Postconditions:** Chatbot gives the information according to user's needs.  
   
-### 2. Giving information about a book  
+### 2. Give information about a book  
 **Actor(s):** User  
 **Goal:** To comment and rate a book  
 **Preconditions:** Having a telegram account and started a conversation with the chatbot.     
@@ -155,19 +155,19 @@
 
 **Postconditions:** The information is recorded to the database.  
   
-### 3. User Recommendations  
+### 3. Get User Recommendations  
 **Actor(s):** User  
-**Goal:** Recomending another user to get a more detailed information about a book.  
+**Goal:** Recommending another user to get a more detailed information about a book.  
 **Preconditions:** The book that user wants is recommended or rated by another user.   
 **Steps:**  
-* Create a query to chatbot to get recommendations about a spesific book.  
+* Create a query to chatbot to get recommendations about a specific book.  
 * Click send.    
 
 **Postconditions:** The information about the other user is shared with the user.  
 
-### 4. Filtering  
+### 4. Filter Results
 **Actor(s):** User  
-**Goal:** To filter the books with some criterias given by user while searching a book.  
+**Goal:** To filter the books with some criteria given by user while searching a book.  
 **Preconditions:** Having a telegram account and started a conversation with the chatbot.    
 **Steps:**  
 * Create a query in order to narrow down the result which has given by the chatbot.(ref.)  
