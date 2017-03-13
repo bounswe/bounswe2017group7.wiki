@@ -65,6 +65,9 @@
 &emsp;&emsp;&emsp;&emsp;&emsp;&emsp;1.2.2.3.1.3.4. Admins shall be able to manage the **children** of a node.  
 &emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;1.2.2.3.1.3.4.1. Admins shall be able to *add* new children to a node.  
 &emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;1.2.2.3.1.3.4.2. Admins shall be able to *remove* children from a node.  
+&emsp;&emsp;1.2.3. There will be moderator users, referred as '**mods**'.  
+&emsp;&emsp;&emsp;1.2.3.1. Mods shall be able to flag comments.  
+&emsp;&emsp;&emsp;1.2.3.2. Mods shall be able to block users.  
       
 2. Non Functional Requirements   
 &emsp;2.1 Response time shall be fast enough for an average dialog. (No more than 5 sec delay.)   
