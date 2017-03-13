@@ -85,12 +85,25 @@
 &emsp;&emsp;&emsp;&emsp;1.2.3.3.4. Mods shall be able to block users.  
 
 2. Non Functional Requirements   
-&emsp;2.1 Response time shall be fast enough for an average dialog. (No more than 5 sec delay.)   
-&emsp;2.2 App size shall be reasonable for mobile versions. (Say, less than 40mb)  
-&emsp;2.3 It should be easy to use. (There is no training time for this app.)  
-&emsp;2.4 It needs internet connection to work.  
-&emsp;2.5 It shall restart less than 5 seconds in case of a failure.  
-&emsp;2.6 Target devices are all devices that have internet connection and a browser;  
+&emsp;2.1. Speed  
+&emsp;&emsp;2.1.2. Response time shall be fast enough for an average dialog, that is, no more than 5 seconds.   
+&emsp;2.2. Size  
+&emsp;&emsp;2.2.1. Bot shall use Telegram interface, therefore it doesn't require any additional installation space.  
+&emsp;&emsp;2.2.2. Admin panel shall be a website, therefore it doesn't require any additional installation place.  
+&emsp;2.3. Usage  
+&emsp;&emsp;2.3.1. Bot shall be easy to use, there shall be no training time.  
+&emsp;&emsp;2.3.2. Bot shall understand natural language.    
+&emsp;2.4. Requirements  
+&emsp;&emsp;2.4.1. Bot needs internet connection to work.
+&emsp;&emsp;2.4.2. User needs the Telegram app and a Telegram account to chat with the Bot.  
+&emsp;2.5. Failures  
+&emsp;&emsp;2.5.1. If Bot fails to understand a sentence, it shall offer possible answers as a recovery strategy.  
+&emsp;&emsp;2.5.2. If Admin Panel website crushes, it shall ve recovered within a couple of hours.  
+&emsp;&emsp;2.5.3. If database fails, it shall be recovered with a back-up version.  
+&emsp;2.6. Target devices  
+&emsp;&emsp;2.6.1. Bot shall work on any mobile device that has the Telegram app.  
+&emsp;&emsp;2.6.2. Bot shall work on any device that can connect to Telegram web app via any browser.  
+&emsp;&emsp;2.6.3. Admin panel shall work on any device that has a browser.     
 
 ***
 
