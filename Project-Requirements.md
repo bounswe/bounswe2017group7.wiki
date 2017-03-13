@@ -65,6 +65,11 @@
 &emsp;&emsp;&emsp;&emsp;&emsp;&emsp;1.2.2.3.1.3.4. Admins shall be able to manage the **children** of a node.  
 &emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;1.2.2.3.1.3.4.1. Admins shall be able to *add* new children to a node.  
 &emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;1.2.2.3.1.3.4.2. Admins shall be able to *remove* children from a node.  
+&emsp;&emsp;&emsp;1.2.2.4. Admins shall be able to **see/allow/block** users or comments.  
+&emsp;&emsp;&emsp;&emsp;1.2.2.4.1. Admins shall be able to see all the comments made by Telegram Users.  
+&emsp;&emsp;&emsp;&emsp;1.2.2.4.2. Admins shall be able to flag comments.  
+&emsp;&emsp;&emsp;&emsp;1.2.2.4.3. Admins shall be able to see all the Telegram Users.  
+&emsp;&emsp;&emsp;&emsp;1.2.2.4.4. Admins shall be able to block users.  
 &emsp;&emsp;1.2.3. There will be moderator users, referred as '**mods**'.  
 &emsp;&emsp;&emsp;1.2.3.1. Mods should be able to **login** to the system.   
 &emsp;&emsp;&emsp;&emsp;1.2.3.1.1. If the mod already has an account, s/he shall fill the username and password section to login.  
