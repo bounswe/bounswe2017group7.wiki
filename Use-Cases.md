@@ -91,7 +91,7 @@
 * To delete a variable:  
     *     Click the delete(cross) button to delete the variable.  
 
-**Postconditions:** Variable is edited or deleted.  
+**Postconditions:** If variable is modified, variable is updated. If variable is deleted, variable is removed.
 
 ### 8. Add Variables  
 **Actor(s):** Admin  
@@ -117,7 +117,7 @@
     *     Click the delete(cross) button to delete the action.  
 * Click save button.  
 
-**Postconditions:** Action is edited or deleted.  
+**Postconditions:** If action is modified, action is updated. If action is deleted, action is removed.
 
 ### 10. Add Actions  
 **Actor(s):** Admin  
