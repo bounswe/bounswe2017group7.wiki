@@ -29,6 +29,8 @@
 &emsp;&emsp;&emsp;&emsp;&emsp;&emsp;1.2.1.1.4.2. Alphabetically  
 &emsp;&emsp;&emsp;&emsp;&emsp;&emsp;1.2.1.1.4.3. Publish date  
 &emsp;&emsp;&emsp;&emsp;1.2.1.1.2. User shall be able to get feedback about a book.  
+&emsp;&emsp;&emsp;&emsp;&emsp;1.2.1.1.2.1. User shall be able to see the **comments** on a book.   
+&emsp;&emsp;&emsp;&emsp;&emsp;1.2.1.1.2.2. User shall be able to see the **ratings** on a book.    
 &emsp;&emsp;&emsp;1.2.1.2. User shall give information about books.  
 &emsp;&emsp;&emsp;&emsp;&emsp;1.2.1.2.1. User shall rate a book by;  
 &emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;1.2.1.2.1.1. Overall experience  
