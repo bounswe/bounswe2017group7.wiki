@@ -90,7 +90,8 @@
 * **Non-registered Admin:** An admin user that doesn't have an admin account yet but has an invitation code to create an admin account.
 * **Rate:** Telegram user's ratings for a certain book, each rate is a number from 1 to 5. 
 * **Recommendation:** suggesting books to the users according to the search parameters
-* **Register (Sign up):** Signing up with an email or username and password.
+* **Register (Sign up):** Signing up with an email or username and password.  
+* **Reply:** Used to describe the Bot's replies. A reply can have a sentence, images, buttons or hyperlinks.  
 * **System:** The software that is being developed.
 * **Telegram User:** Also referred as *user*, any user that chats with the *Bot* through Telegram.  
 * **Template:** Sentences that match the user sentences during chat.  
