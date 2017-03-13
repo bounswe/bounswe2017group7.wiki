@@ -68,9 +68,8 @@
 * **Template:** Sentences that match the user sentences during chat.  
 * **Node:** A group of sentences that have approximately the same meaning. Nodes make up the *conversation graph*.  
 * **Conversation Graph:** A preferred tree of the conversation. User may or may not follow the possible paths. The graph helps us with the performance, that is, we first search the templates that are more possible.  
-* **Comment:** Opinions of the registered users about the books. 
-* **Rate:** The impressions of the books that the registered users have read. 
-* **Comment:** Impressions about the book.
+* **Comment:** Telegram users's opinions about a certain book. 
+* **Rate:** Telegram user's ratings for a certain book, each rate is a number from 1 to 5. 
 * **Register (Sign up):** Signing up with an email or username and password.
 * **Log in (Sign in):** Registered users login to the system via e-mail or username and password.
 * **Action:** How to answer requests of the users in terms of the system
