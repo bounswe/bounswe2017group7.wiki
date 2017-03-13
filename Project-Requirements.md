@@ -78,19 +78,19 @@
 
 ## Glossary
 
-* **System:** The software that is being developed.
-* **Chatbot:** Our Book Bot which understands and answers chat messages.
-* **Bot:** Short for Book Bot / Chatbot.
-* **Telegram User:** Also referred as *user*, any user that chats with the *Bot* through Telegram.  
 * **Admin User:** Alse referred as *admin*, any user that has the privilige of modifying the system.   
-* **Non-registered Admin:** An admin user that doesn't have an admin account yet but has an invitation code to create an admin account.
-* **Template:** Sentences that match the user sentences during chat.  
-* **Node:** A group of sentences that have approximately the same meaning. Nodes make up the *conversation graph*.  
-* **Conversation Graph:** A preferred tree of the conversation. User may or may not follow the possible paths. The graph helps us with the performance, that is, we first search the templates that are more possible.  
-* **Comment:** Telegram users's opinions about a certain book. 
-* **Rate:** Telegram user's ratings for a certain book, each rate is a number from 1 to 5. 
-* **Register (Sign up):** Signing up with an email or username and password.
-* **Log in (Sign in):** Registered users login to the system via e-mail or username and password.
 * **Action:** How to answer requests of the users in terms of the system
-* **Recommendation:** suggesting books to the users according to the search parameters
+* **Bot:** Short for Book Bot / Chatbot.
+* **Chatbot:** Our Book Bot which understands and answers chat messages.
+* **Comment:** Telegram users's opinions about a certain book. 
+* **Conversation Graph:** A preferred tree of the conversation. User may or may not follow the possible paths. The graph helps us with the performance, that is, we first search the templates that are more possible.  
 * **Label:** Categorization of the books(?)
+* **Log in (Sign in):** Registered users login to the system via e-mail or username and password.
+* **Node:** A group of sentences that have approximately the same meaning. Nodes make up the *conversation graph*.  
+* **Non-registered Admin:** An admin user that doesn't have an admin account yet but has an invitation code to create an admin account.
+* **Rate:** Telegram user's ratings for a certain book, each rate is a number from 1 to 5. 
+* **Recommendation:** suggesting books to the users according to the search parameters
+* **Register (Sign up):** Signing up with an email or username and password.
+* **System:** The software that is being developed.
+* **Telegram User:** Also referred as *user*, any user that chats with the *Bot* through Telegram.  
+* **Template:** Sentences that match the user sentences during chat.  
