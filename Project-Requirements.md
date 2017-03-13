@@ -7,6 +7,7 @@
 &emsp;&emsp;1.1.3. It shall have a user profile structure.  
 &emsp;&emsp;&emsp;1.1.3.1. There shall be a generic *user* type, which is the type that allows users to chat with the *bot* through Telegram.  
 &emsp;&emsp;&emsp;1.1.3.2. There shall be an *admin* type, which is the type that allows admins to manage the *conversation graphs*, edit *templates* and *nodes* and modify everything in the system.    
+&emsp;&emsp;&emsp;1.1.3.3. There shall be a *moderator* type, which is the type that allows mods to see and flag comments, see and block users.    
 &emsp;&emsp;1.1.4. It shall be able to understand the requests from the natural language. This will be done by using *templates*.     
 &emsp;&emsp;1.1.5. It shall hold a *database* for feedbacks and user information.    
 &emsp;&emsp;1.1.6. It shall have a *conversation graph* to have a general track of the conversation.    
@@ -85,22 +86,22 @@
 &emsp;&emsp;&emsp;&emsp;1.2.3.3.4. Mods shall be able to block users.  
 
 2. Non Functional Requirements   
-&emsp;2.1. Speed  
+&emsp;2.1. **Speed**  
 &emsp;&emsp;2.1.2. Response time shall be fast enough for an average dialog, that is, no more than 5 seconds.   
-&emsp;2.2. Size  
+&emsp;2.2. **Size**  
 &emsp;&emsp;2.2.1. Bot shall use Telegram interface, therefore it doesn't require any additional installation space.  
 &emsp;&emsp;2.2.2. Admin panel shall be a website, therefore it doesn't require any additional installation place.  
-&emsp;2.3. Usage  
+&emsp;2.3. **Usage**  
 &emsp;&emsp;2.3.1. Bot shall be easy to use, there shall be no training time.  
 &emsp;&emsp;2.3.2. Bot shall understand natural language.    
-&emsp;2.4. Requirements  
-&emsp;&emsp;2.4.1. Bot needs internet connection to work.
+&emsp;2.4. **Requirements**  
+&emsp;&emsp;2.4.1. Bot needs internet connection to work.  
 &emsp;&emsp;2.4.2. User needs the Telegram app and a Telegram account to chat with the Bot.  
-&emsp;2.5. Failures  
+&emsp;2.5. **Failures**  
 &emsp;&emsp;2.5.1. If Bot fails to understand a sentence, it shall offer possible answers as a recovery strategy.  
 &emsp;&emsp;2.5.2. If Admin Panel website crushes, it shall ve recovered within a couple of hours.  
 &emsp;&emsp;2.5.3. If database fails, it shall be recovered with a back-up version.  
-&emsp;2.6. Target devices  
+&emsp;2.6. **Target devices**  
 &emsp;&emsp;2.6.1. Bot shall work on any mobile device that has the Telegram app.  
 &emsp;&emsp;2.6.2. Bot shall work on any device that can connect to Telegram web app via any browser.  
 &emsp;&emsp;2.6.3. Admin panel shall work on any device that has a browser.     
