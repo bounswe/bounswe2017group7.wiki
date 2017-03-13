@@ -44,7 +44,7 @@ Lisa successfully checks the comments and rating about the book she edited.
 ***
 ### Scenerio 3, Paul gives feedback  
 
-&emsp;Paul is a bookworm. His whole life is based on reading. He has blog where he analyzes all the books that he read. But there is not enough traffic to his blog. So he decides to find another platform where he can comment on books and rate them according to their qualification. From his friend Leonardo, he learns about the Book-o-Bot and he decides to give it a try. Paul opens the telegram and starts chatting with the bot. “I want to give feedbacks about the books that I’ve read.” says Paul. “Which book would you like to comment on?” asks the Book-o-Bot. “The Gambler.” Paul answers. Paul comments on the book and rates it with ease. At last, his experience will not be unseen no more thanks to Book-o-Bot.  
+&emsp;Paul is a bookworm. His whole life is based on reading. He has a blog where he analyzes all the books that he read. But there is not enough traffic to his blog. So he decides to find another platform where he can comment on books and rate them according to their qualification. From his friend Leonardo, he learns about the Book-o-Bot and he decides to give it a try. Paul opens the telegram and starts chatting with the bot. “I want to give feedbacks about the books that I’ve read.” says Paul. “Which book would you like to comment on?” asks the Book-o-Bot. “The Gambler.” Paul answers. Paul comments on the book and rates it with ease. At last, his experience will not be unseen no more thanks to Book-o-Bot.  
 
 **Actor:** Paul (A user who is registered to Telegram)  
 **Goal:** Giving feedback  
