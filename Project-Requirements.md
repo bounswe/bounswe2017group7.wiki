@@ -41,16 +41,13 @@
 &emsp;&emsp;&emsp;&emsp;1.2.1.3.1 User can get user recommendations by their book ratings.  
 &emsp;&emsp;&emsp;&emsp;1.2.1.3.2 User can see recommended users' book ratings and comments.  
 &emsp;&emsp;1.2.2. There will be admin users, referred as '**admins**'.    
-&emsp;&emsp;&emsp;1.2.2.1. Admins should be able to login to the system.   
-&emsp;&emsp;&emsp;&emsp;&emsp;1.2.2.1.1. Admins shall fill the username and password section to login.  
-&emsp;&emsp;&emsp;&emsp;&emsp;1.2.2.1.2. Admins should be able to check their account settings.  
-&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;1.2.2.1.2.1. Admins should be able to change their password from their account settings.  
-&emsp;&emsp;&emsp;1.2.2.2. Admins should be able sign up to the system via invitation code.  
-&emsp;&emsp;&emsp;1.2.2.3. Admins should be able to edit conversation graph.  (Remove?)  
-&emsp;&emsp;&emsp;1.2.2.4. Admins should be able to change the template section;   
-&emsp;&emsp;&emsp;&emsp;&emsp;1.2.2.4.1. Admins should be able to add new templates.    
-&emsp;&emsp;&emsp;&emsp;&emsp;1.2.2.4.2. Admins should be able to change the existing templates.    
-&emsp;&emsp;&emsp;&emsp;&emsp;1.2.2.4.3. Admin should be able to delete any existing template.   
+&emsp;&emsp;&emsp;1.2.2.1. Admins should be able to **login** to the system.   
+&emsp;&emsp;&emsp;&emsp;1.2.2.1.1. If the admin already has an account, s/he shall fill the username and password section to login.  
+&emsp;&emsp;&emsp;&emsp;1.2.2.1.2. If the admin is new, s/he shall enter the system by using a admin **invitation code**.  
+&emsp;&emsp;&emsp;1.2.2.2. Admins shall be able to check their **account settings**.  
+&emsp;&emsp;&emsp;&emsp;1.2.2.2.1. Admins shall be able to change their password.  
+&emsp;&emsp;&emsp;&emsp;1.2.2.2.2. Admins shall be able to change their profile photo.  
+&emsp;&emsp;&emsp;1.2.2.3. Admins shall be able to edit the **conversation graph**.      
 2. Non Functional Requirements   
 &emsp;2.1 Response time shall be fast enough for an average dialog. (No more than 5 sec delay.)   
 &emsp;2.2 App size shall be reasonable for mobile versions. (Say, less than 40mb)  
