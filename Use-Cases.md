@@ -30,7 +30,7 @@
 ### 3. Change Admin Settings  
 **Actor(s):** Admin  
 **Goal:** To change the current settings.  
-**Preconditions:** Having a valid admin account.
+**Preconditions:** Having a valid admin account.  
 **Steps:**  
 * After logging in the admin website, click admin profile button.  
 * To change the password:  
@@ -135,7 +135,7 @@
 ### 1. Get information about a book  
 **Actor(s):** User  
 **Goal:** To find a book that is specified by users criteria.  
-**Preconditions:** Having a telegram account.    
+**Preconditions:** User is logged in to the Telegram account.    
 **Steps:**  
 * Start conversation with the chatbot.  
 * Specify that search criteria is about getting information related to books.
@@ -147,7 +147,7 @@
 ### 2. Give information about a book  
 **Actor(s):** User  
 **Goal:** To comment and rate a book  
-**Preconditions:** Having a telegram account and started a conversation with the chatbot.     
+**Preconditions:** User is logged in to the Telegram account, and starts a conversation with the chatbot.     
 **Steps:**   
 * Specify that search criteria is about giving information related to books.  
 * Create a query to chatbot in order to comment or rate.  
@@ -168,7 +168,7 @@
 ### 4. Filter Results
 **Actor(s):** User  
 **Goal:** To filter the books with some criteria given by user while searching a book.  
-**Preconditions:** Having a telegram account and started a conversation with the chatbot.    
+**Preconditions:** User is logged in to the Telegram account and starts a conversation with the chatbot.    
 **Steps:**  
 * Create a query in order to narrow down the result which has given by the chatbot.(ref.)  
 * Click send.  
