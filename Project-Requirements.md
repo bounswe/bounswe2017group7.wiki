@@ -47,6 +47,7 @@
 &emsp;&emsp;&emsp;1.2.2.2. Admins shall be able to check their **account settings**.  
 &emsp;&emsp;&emsp;&emsp;1.2.2.2.1. Admins shall be able to change their password.  
 &emsp;&emsp;&emsp;&emsp;1.2.2.2.2. Admins shall be able to change their profile photo.  
+&emsp;&emsp;&emsp;&emsp;1.2.2.2.3. Admins shall be able to change their name and surname.  
 &emsp;&emsp;&emsp;1.2.2.3. Admins shall be able to edit the **conversation graph**.      
 &emsp;&emsp;&emsp;&emsp;1.2.2.3.1. Admins shall be able to manage **nodes**.  
 &emsp;&emsp;&emsp;&emsp;&emsp;1.2.2.3.1.1. Admins shall be able to *add* new nodes.  
