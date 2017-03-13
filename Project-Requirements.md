@@ -65,6 +65,7 @@
 * **Bot:** Short for Book Bot / Chatbot.
 * **Telegram User:** Also referred as *user*, any user that chats with the *Bot* through Telegram.  
 * **Admin User:** Alse referred as *admin*, any user that has the privilige of modifying the system.   
+* **Non-registered Admin:** An admin user that doesn't have an admin account yet but has an invitation code to create an admin account.
 * **Template:** Sentences that match the user sentences during chat.  
 * **Node:** A group of sentences that have approximately the same meaning. Nodes make up the *conversation graph*.  
 * **Conversation Graph:** A preferred tree of the conversation. User may or may not follow the possible paths. The graph helps us with the performance, that is, we first search the templates that are more possible.  
