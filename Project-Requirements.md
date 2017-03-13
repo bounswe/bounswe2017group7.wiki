@@ -31,16 +31,15 @@
 &emsp;&emsp;&emsp;&emsp;1.2.1.1.2. User shall be able to get feedback about a book.  
 &emsp;&emsp;&emsp;&emsp;&emsp;1.2.1.1.2.1. User shall be able to see the **comments** on a book.   
 &emsp;&emsp;&emsp;&emsp;&emsp;1.2.1.1.2.2. User shall be able to see the **ratings** on a book.    
-&emsp;&emsp;&emsp;1.2.1.2. User shall give information about books.  
-&emsp;&emsp;&emsp;&emsp;&emsp;1.2.1.2.1. User shall rate a book by;  
-&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;1.2.1.2.1.1. Overall experience  
-&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;1.2.1.2.1.2. Translation quality  
-&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;1.2.1.2.1.3. Price (is it worth the price?)  
-&emsp;&emsp;&emsp;&emsp;&emsp;1.2.1.2.2. User shall comment on a book.  
-&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;1.2.1.2.2.1. User shall comment on a spesific page or quote.  
-&emsp;&emsp;&emsp;1.2.1.3 User shall get user recommendation.  
-&emsp;&emsp;&emsp;&emsp;&emsp;1.2.1.3.1 User can get user recommendations by their book ratings.  
-&emsp;&emsp;&emsp;&emsp;&emsp;1.2.1.3.2 User can see recommended users' book ratings and comments.  
+&emsp;&emsp;&emsp;1.2.1.2. User shall be able to give information about books.  
+&emsp;&emsp;&emsp;&emsp;1.2.1.2.1. User shall be able to **rate** a book by;  
+&emsp;&emsp;&emsp;&emsp;&emsp;1.2.1.2.1.1. Overall experience  
+&emsp;&emsp;&emsp;&emsp;&emsp;1.2.1.2.1.2. Translation quality  
+&emsp;&emsp;&emsp;&emsp;&emsp;1.2.1.2.1.3. Price    
+&emsp;&emsp;&emsp;&emsp;1.2.1.2.2. User shall be able to **comment** on a book.  
+&emsp;&emsp;&emsp;1.2.1.3 User shall be able to get user recommendation.  
+&emsp;&emsp;&emsp;&emsp;1.2.1.3.1 User can get user recommendations by their book ratings.  
+&emsp;&emsp;&emsp;&emsp;1.2.1.3.2 User can see recommended users' book ratings and comments.  
 &emsp;&emsp;1.2.2. There will be admin users, referred as '**admins**'.    
 &emsp;&emsp;&emsp;1.2.2.1. Admins should be able to login to the system.   
 &emsp;&emsp;&emsp;&emsp;&emsp;1.2.2.1.1. Admins shall fill the username and password section to login.  
