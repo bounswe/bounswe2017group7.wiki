@@ -61,7 +61,10 @@
 &emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;1.2.2.3.1.3.2.2 Admins shall be able to edit the *reply images*.  
 &emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;1.2.2.3.1.3.2.3 Admins shall be able to edit the *reply buttons*.  
 &emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;1.2.2.3.1.3.2.4 Admins shall be able to edit the *reply hyperlinks*.  
-      
+&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;1.2.2.3.1.3.3. Admins shall be able to change the **parent** of a node.  
+&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;1.2.2.3.1.3.4. Admins shall be able to manage the **children** of a node.  
+&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;1.2.2.3.1.3.4.1. Admins shall be able to *add* new children to a node.  
+&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;1.2.2.3.1.3.4.2. Admins shall be able to *remove* children from a node.  
       
 2. Non Functional Requirements   
 &emsp;2.1 Response time shall be fast enough for an average dialog. (No more than 5 sec delay.)   
