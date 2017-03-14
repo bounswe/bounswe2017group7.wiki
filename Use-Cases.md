@@ -1,105 +1,105 @@
 ## Admin 
 ### 1. Login to Website  
 **Actor(s):** Admin  
-**Goal:** To login the admin website   
-**Preconditions:** To have a valid username and password  
+**Goal:** Logging in to the admin website   
+**Preconditions:** Having a valid username and password  
 **Steps:**  
-* Open the admin web page.  
-* Type username and password.  
-* Enter the system by clicking the 'Login' button.  
+* Admin opens the admin web page.  
+* Admin types his/her username and password.  
+* Admin enters the system by clicking the 'Login' button.  
 
 **Postconditions:** The user enters the main page.
 
 
 ### 2. Sign up to Website  
 **Actor(s):** Non-registered Admin  
-**Goal:** To register the system  
-**Preconditions:** To have an invitation code  
+**Goal:** Registering to the system  
+**Preconditions:** Having an invitation code  
 **Steps:**  
-*  Acquire an invitation code by contacting an admin.  
-*  Open the admin webpage.  
-*  Click to sign up button to go to sign up page.  
-*  Type a valid e-mail.  
-*  Type a valid username.(ref.)  
-*  Type a valid password and re-type the same password for confirmation.(ref.)  
-*  Type the acquired invitation code.  
-*  Click the sign up button to be registered.  
+*  Non registered admin acquires an invitation code by contacting an admin.  
+*  S/he opens the admin webpage.  
+*  S/he clicks to sign up button to go to sign up page.  
+*  S/he types in a valid e-mail.  
+*  S/he types in a valid username.(ref.)  
+*  S/he types in a valid password and re-type the same password for confirmation.(ref.)  
+*  S/he types in the acquired invitation code.  
+*  S/he clicks the sign up button to be registered.  
 
 **Postconditions:** The non-registered admin becomes an admin.  
 
 ### 3. Change Admin Settings  
 **Actor(s):** Admin  
-**Goal:** To change the current settings.  
+**Goal:** Changing the current settings.  
 **Preconditions:** Having a valid admin account.  
 **Steps:**  
-* After logging in the admin website, click admin profile button.  
+* After logging in the admin website, admin clicks the admin profile button.  
 * To change the password:  
-    *     Type the current password.  
-    *     Type a new valid password and re-type it.  
-    *     Click the update button.  
+    *     S/he types in the current password.  
+    *     S/he types in a new valid password and re-types it.  
+    *     S/he clicks the update button.  
 * To fill the personal information:  
-    *     Type name and surname.  
-    *     Click update button.  
+    *     S/he types in his/her name and surname.  
+    *     S/he clicks the update button.  
 * To upload a profile photo.
-    *     Click upload image button. 
-    *     Select an image from the device's library.  
-    *     Click update button.  
+    *     S/he clicks the upload image button. 
+    *     S/he selects an image from the device's library.  
+    *     S/he clicks the update button.  
 
 **Postconditions:** The admin has new profile settings.  
 
 ### 4. Create New Template  
 **Actor(s):** Admin  
-**Goal:** To create a new template.  
-**Preconditions:**  To be logged-in to the system.  
+**Goal:** Creating a new template.  
+**Preconditions:**  Being logged-in to the system.  
 **Steps:**  
-* Click add new template.  
-* Type the template giving proper variables and actions.  
-* Click save.  
+* Admin clicks add new template.  
+* S/he types the template giving proper variables and actions.  
+* S/he clicks save.  
 
 **Postconditions:** A new template is added to the database.  
 
 ### 5. Edit Template
 **Actor(s):** Admin  
-**Goal:** To edit an existing template.  
+**Goal:** Editing an existing template.  
 **Preconditions:**  Having an existing template and to be logged-in to the system.  
 **Steps:**  
-* Click the edit(pen) button next to the existing template.  
-* Change the template by typing a new one and adding new variables and actions.   
-* Click save.  
+* Admin clicks the edit(pen) button next to the existing template.  
+* S/he changes the template by typing a new one and adding new variables and actions.   
+* S/he clicks save.  
 
 **Postconditions:** The existing template is edited.  
 
 ### 6. Delete Template  
 **Actor(s):** Admin  
-**Goal:** To delete an existing template.  
+**Goal:** Deleting an existing template.  
 **Preconditions:**  Having an existing template and to be logged-in to the system.  
 **Steps:**  
-* Click the delete(cross) button next to an existing template.   
-* Click save.  
+* Admin clicks the delete(cross) button next to an existing template.   
+* S/he clicks save.  
 
 **Postconditions:** The existing template is deleted.  
 
 ## User  
 ### 1. Get information about a book  
 **Actor(s):** User  
-**Goal:** To find a book that is specified by users criteria.  
+**Goal:** Finding a book that is specified by users criteria.  
 **Preconditions:** User is logged in to the Telegram account.    
 **Steps:**  
-* Start conversation with the chatbot.  
-* Specify that search criteria is about getting information related to books.
-* Create a query to chatbot in order to get suggestions.  
-* Click send button.  
+* User starts conversation with the chatbot.  
+* S/he specifies that search criteria is about getting information related to books.
+* S/he creates a query to chatbot in order to get suggestions.  
+* S/he clicks send button.  
     
 **Postconditions:** Chatbot gives the information according to user's needs.  
   
 ### 2. Give information about a book  
 **Actor(s):** User  
-**Goal:** To comment and rate a book  
+**Goal:** Commenting and rating a book  
 **Preconditions:** User is logged in to the Telegram account, and starts a conversation with the chatbot.     
 **Steps:**   
-* Specify that search criteria is about giving information related to books.  
-* Create a query to chatbot in order to comment or rate.  
-* Click send button.  
+* User specifies that search criteria is about giving information related to books.  
+* S/he creates a query to chatbot in order to comment or rate.  
+* S/he clicks send button.  
 
 **Postconditions:** The information is recorded to the database.  
   
@@ -108,18 +108,18 @@
 **Goal:** Recommending another user to get a more detailed information about a book.  
 **Preconditions:** The book that user wants is recommended or rated by another user.   
 **Steps:**  
-* Create a query to chatbot to get recommendations about a specific book.  
-* Click send.    
+* S/he creates a query to chatbot to get recommendations about a specific book.  
+* S/he clicks send.    
 
 **Postconditions:** The information about the other user is shared with the user.  
 
 ### 4. Filter Results
 **Actor(s):** User  
-**Goal:** To filter the books with some criteria given by user while searching a book.  
+**Goal:** Filtering the books with some criteria given by user while searching a book.  
 **Preconditions:** User is logged in to the Telegram account and starts a conversation with the chatbot.    
 **Steps:**  
-* Create a query in order to narrow down the result which has given by the chatbot.(ref.)  
-* Click send.  
+* User creates a query in order to narrow down the result which has given by the chatbot.(ref.)  
+* S/he clicks send.  
 
 **Postconditions:** System database is filtered with the information given by user. 
 
