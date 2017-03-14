@@ -79,58 +79,6 @@
 
 **Postconditions:** The existing template is deleted.  
 
-### 7. Modify Variables  
-**Actor(s):** Admin  
-**Goal:** To edit and delete variables.  
-**Preconditions:** Having an existing variable and to be logged-in to the system.    
-**Steps:**  
-* Click variables button in the main page.  
-* To edit a variable:  
-    *     Click the edit(pen) button to change the variable's name.  
-    *     After changing the name, click confirm button to save the variable.  
-* To delete a variable:  
-    *     Click the delete(cross) button to delete the variable.  
-
-**Postconditions:** If variable is modified, variable is updated. If variable is deleted, variable is removed.
-
-### 8. Add Variables  
-**Actor(s):** Admin  
-**Goal:** To add a new variable.  
-**Preconditions:** To be logged-in to the system.   
-**Steps:**  
-* Click variables button in the main page.  
-* Type new variable's name in the appropriate text area.  
-* Click add button.  
-
-**Postconditions:** Variable is added.  
-
-### 9. Modify Actions  
-**Actor(s):** Admin  
-**Goal:** To edit and delete actions.  
-**Preconditions:** Having an existing action  and to be logged-in to the system.    
-**Steps:**  
-* Click actions button in the main page.  
-* To edit an action:  
-    *     Click the edit(pen) button to change the action's name.  
-    *     After changing the name, click confirm button to save the action.  
-* To delete a variable:  
-    *     Click the delete(cross) button to delete the action.  
-* Click save button.  
-
-**Postconditions:** If action is modified, action is updated. If action is deleted, action is removed.
-
-### 10. Add Actions  
-**Actor(s):** Admin  
-**Goal:** To add a new action.  
-**Preconditions:** To be logged-in to the system.    
-**Steps:**  
-* Click actions button in the main page.  
-* Click add action button.  
-* Type new action's name in the appropriate text area.  
-* Click save button.  
-
-**Postconditions:** Action is added.  
-
 ## User  
 ### 1. Get information about a book  
 **Actor(s):** User  
