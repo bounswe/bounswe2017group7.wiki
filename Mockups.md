@@ -47,3 +47,14 @@ After logging in, user is welcomed with a screen that has a menu on the left. Us
 **(19)**  
 **(20)**  
 **(21)**  
+
+
+## Actions
+!!! kısa bir açıklama !!!
+![](https://image.ibb.co/gqjMQa/actions.jpg) 
+**(1) :**   
+**(2) :**    
+
+
+  
+
