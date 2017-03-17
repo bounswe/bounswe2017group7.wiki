@@ -34,16 +34,16 @@
 **Steps:**  
 * After logging in the admin website, admin clicks the admin profile button.  
 * To change the password:  
-    *     S/he types in the current password.  
-    *     S/he types in a new valid password and re-types it.  
-    *     S/he clicks the update button.  
+    *   S/he types in the current password.  
+    *   S/he types in a new valid password and re-types it.  
+    *   S/he clicks the update button.  
 * To fill the personal information:  
-    *     S/he types in his/her name and surname.  
-    *     S/he clicks the update button.  
+    *   S/he types in his/her name and surname.  
+    *   S/he clicks the update button.  
 * To upload a profile photo.
-    *     S/he clicks the upload image button. 
-    *     S/he selects an image from the device's library.  
-    *     S/he clicks the update button.  
+    *   S/he clicks the upload image button. 
+    *   S/he selects an image from the device's library.  
+    *   S/he clicks the update button.  
 
 **Postconditions:** The admin has new profile settings.  
 
