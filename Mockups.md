@@ -3,7 +3,7 @@
 ## Login
 User first sees a login screen
 
-![](https://image.ibb.co/dRTUdv/admin_login.jpg) 
+![](https://ibb.co/dRTUdv/admin_login.jpg) 
 
 
 ## User Message Screen
