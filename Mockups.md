@@ -9,7 +9,7 @@ Admin User first sees a login screen
 **Forgot Password?:** If a registered user cannot remember his/her password, it goes to a page where the password can be reset.  
 
 ## Conversation Tree
-After logging in, user is welcomed with a screen that has a menu on the left. User can edit/remove/add new nodes from this screen. 
+After logging in, user is welcomed with a screen that has a menu on the left. User can edit/remove/add new nodes from this screen. When the cursor is on a node, the **Add**, **Edit** and **Delete** boxes appears.
 
 ![](https://image.ibb.co/iD9wQa/ctree.jpg)
 **(1) Add a child node**  
@@ -18,7 +18,6 @@ After logging in, user is welcomed with a screen that has a menu on the left. Us
 **(4) Search:** Searching a node name.  
 **(5) Log Out:** Registered user log out the system  
 
-## Edit Screen
-If user wants to add or edit a template, s/he clicks on the button next to the template and can alter the template via a simple interface
-
-![](https://image.ibb.co/i6Q8iv/edit.jpg)
+## Edit Nodes
+!!!!! kısa bir açıklama lazım !!!!!!
+![](https://image.ibb.co/kvhSWF/edit.jpg)
