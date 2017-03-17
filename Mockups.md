@@ -62,3 +62,11 @@ After logging in, user is welcomed with a screen that has a menu on the left. Us
 **(1) :**   
 **(2) :**    
 
+
+## Account Settings
+!!! kısa bir açıklama !!!
+![](https://image.ibb.co/fjXKBF/settings.jpg) 
+**(1) :**   
+**(2) :**    
+
+
