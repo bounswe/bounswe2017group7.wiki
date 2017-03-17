@@ -8,6 +8,11 @@ Admin User first sees a login screen
 **(2) Sign Up:** If an user is not registered on the system, it goes to a page where the user can be registered.  
 **Forgot Password?:** If a registered user cannot remember his/her password, it goes to a page where the password can be reset.  
 
+## Sign Up
+A form page opens for unregistered users.
+![](https://image.ibb.co/caZudv/admin_sign_up.jpg) 
+**Sign Up:** If an unregistered user completes the form appropriately, s/he registers to the system.
+
 ## Conversation Tree
 After logging in, user is welcomed with a screen that has a menu on the left. User can edit/remove/add new nodes from this screen. When the cursor is on a node, the **Add**, **Edit** and **Delete** boxes appears.
 
@@ -22,24 +27,23 @@ After logging in, user is welcomed with a screen that has a menu on the left. Us
 !!!!! kısa bir açıklama lazım !!!!!!
 ![](https://image.ibb.co/kvhSWF/edit.jpg)
 **(1)**  
-**(1)**  
-**(1)**  
-**(1)**  
-**(1)**  
-**(1)**  
-**(1)**  
-**(1)**  
-**(1)**  
-**(1)**  
-**(1)**  
-**(1)**  
-**(1)**  
-**(1)**  
-**(1)**  
-**(1)**  
-**(1)**  
-**(1)**  
-**(1)**  
-**(1)**  
-**(1)**  
-**(1)**  
+**(2)**  
+**(3)**  
+**(4)**  
+**(5)**  
+**(6)**  
+**(7)**  
+**(8)**  
+**(9)**  
+**(10)**  
+**(11)**  
+**(12)**  
+**(13)**  
+**(14)**  
+**(15)**  
+**(16)**  
+**(17)**  
+**(18)**  
+**(19)**  
+**(20)**  
+**(21)**  
