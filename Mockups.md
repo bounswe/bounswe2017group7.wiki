@@ -56,5 +56,9 @@ After logging in, user is welcomed with a screen that has a menu on the left. Us
 **(2) :**    
 
 
-  
+## Variables
+!!! kısa bir açıklama !!!
+![](https://image.ibb.co/knwqJv/variables.jpg) 
+**(1) :**   
+**(2) :**    
 
