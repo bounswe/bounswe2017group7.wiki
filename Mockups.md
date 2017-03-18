@@ -26,8 +26,8 @@ After logging in, user is welcomed with a screen that has a menu on the left. Us
 ## Edit Nodes
 !!!!! kısa bir açıklama lazım !!!!!!
 ![](https://image.ibb.co/kvhSWF/edit.jpg)
-**(1)**  
-**(2)**  
+**(1) Node Name:** Which displays on Conversation Tree.   
+**(2) Templates:**    
 **(3)**  
 **(4)**  
 **(5)**  
