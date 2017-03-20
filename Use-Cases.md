@@ -78,7 +78,7 @@
 
 **Postconditions:** The existing template is deleted.  
 
-### 7. Adding New Node    
+### 7. Add New Node    
 **Actor(s):** Admin  
 **Goal:** Adding a node to the conversation graph.   
 **Preconditions:**  Having logged in to the system and viewing the conversation graph.  
@@ -90,7 +90,7 @@
 
 **Postconditions:** A new node is created by the system with the given specifications.  
 
-### 8. Editing Node     
+### 8. Edit Node     
 **Actor(s):** Admin  
 **Goal:** Editing a node in the conversation graph.  
 **Preconditions:**  Having logged in to the system and viewing the conversation graph.  
@@ -106,7 +106,7 @@
 
 **Postconditions:** An existing node has been edited. 
  
-### 8. Deleting a Node    
+### 8. Delete Node    
 **Actor(s):** Admin  
 **Goal:** Deleting a node from the conversation graph.   
 **Preconditions:**  Having logged in to the system and viewing the conversation graph.  
@@ -117,7 +117,7 @@
 
 **Postconditions:** A node has been deleted from the conversation graph.  
 
-### 9. Search a Node    
+### 9. Search Node    
 **Actor(s):** Admin  
 **Goal:** Searching a node from the conversation graph.   
 **Preconditions:**  Having logged in to the system and viewing the conversation graph.  
