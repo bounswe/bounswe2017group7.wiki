@@ -8,8 +8,7 @@
 * Admin types his/her username and password.  
 * Admin enters the system by clicking the 'Login' button.  
 
-**Postconditions:** The user enters the main page.
-
+**Postconditions:** The user enters the main page.  
 
 ### 2. Sign up to Website  
 **Actor(s):** Non-registered Admin  
@@ -79,6 +78,54 @@
 
 **Postconditions:** The existing template is deleted.  
 
+### 7. Adding New Node    
+**Actor(s):** Admin  
+**Goal:** Adding a node to the conversation graph.   
+**Preconditions:**  Having logged in to the system and viewing the conversation graph.  
+**Steps:**  
+* Admin clicks to add button to add a new node.  
+* Admin may add a new start node.  
+* Admin may add a new child node.  
+* Admin may start a whole new node or add a new brach to an existing node.  
+
+**Postconditions:** A new node is created by the system with the given specifications.  
+
+### 8. Editing Node     
+**Actor(s):** Admin  
+**Goal:** Editing a node in the conversation graph.  
+**Preconditions:**  Having logged in to the system and viewing the conversation graph.  
+**Steps:**  
+* Admin clicks to edit button on an existing node.   
+* Admin may change the name of the node.  
+* Admin may change templates of the node.  
+* Admin may add or edit actions of the node.   
+* Admin may add or delete variables of the node.  
+* Admin may add or edit the reply of the node.  
+* Admin may add multiple replies to a node with adding conditions to them.  
+* Admin clicks save button to changes to be saved.  
+
+**Postconditions:** An existing node has been edited. 
+ 
+### 8. Deleting a Node    
+**Actor(s):** Admin  
+**Goal:** Deleting a node from the conversation graph.   
+**Preconditions:**  Having logged in to the system and viewing the conversation graph.  
+**Steps:**  
+* Admin clicks to delete button to delete a node.  
+* Admin may delete a start node with deleting the branches of it.  
+* Admin may delete a child node.  
+
+**Postconditions:** A node has been deleted from the conversation graph.  
+
+### 9. Search a Node    
+**Actor(s):** Admin  
+**Goal:** Searching a node from the conversation graph.   
+**Preconditions:**  Having logged in to the system and viewing the conversation graph.  
+**Steps:**  
+* Admin types the node name in the search area in order to find the node.  
+* Admin clicks enter.  
+
+**Postconditions:** Admin finds the node that s/he is looking for.  
 ## User  
 ### 1. Get information about a book  
 **Actor(s):** User  
