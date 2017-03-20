@@ -7,3 +7,5 @@ Project Libre
 
 PDF
 [Plan](https://drive.google.com/open?id=0BwBC9_NlVjAYbXBMZFZSQ05jMkU)
+
+[Gantt Chart](https://drive.google.com/file/d/0B0-Hx8Mgu2CIOUhvLVJtWm5wNm8/view?usp=sharing)
