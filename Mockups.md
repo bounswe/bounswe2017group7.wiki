@@ -42,11 +42,11 @@ A Node consists of Templates, Actions and Replies.
 **(14) Image:** Beside the reply, an image can also be sent by specifying the link.  
 **(15) Button:** Beside the reply, a button can also be sent by specifying the link.  
 **(16) Link:** Beside the reply, a link can also be sent.  
-**(17) Condition:**   
+**(17) Condition:** The condition for the reply.    
 **(18) Secondary Reply:** It is the second reply according to the _condition_.    
-**(19)**  
-**(20)**  
-**(21)**  
+**(19) Add Reply:** Adding a new reply.    
+**(20) Cancel:** Cancel changes.
+**(21) Save:** Save changes.  
 
 
 ## Actions
