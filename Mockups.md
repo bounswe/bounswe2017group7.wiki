@@ -32,7 +32,7 @@ A Node consists of Templates, Actions and Replies.
 **(4) Add Variable:** Adding a Variable. (For more information look at _Variables_)    
 **(5) Edit Template:** Editing the Template.  
 **(6) Delete Template:** Deleting the Template.    
-**(7) Actions:** When an appropriate request is received from the users, the corresponding codes will be executed such as _filtering, rating, commenting..._.  
+**(7) Actions:** When an appropriate request is received from the users, some corresponding codes will be executed such as _filtering, rating, commenting..._.  
 **(8) Add Action:** Adding a new Action.  
 **(9) Edit Action:** Editing the Action.    
 **(10) Delete Action:** Deleting the Action.    
@@ -45,15 +45,15 @@ A Node consists of Templates, Actions and Replies.
 **(17) Condition:** The condition for the reply.    
 **(18) Secondary Reply:** It is the second reply according to the _condition_.    
 **(19) Add Reply:** Adding a new reply.    
-**(20) Cancel:** Cancel changes.
+**(20) Cancel:** Cancel changes.  
 **(21) Save:** Save changes.  
 
 
 ## Actions
-!!! kısa bir açıklama !!!
+When an appropriate request is received from the users, some corresponding codes will be executed such as _filtering, rating, commenting..._. This page **is not changeable**. 
 ![](https://image.ibb.co/gqjMQa/actions.jpg) 
-**(1) :**   
-**(2) :**    
+**(1)** The Action
+**(2)** The definition of the Action    
 
 
 ## Variables
