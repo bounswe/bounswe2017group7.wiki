@@ -59,12 +59,12 @@ When an appropriate request is received from the users, some corresponding codes
 ## Variables
 The list of Variables. This page **is not changeable**. 
 ![](https://image.ibb.co/knwqJv/variables.jpg) 
-**(1) The Variable**   
-**(2) The definition of the Variable**    
+**(1)** The Variable   
+**(2)** The definition of the Variable    
 
 
 ## Account Settings
-!!! kısa bir açıklama !!!
+The Admin user can change his/hers current settings.
 ![](https://image.ibb.co/fjXKBF/settings.jpg)  
 
 
