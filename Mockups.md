@@ -24,26 +24,26 @@ After logging in, user is welcomed with a screen that has a menu on the left. Us
 **(5) Log Out:** Registered user log outs the system  
 
 ## Edit Node
-!!!!! kısa bir açıklama lazım !!!!!!
+A Node consists of Templates, Actions and Replies. 
 ![](https://image.ibb.co/kvhSWF/edit.jpg)
-**(1) Node Name:** Which displays on Conversation Tree.   
-**(2) Templates:**    
-**(3)**  
-**(4)**  
-**(5)**  
-**(6)**  
-**(7)**  
-**(8)**  
-**(9)**  
-**(10)**  
-**(11)**  
-**(12)**  
-**(13)**  
-**(14)**  
-**(15)**  
-**(16)**  
-**(17)**  
-**(18)**  
+**(1) Node Name:** Every Node has a name. It displays on Conversation Tree.    
+**(2) Templates:** Users can use multiple Templates for the same request.  
+**(3) Add Template:** Adding a new Template.  
+**(4) Add Variable:** Adding a Variable. (For more information look at _Variables_)    
+**(5) Edit Template:** Editing the Template.  
+**(6) Delete Template:** Deleting the Template.    
+**(7) Actions:** When an appropriate request is received from the users, the corresponding codes will be executed such as _filtering, rating, commenting..._.  
+**(8) Add Action:** Adding a new Action.  
+**(9) Edit Action:** Editing the Action.    
+**(10) Delete Action:** Deleting the Action.    
+**(11) Replies:** After the Actions are finished, Telegram Bot will give a reply. The reply may vary depending on the circumstances.  
+**(12) Primary Reply:** It is the first reply according to the _condition_.  
+**(13) Text:** The Reply will be given by Telegram Bot.    
+**(14) Image:** Beside the reply, an image can also be sent by specifying the link.  
+**(15) Button:** Beside the reply, a button can also be sent by specifying the link.  
+**(16) Link:** Beside the reply, a link can also be sent.  
+**(17) Condition:**   
+**(18) Secondary Reply:** It is the second reply according to the _condition_.    
 **(19)**  
 **(20)**  
 **(21)**  
