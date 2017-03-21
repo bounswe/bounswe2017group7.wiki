@@ -52,21 +52,19 @@ A Node consists of Templates, Actions and Replies.
 ## Actions
 When an appropriate request is received from the users, some corresponding codes will be executed such as _filtering, rating, commenting..._. This page **is not changeable**. 
 ![](https://image.ibb.co/gqjMQa/actions.jpg) 
-**(1)** The Action
+**(1)** The Action  
 **(2)** The definition of the Action    
 
 
 ## Variables
-!!! kısa bir açıklama !!!
+The list of Variables. This page **is not changeable**. 
 ![](https://image.ibb.co/knwqJv/variables.jpg) 
-**(1) :**   
-**(2) :**    
+**(1) The Variable**   
+**(2) The definition of the Variable**    
 
 
 ## Account Settings
 !!! kısa bir açıklama !!!
-![](https://image.ibb.co/fjXKBF/settings.jpg) 
-**(1) :**   
-**(2) :**    
+![](https://image.ibb.co/fjXKBF/settings.jpg)  
 
 
