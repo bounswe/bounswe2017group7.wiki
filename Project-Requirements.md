@@ -97,7 +97,7 @@
 &emsp;&emsp;2.4.2. User needs the Telegram app and a Telegram account to chat with the Bot.  
 &emsp;2.5. **Failures**  
 &emsp;&emsp;2.5.1. If Bot fails to understand a sentence, it shall offer possible answers as a recovery strategy.  
-&emsp;&emsp;2.5.2. If Admin Panel website crushes, it shall ve recovered within a couple of hours.  
+&emsp;&emsp;2.5.2. If Admin Panel website crushes, it shall be recovered within a couple of hours.  
 &emsp;&emsp;2.5.3. If database fails, it shall be recovered with a back-up version.  
 &emsp;2.6. **Target devices**  
 &emsp;&emsp;2.6.1. Bot shall work on any mobile device that has the Telegram app.  
