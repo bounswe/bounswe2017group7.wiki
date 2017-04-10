@@ -1,6 +1,4 @@
-## Project Requirements  
-
-1. Functional Requirements  
+### 1. Functional Requirements  
 &emsp;1.1. System Requirements  
 &emsp;&emsp;1.1.1. It shall use Telegram Chatbot API to communicate with *users* via Telegram.  
 &emsp;&emsp;1.1.2. It shall use Google Books API and/or Goodreads API to gather information about books.  
@@ -85,7 +83,7 @@
 &emsp;&emsp;&emsp;&emsp;1.2.3.3.3. Mods shall be able to see all the Telegram Users.  
 &emsp;&emsp;&emsp;&emsp;1.2.3.3.4. Mods shall be able to block users.  
 
-2. Non Functional Requirements   
+### 2. Non Functional Requirements   
 &emsp;2.1. **Speed**  
 &emsp;&emsp;2.1.2. Response time shall be fast enough for an average dialog, that is, no more than 5 seconds.   
 &emsp;2.2. **Size**  
