@@ -30,7 +30,7 @@
 * [Meeting 7 (07.04.2017)](https://github.com/bounswe/bounswe2017group7/wiki/Meeting-Note:-7-Apr-2017)  
 * [Meeting 8 (14.04.2017)](https://github.com/bounswe/bounswe2017group7/wiki/Meeting-Note:-14-Apr-2017)  
 * [Meeting 9 (21.04.2017)](https://github.com/bounswe/bounswe2017group7/wiki/Meeting-Note:-21-Apr-2017)  
-* [Meeting 10 (5.05.2017)](https://github.com/bounswe/bounswe2017group7/wiki/Meeting-Note:-05-May-2017)  
+* [Meeting 10 (5.05.2017)](https://github.com/bounswe/bounswe2017group7/wiki/Meeting-Note:-5-May-2017)  
 
 ## Group Members
 * [Ahmet Cihat Toplutaş](https://github.com/bounswe/bounswe2017group7/wiki/Ahmet-Cihat-Topluta%C5%9F)
