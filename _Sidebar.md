@@ -15,6 +15,9 @@
 * [Admin Mockup](https://github.com/bounswe/bounswe2017group7/wiki/Mockups)
 * [User Mockup](https://github.com/bounswe/bounswe2017group7/wiki/User-Mockup)
 
+## Project Testing
+* [Test Cases](https://github.com/bounswe/bounswe2017group7/wiki/Test-Cases)
+
 ## Research
 * [API Research Assignment](https://github.com/bounswe/bounswe2017group7/wiki/A-Research-on-Yoda-Speak-API)  
 
