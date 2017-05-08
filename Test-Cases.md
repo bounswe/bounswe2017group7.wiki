@@ -532,4 +532,52 @@
     <td></td>
   </tr>
 </table>  
+
+## **Test Case ID:** DELETE_TEMPLATE
+
+**Test Priority:** Moderate
+
+**Test Scenario:** Admin can delete an existing template.
+
+**Test Purpose:** Tests if the admin successfully edit a template.
+
+**Designed by:** Ebru Zorlu
+
+**Design date:** 08.05.2017
+
+**Executed by:**
+
+**Execution date:**
+
+**Related Requirements:** 1.2.2.3.1.3.1.2
+
+**Preconditions:** Having an existing template and to be logged-in to the system.
+
+<table>
+  <tr>
+    <th>Steps</th>
+    <th>Test Steps</th>
+    <th>Test Data</th>
+    <th>Expected Data</th>
+    <th>Actual Output</th>
+
+  </tr>
+  <tr>
+    <td>1</td>
+    <td>Reaching an existing template.</td>
+    <td>Admin clicks the delete(cross) button next to an existing template.</td>
+    <td>System asks "Dou you want to delete the template?" </td>
+    <td></td>
+  
+  </tr>
+
+  <tr>
+    <td>2</td>
+    <td>If admin says "Yes I want to delete", S/he can click save.</td>
+    <td>S/he clicks save.</td>
+    <td>The existing template is deleted.</td>
+    <td></td>
+  </tr>
+  
+</table>
   
