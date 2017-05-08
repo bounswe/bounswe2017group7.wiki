@@ -51,7 +51,8 @@
 &emsp;&emsp;&emsp;&emsp;1.2.2.3.1. Admins shall be able to manage **nodes**.  
 &emsp;&emsp;&emsp;&emsp;&emsp;1.2.2.3.1.1. Admins shall be able to *add* new nodes.  
 &emsp;&emsp;&emsp;&emsp;&emsp;1.2.2.3.1.2. Admins shall be able to *remove* nodes.  
-&emsp;&emsp;&emsp;&emsp;&emsp;1.2.2.3.1.3. Admins shall be able to *edit* nodes.    
+&emsp;&emsp;&emsp;&emsp;&emsp;1.2.2.3.1.3. Admins shall be able to *edit* nodes.
+&emsp;&emsp;&emsp;&emsp;&emsp;1.2.2.3.1.4. Admins shall be able to *search* for spesific nodes.        
 &emsp;&emsp;&emsp;&emsp;&emsp;&emsp;1.2.2.3.1.3.1. Admins shall be able to manage **templates** of a node.  
 &emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;1.2.2.3.1.3.1.1. Admins shall be able to *add* new templates to a node.  
 &emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;1.2.2.3.1.3.1.2. Admins shall be able to *remove* templates from a node.  
