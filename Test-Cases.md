@@ -177,9 +177,9 @@
 
 **Test Purpose:** To test if the admin is able to enter the system without having trouble. 
 
-**Designed by:** 
+**Designed by:** Çağdaş Tombul
 
-**Design date:** 
+**Design date:** 08.05.2017
 
 **Executed by:**
 
@@ -224,9 +224,9 @@
 
 **Test Purpose:** To test if a non-registered admin is able to sign up the system without having trouble. 
 
-**Designed by:** 
+**Designed by:** Çağdaş Tombul
 
-**Design date:** 
+**Design date:** 08.05.2017
 
 **Executed by:**
 
@@ -327,9 +327,9 @@
 
 **Test Purpose:** To test if the admin is able to change the settings correctly. 
 
-**Designed by:** 
+**Designed by:** Çağdaş Tombul
 
-**Design date:** 
+**Design date:** 08.05.2017
 
 **Executed by:**
 
