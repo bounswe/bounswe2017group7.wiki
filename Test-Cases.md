@@ -316,6 +316,68 @@
     <td>New template added succesfully. </td>
     <td></td>
   </tr>
+</table>
+
+
+## **Test Case ID:** CHANGE_ADMIN_SETTINGS
+
+**Test Priority:** Moderate
+
+**Test Scenario:** Admin wants to change his/her settings.
+
+**Test Purpose:** To test if the admin is able to change the settings correctly. 
+
+**Designed by:** 
+
+**Design date:** 
+
+**Executed by:**
+
+**Execution date:**
+
+**Related Requirements:** 
+
+**Preconditions:** Having a valid admin account.
+
+<table>
+  <tr>
+    <th>Steps</th>
+    <th>Test Steps</th>
+    <th>Test Data</th>
+    <th>Expected Data</th>
+    <th>Actual Output</th>
+
+  </tr>
+  <tr>
+    <td>1</td>
+    <td>Reaching profile page.</td>
+    <td>Admin clicks the profile page button to view his/her profile.</td>
+    <td>Profile page is opened.</td>
+    <td></td>
   
-  
+  </tr>
+
+  <tr>
+    <td>2</td>
+    <td>Changing password.</td>
+    <td>Admin types the old password, a new pssword, and retypes it.</td>
+    <td>If all data is valid, s/he changes his/her password.</td>
+    <td></td>
+  </tr>
+
+  <tr>
+    <td>3</td>
+    <td>Filling personal information.</td>
+    <td>Admin can enter his/her name and surname.</td>
+    <td>His/her information is updated.</td>
+    <td></td>
+  </tr>
+
+  <tr>
+    <td>4</td>
+    <td>Updating profile photo.</td>
+    <td>Admin selects a photo and clicks the update button.</td>
+    <td>His/her profile photo is updated.</td>
+    <td></td>
+  </tr>
 </table>
