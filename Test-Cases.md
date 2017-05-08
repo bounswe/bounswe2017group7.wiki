@@ -566,7 +566,7 @@
     <td>1</td>
     <td>Reaching an existing template.</td>
     <td>Admin clicks the delete(cross) button next to an existing template.</td>
-    <td>System asks "Dou you want to delete the template?" </td>
+    <td>System asks "Do you want to delete the template?" </td>
     <td></td>
   
   </tr>
