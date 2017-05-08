@@ -14,7 +14,7 @@
 
 **Execution date:**
 
-**Related Requirements:** 
+**Related Requirements:**  1.1.1. , 1.1.2. , 1.1.4. , 1.1.6. , 1.2.1.1.1.1.2. , 1.2.1.1.1.1.5. , 1.2.1.1.4.1.
 
 **Preconditions:** User is logged in to the Telegram account.
 
