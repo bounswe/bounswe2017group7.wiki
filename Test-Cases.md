@@ -435,6 +435,101 @@
     <td>The template is editted succesfully.</td>
     <td></td>
   </tr>
-  
-  
 </table>
+
+## **Test Case ID:** ADDING_NEW_NODE
+
+**Test Priority:** Moderate
+
+**Test Scenario:** Admin wants to add new node to conversation graph.
+
+**Test Purpose:** To test if the nodes are added successfully to the conversation graph.
+
+**Designed by:** Ali Goksu Ozkan 
+
+**Design date:** 08.05.2017
+
+**Executed by:**
+
+**Execution date:**
+
+**Related Requirements:** 1.2.2.3.1.1.
+
+**Preconditions:** Having a valid admin account and logging into the website with that account, viewing the conversation graph.
+
+<table>
+  <tr>
+    <th>Steps</th>
+    <th>Test Steps</th>
+    <th>Test Data</th>
+    <th>Expected Data</th>
+    <th>Actual Output</th>
+
+  </tr>
+  <tr>
+    <td>1</td>
+    <td>Adding a node</td>
+    <td>Admin clicks on add new node to some node as child node.</td>
+    <td>Adding node page is opened.</td>
+    <td></td>
+  
+  </tr>
+
+  <tr>
+    <td>2</td>
+    <td>Filling the node adding page.</td>
+    <td>Admin writes the name of the node, creates templates, actions and replies of this node. After filling clicks on save button.</td>
+    <td>Node is added to the conversation graph.</td>
+    <td></td>
+  </tr>
+</table>  
+  
+
+
+## **Test Case ID:** EDIT_NODE
+
+**Test Priority:** Moderate
+
+**Test Scenario:** Admin wants to edit a node to conversation graph.
+
+**Test Purpose:** To test if the admins can edit nodes on the conversation graph.
+
+**Designed by:** Ali Goksu Ozkan 
+
+**Design date:** 08.05.2017
+
+**Executed by:**
+
+**Execution date:**
+
+**Related Requirements:** 1.2.2.3.1.3.
+
+**Preconditions:** Having a valid admin account and logging into the website with that account, viewing the conversation graph.
+
+<table>
+  <tr>
+    <th>Steps</th>
+    <th>Test Steps</th>
+    <th>Test Data</th>
+    <th>Expected Data</th>
+    <th>Actual Output</th>
+
+  </tr>
+  <tr>
+    <td>1</td>
+    <td>Editing a node</td>
+    <td>Admin clicks on edit the node which is wanted to be edited.</td>
+    <td>Editing node page is opened.</td>
+    <td></td>
+  
+  </tr>
+
+  <tr>
+    <td>2</td>
+    <td>Filling the node editing page.</td>
+    <td>Admin modifies some or all the followings; the name of the node, templates, actions and replies of this node. After filling clicks on save button.</td>
+    <td>The node is edited.</td>
+    <td></td>
+  </tr>
+</table>  
+  
