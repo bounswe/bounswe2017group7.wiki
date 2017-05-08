@@ -111,7 +111,7 @@
   
 </table>  
   
-## **Test Case ID:**  COMMT_BOOK
+## **Test Case ID:**  COMMENT_BOOK
 
 **Test Priority:** Moderate
 
@@ -167,6 +167,126 @@
   
   
 </table>  
+
+## **Test Case ID:** RECOMMEND_USER
+
+**Test Priority:** Moderate
+
+**Test Scenario:** User wants to have user recommendations who can give detailed information about the book s/he was searching.
+
+**Test Purpose:** To test if the bot gives user recommendations (rates and comments) who is already rated the same searched book.
+
+**Designed by:** Salih Sevgican 
+
+**Design date:** 08.05.2017
+
+**Executed by:**
+
+**Execution date:**
+
+**Related Requirements:** 1.2.1.3
+
+**Preconditions:** The book that user wants is recommended or rated by another user..
+
+<table>
+  <tr>
+    <th>Steps</th>
+    <th>Test Steps</th>
+    <th>Test Data</th>
+    <th>Expected Data</th>
+    <th>Actual Output</th>
+
+  </tr>
+  <tr>
+    <td>1</td>
+    <td>Creating the query.</td>
+    <td>"I'd like to get user recommendations about a book."</td>
+    <td>"Allright. Which book you want to get recommendations about?"</td>
+    <td></td>
+  
+  </tr>
+
+  <tr>
+    <td>2</td>
+    <td>Specify the book.</td>
+    <td>"Lord of the Rings Two Towers written by J.R.R. Tolkien"</td>
+    <td>" Here is the user recommendation whose rating for this book is similar to yours: 
+    
+    Rating: 4 out of 5
+
+    Comments: This book is my favourite among the triple books of Lord of the Rings. Very deep story and everything is 
+    getting complicated in this one. I've read whole book in a time of breathing."
+
+</td>
+    <td></td>
+  </tr>
+
+</table>
+
+## **Test Case ID:** FILTER_BOOKS
+
+**Test Priority:** High
+
+**Test Scenario:** Filtering the books with some criteria given by user while searching a book.
+
+**Test Purpose:** To test if the bot  correctly filters the data with some certain options given by user.  
+
+**Designed by:** Salih Sevgican
+
+**Design date:** 08.05.2017
+
+**Executed by:**
+
+**Execution date:**
+
+**Related Requirements:** 1.2.1.1.1.1
+
+**Preconditions:** User must be logged in to the Telegram account and starts a conversation with the chatbot.
+
+<table>
+  <tr>
+    <th>Steps</th>
+    <th>Test Steps</th>
+    <th>Test Data</th>
+    <th>Expected Data</th>
+    <th>Actual Output</th>
+
+  </tr>
+  <tr>
+    <td>1</td>
+    <td>Searching a book</td>
+    <td>"Can you find me an action book?"</td>
+    <td>"I have found 1723 action books. Do you want to add any more spesifications or do you want to see the results?"</td>
+  
+  </tr>
+
+  <tr>
+    <td>2</td>
+    <td>Try to narrow down the results.</td>
+    <td>"I want to add more spesifications"</td>
+    <td>"Sure. What is your criterias ?"</td>
+    <td></td>
+  </tr>
+
+
+  <tr>
+    <td>3</td>
+    <td>Declare the spesifications</td>
+    <td>"Show the ones that published after 2013, cheaper than 20 dollars and english books"</td>
+    <td>"I have found 23 action books. Do you want to add any more spesifications or do you want to see the results?"</td>
+    <td></td>
+  </tr>
+
+<tr>
+    <td>4</td>
+    <td>Finalization</td>
+    <td>"Show the results."</td>
+    <td>"OK. <i>http://bit.ly/4tgcfv1</i>"</td>
+    <td></td>
+  </tr>
+
+</table>  
+  
   
 
 ## **Test Case ID:** LOGIN_TO_WEBSITE
@@ -596,6 +716,46 @@
 
 </table>  
 
+## **Test Case ID:** SEARCH_NODE
+
+**Test Priority:** Moderate
+
+**Test Scenario:** Admin wants to search a node from conversation graph.
+
+**Test Purpose:** To test if the admins can search spesific nodes from the conversation graph.
+
+**Designed by:** Salih Sevgican 
+
+**Design date:** 08.05.2017
+
+**Executed by:**
+
+**Execution date:**
+
+**Related Requirements:** 1.2.2.3.1.4.
+
+**Preconditions:** Having a valid admin account and logging into the website with that account, viewing the conversation graph.
+
+<table>
+  <tr>
+    <th>Steps</th>
+    <th>Test Steps</th>
+    <th>Test Data</th>
+    <th>Expected Data</th>
+    <th>Actual Output</th>
+
+  </tr>
+  <tr>
+    <td>1</td>
+    <td>Searching a node</td>
+    <td>Admin writes the spesifications of a node in to the search area</td>
+    <td>A list of nodes which meet the spesifications appears .</td>
+    <td></td>
+  
+  </tr>
+  
+</table>  
+
 
 ## **Test Case ID:** DELETE_TEMPLATE
 
@@ -645,125 +805,5 @@
   
 </table>
 
-------------------------------------------
-## **Test Case ID:** RECOMMEND_USER
-
-**Test Priority:** Moderate
-
-**Test Scenario:** User wants to have user recommendations who can give detailed information about the book s/he was searching.
-
-**Test Purpose:** To test if the bot gives user recommendations (rates and comments) who is already rated the same searched book.
-
-**Designed by:** 
-
-**Design date:** 
-
-**Executed by:**
-
-**Execution date:**
-
-**Related Requirements:** 
-
-**Preconditions:** The book that user wants is recommended or rated by another user..
-
-<table>
-  <tr>
-    <th>Steps</th>
-    <th>Test Steps</th>
-    <th>Test Data</th>
-    <th>Expected Data</th>
-    <th>Actual Output</th>
-
-  </tr>
-  <tr>
-    <td>1</td>
-    <td>Creating the query.</td>
-    <td>"I'd like to get user recommendations about a book."</td>
-    <td>"Allright. Which book you want to get recommendations about?"</td>
-    <td></td>
-  
-  </tr>
-
-  <tr>
-    <td>2</td>
-    <td>Specify the book.</td>
-    <td>"Lord of the Rings Two Towers written by J.R.R. Tolkien"</td>
-    <td>" Here is the user recommendation whose rating for this book is similar to yours: 
-    
-    Rating: 4 out of 5
-
-    Comments: This book is my favourite among the triple books of Lord of the Rings. Very deep story and everything is 
-    getting complicated in this one. I've read whole book in a time of breathing."
-
-</td>
-    <td></td>
-  </tr>
-
-</table>
-
-## **Test Case ID:** FILTER_BOOKS
-
-**Test Priority:** High
-
-**Test Scenario:** Filtering the books with some criteria given by user while searching a book.
-
-**Test Purpose:** To test if the bot  correctly filters the data with some certain options given by user.  
-
-**Designed by:** 
-
-**Design date:** 
-
-**Executed by:**
-
-**Execution date:**
-
-**Related Requirements:** 
-
-**Preconditions:** User must be logged in to the Telegram account and starts a conversation with the chatbot.
-
-<table>
-  <tr>
-    <th>Steps</th>
-    <th>Test Steps</th>
-    <th>Test Data</th>
-    <th>Expected Data</th>
-    <th>Actual Output</th>
-
-  </tr>
-  <tr>
-    <td>1</td>
-    <td>Searching a book</td>
-    <td>"Can you find me an action book?"</td>
-    <td>"I have found 1723 action books. Do you want to add any more spesifications or do you want to see the results?"</td>
-  
-  </tr>
-
-  <tr>
-    <td>2</td>
-    <td>Try to narrow down the results.</td>
-    <td>"I want to add more spesifications"</td>
-    <td>"Sure. What is your criterias ?"</td>
-    <td></td>
-  </tr>
-
-
-  <tr>
-    <td>3</td>
-    <td>Declare the spesifications</td>
-    <td>"Show the ones that published after 2013, cheaper than 20 dollars and english books"</td>
-    <td>"I have found 23 action books. Do you want to add any more spesifications or do you want to see the results?"</td>
-    <td></td>
-  </tr>
-
-<tr>
-    <td>4</td>
-    <td>Finalization</td>
-    <td>"Show the results."</td>
-    <td>"OK. <i>http://bit.ly/4tgcfv1</i>"</td>
-    <td></td>
-  </tr>
-
-</table>  
-  
 
   
