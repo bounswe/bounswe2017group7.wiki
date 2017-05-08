@@ -387,19 +387,19 @@
 
 **Test Priority:** High
 
-**Test Scenario:** Admin can create a new template.
+**Test Scenario:** Admin wants to create a new template.
 
-**Test Purpose:** Tests if the admin successfully create a new template.
+**Test Purpose:** To test if new template is added succesfully.
 
 **Designed by:** Ebru Zorlu
 
-**Design date:** 
+**Design date:** 08.05.2017
 
 **Executed by:**
 
 **Execution date:**
 
-**Related Requirements:** 
+**Related Requirements:** 1.2.2.3.1.3.1, 1.2.2.3.1.3.1.1
 
 **Preconditions:** Admin is logged in to the admin panel.
 
@@ -414,7 +414,7 @@
   </tr>
   <tr>
     <td>1</td>
-    <td>Creating new template.</td>
+    <td>Adding a new template to a node.</td>
     <td>Admin clicks add new template. </td>
     <td>In admin panel a template box is opened. </td>
     <td></td>
@@ -425,15 +425,15 @@
     <td>2</td>
     <td>Typing variables and actions.</td>
     <td>S/he types the template giving proper variables and actions.</td>
-    <td>New template is created.</td>
+    <td>If typed values are valid, the template is ready to save. </td>
     <td></td>
   </tr>
 
   <tr>
     <td>3</td>
-    <td>After finishing typing template, admin should save it.</td>
+    <td>Saving the template adding new template page.</td>
     <td>S/he clicks save.</td>
-    <td>New template added succesfully. </td>
+    <td>New template is succesfully added to conservation graph. </td>
     <td></td>
   </tr>
 </table>
@@ -506,9 +506,9 @@
 
 **Test Priority:** Moderate
 
-**Test Scenario:** Admin can update an existing template.
+**Test Scenario:** Admin wants to update an existing template.
 
-**Test Purpose:** Tests if the admin successfully edit a template.
+**Test Purpose:** To test if the admin can successfully edit the template.
 
 **Designed by:** Ebru Zorlu
 
@@ -518,7 +518,7 @@
 
 **Execution date:**
 
-**Related Requirements:** 1.1.3.2., 1.1.4., 1.2.2.3.1.3.1, 1.2.2.3.1.3.1.1., 1.2.2.3.1.3.1.2.,
+**Related Requirements:** 1.2.2.3.1.3.1
 
 **Preconditions:** Having an existing template and to be logged-in to the system.
 
@@ -533,8 +533,8 @@
   </tr>
   <tr>
     <td>1</td>
-    <td>Reaching a existing template.</td>
-    <td> Admin clicks the edit(pen) button next to the existing template.</td>
+    <td>Editing a existing template.</td>
+    <td>Admin clicks the edit(pen) button next to the existing template.</td>
     <td>A panel page is opened for modifying the template. </td>
     <td></td>
   
@@ -544,17 +544,65 @@
     <td>2</td>
     <td>Typing and updating the template.</td>
     <td>S/he changes the template by typing a new one and adding new variables and actions.</td>
-    <td>Editing template is finished. </td>
+    <td>If modified fields are valid they are ready to save. </td>
     <td></td>
   </tr>
 
   <tr>
     <td>3</td>
-    <td>After finishing typing admin should save her/his work.</td>
+    <td>Saving the template edit page.</td>
     <td>S/he clicks save.</td>
     <td>The template is editted succesfully.</td>
     <td></td>
   </tr>
+</table>
+
+## **Test Case ID:** DELETE_TEMPLATE
+
+**Test Priority:** Moderate
+
+**Test Scenario:** Admin wants to delete a template.
+
+**Test Purpose:** To test if the admin can delete template of a node from conservation graph.
+
+**Designed by:** Ebru Zorlu
+
+**Design date:** 08.05.2017
+
+**Executed by:**
+
+**Execution date:**
+
+**Related Requirements:** 1.2.2.3.1.3.1.2
+
+**Preconditions:** Having an existing template and to be logged-in to the system.
+
+<table>
+  <tr>
+    <th>Steps</th>
+    <th>Test Steps</th>
+    <th>Test Data</th>
+    <th>Expected Data</th>
+    <th>Actual Output</th>
+
+  </tr>
+  <tr>
+    <td>1</td>
+    <td>Deleting a template.</td>
+    <td>Admin clicks the delete(cross) button next to an existing template.</td>
+    <td>System opens a dialog and asks "Do you want to delete this template?" </td>
+    <td></td>
+  
+  </tr>
+
+  <tr>
+    <td>2</td>
+    <td>Completing the delete operation.</td>
+    <td>S/he clicks yes on confirmation dialog.</td>
+    <td>The template is succesfully deleted.</td>
+    <td></td>
+  </tr>
+  
 </table>
 
 ## **Test Case ID:** ADDING_NEW_NODE
@@ -757,53 +805,7 @@
 </table>  
 
 
-## **Test Case ID:** DELETE_TEMPLATE
 
-**Test Priority:** Moderate
-
-**Test Scenario:** Admin can delete an existing template.
-
-**Test Purpose:** Tests if the admin successfully edit a template.
-
-**Designed by:** Ebru Zorlu
-
-**Design date:** 08.05.2017
-
-**Executed by:**
-
-**Execution date:**
-
-**Related Requirements:** 1.2.2.3.1.3.1.2
-
-**Preconditions:** Having an existing template and to be logged-in to the system.
-
-<table>
-  <tr>
-    <th>Steps</th>
-    <th>Test Steps</th>
-    <th>Test Data</th>
-    <th>Expected Data</th>
-    <th>Actual Output</th>
-
-  </tr>
-  <tr>
-    <td>1</td>
-    <td>Reaching an existing template.</td>
-    <td>Admin clicks the delete(cross) button next to an existing template.</td>
-    <td>System asks "Do you want to delete the template?" </td>
-    <td></td>
-  
-  </tr>
-
-  <tr>
-    <td>2</td>
-    <td>If admin says "Yes I want to delete", S/he can click save.</td>
-    <td>S/he clicks save.</td>
-    <td>The existing template is deleted.</td>
-    <td></td>
-  </tr>
-  
-</table>
 
 
   
