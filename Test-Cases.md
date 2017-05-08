@@ -271,7 +271,7 @@
 
 **Test Purpose:** Tests if the admin successfully create a new template.
 
-**Designed by: Ebru Zorlu
+**Designed by:** Ebru Zorlu
 
 **Design date:** 
 
