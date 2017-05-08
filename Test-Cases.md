@@ -51,9 +51,66 @@
     <td>"OK. Jurassic Park by Michael Crichton, <i>http://bit.ly/2pm8gv4</i>"</td>
     <td></td>
   </tr>
+</table>  
+  
+
+## **Test Case ID:**  RATE_BOOK
+
+**Test Priority:** Moderate
+
+**Test Scenario:** User wants to rate a book.
+
+**Test Purpose:** To test if the bot can save the rating that is posted by the user.
+
+**Designed by:** 
+
+**Design date:** 
+
+**Executed by:**
+
+**Execution date:**
+
+**Related Requirements:** 
+
+**Preconditions:** User is logged in to the Telegram account, and starts a conversation with the chatbot.
+
+<table>
+  <tr>
+    <th>Steps</th>
+    <th>Test Steps</th>
+    <th>Test Data</th>
+    <th>Expected Data</th>
+    <th>Actual Output</th>
+
+  </tr>
+  <tr>
+    <td>1</td>
+    <td>Specifying the action.</td>
+    <td>"I want to rate a book."</td>
+    <td>"OK. Which book would you like to rate?"</td>
+    <td></td>
+  
+  </tr>
+
+  <tr>
+    <td>2</td>
+    <td>Specifying the book.</td>
+    <td>"I want to rate "The Code Book" by Simon Singh."</td>
+    <td>"OK. What is your rating for "The Code Book" from 1 to 5?"</td>
+    <td></td>
+  </tr>
+
+  <tr>
+    <td>3</td>
+    <td>Rating.</td>
+    <td>"I rate it 4 points."</td>
+    <td>"Your rating has been saved. Thank you for your feedback."</td>
+    <td></td>
+  </tr>
   
   
-</table>
+</table>  
+  
 
 ## **Test Case ID:** LOGIN_TO_WEBSITE
 
