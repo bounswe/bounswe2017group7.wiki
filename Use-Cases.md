@@ -152,13 +152,13 @@
   
 ### 3. Get User Recommendations  
 **Actor(s):** User  
-**Goal:** Recommending another user to get a more detailed information about a book.  
+**Goal:** Recommending another user by showing his/her ratings and commends to get a more detailed information about a book.  
 **Preconditions:** The book that user wants is recommended or rated by another user.   
 **Steps:**  
 * S/he creates a query to chatbot to get recommendations about a specific book.  
 * S/he clicks send.    
 
-**Postconditions:** The information about the other user is shared with the user.  
+**Postconditions:** The information of ratings and commends of the other user is shared with the current user.  
 
 ### 4. Filter Results
 **Actor(s):** User  
