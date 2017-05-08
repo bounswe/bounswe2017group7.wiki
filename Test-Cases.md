@@ -70,7 +70,7 @@
 
 **Execution date:**
 
-**Related Requirements:** 
+**Related Requirements:** 1.1.1. , 1.1.4. , 1.1.5. , 1.1.6. , 1.2.1.2.1.
 
 **Preconditions:** User is logged in to the Telegram account, and starts a conversation with the chatbot.
 
@@ -111,7 +111,7 @@
   
 </table>  
   
-## **Test Case ID:**  COMMENTING_BOOK
+## **Test Case ID:**  COMMT_BOOK
 
 **Test Priority:** Moderate
 
@@ -127,7 +127,7 @@
 
 **Execution date:**
 
-**Related Requirements:** 
+**Related Requirements:** 1.1.1. , 1.1.4. , 1.1.5. , 1.1.6. , 1.2.1.2.2.
 
 **Preconditions:** User is logged in to the Telegram account, and starts a conversation with the chatbot.
 
