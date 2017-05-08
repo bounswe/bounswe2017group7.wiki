@@ -390,7 +390,7 @@
 
 **Test Purpose:** Tests if the admin successfully edit a template.
 
-**Designed by: Ebru Zorlu
+**Designed by:** Ebru Zorlu
 
 **Design date:** 08.05.2017
 
@@ -415,7 +415,6 @@
     <td>1</td>
     <td>Reaching a existing template.</td>
     <td> Admin clicks the edit(pen) button next to the existing template.</td>
-    
     <td>A panel page is opened for modifying the template. </td>
     <td></td>
   
