@@ -216,3 +216,49 @@
   </tr>
 </table>
 
+## **Test Case ID:** SING_UP_TO_WEBSITE
+
+**Test Priority:** High
+
+**Test Scenario:** Non-registered admin wants to sign up to the system.
+
+**Test Purpose:** To test if a non-registered admin is able to sign up the system without having trouble. 
+
+**Designed by:** 
+
+**Design date:** 
+
+**Executed by:**
+
+**Execution date:**
+
+**Related Requirements:** 
+
+**Preconditions:** Admin should have an invitation code.
+
+<table>
+  <tr>
+    <th>Steps</th>
+    <th>Test Steps</th>
+    <th>Test Data</th>
+    <th>Expected Data</th>
+    <th>Actual Output</th>
+
+  </tr>
+  <tr>
+    <td>1</td>
+    <td>Reaching an invitation code.</td>
+    <td>Admin types the invitation code to the appropriate place.</td>
+    <td>The code should allow the non-registered admin to register the system.</td>
+    <td></td>
+  
+  </tr>
+
+  <tr>
+    <td>2</td>
+    <td>Entering the necessary data and registering the system.</td>
+    <td>Admin types a valid e-mail, a valid username, a valid password and retypes it.</td>
+    <td>If all data is valid, s/he registers the webpage.</td>
+    <td></td>
+  </tr>
+</table>
