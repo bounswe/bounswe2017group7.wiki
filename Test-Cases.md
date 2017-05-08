@@ -216,8 +216,7 @@
 
     Comments: This book is my favourite among the triple books of Lord of the Rings. Very deep story and everything is 
     getting complicated in this one. I've read whole book in a time of breathing."
-
-</td>
+    </td>
     <td></td>
   </tr>
 
