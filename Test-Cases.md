@@ -381,3 +381,61 @@
     <td></td>
   </tr>
 </table>
+
+## **Test Case ID:** EDIT_TEMPLATE
+
+**Test Priority:** Moderate
+
+**Test Scenario:** Admin can update an existing template.
+
+**Test Purpose:** Tests if the admin successfully edit a template.
+
+**Designed by: Ebru Zorlu
+
+**Design date:** 08.05.2017
+
+**Executed by:**
+
+**Execution date:**
+
+**Related Requirements:** 1.1.3.2., 1.1.4., 1.2.2.3.1.3.1, 1.2.2.3.1.3.1.1., 1.2.2.3.1.3.1.2.,
+
+**Preconditions:** Having an existing template and to be logged-in to the system.
+
+<table>
+  <tr>
+    <th>Steps</th>
+    <th>Test Steps</th>
+    <th>Test Data</th>
+    <th>Expected Data</th>
+    <th>Actual Output</th>
+
+  </tr>
+  <tr>
+    <td>1</td>
+    <td>Reaching a existing template.</td>
+    <td> Admin clicks the edit(pen) button next to the existing template.</td>
+    
+    <td>A panel page is opened for modifying the template. </td>
+    <td></td>
+  
+  </tr>
+
+  <tr>
+    <td>2</td>
+    <td>Typing and updating the template.</td>
+    <td>S/he changes the template by typing a new one and adding new variables and actions.</td>
+    <td>Editing template is finished. </td>
+    <td></td>
+  </tr>
+
+  <tr>
+    <td>3</td>
+    <td>After finishing typing admin should save her/his work.</td>
+    <td>S/he clicks save.</td>
+    <td>The template is editted succesfully.</td>
+    <td></td>
+  </tr>
+  
+  
+</table>
