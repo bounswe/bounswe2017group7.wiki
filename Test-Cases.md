@@ -216,7 +216,7 @@
   </tr>
 </table>
 
-## **Test Case ID:** SING_UP_TO_WEBSITE
+## **Test Case ID:** SIGN_UP_TO_WEBSITE
 
 **Test Priority:** High
 
