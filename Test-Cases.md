@@ -54,3 +54,50 @@
   
   
 </table>
+## **Test Case ID:** LOGIN_TO_WEBSITE
+
+**Test Priority:** High
+
+**Test Scenario:** Admin wants to login to the system.
+
+**Test Purpose:** To test if the admin is able to enter the system without having trouble. 
+
+**Designed by:** 
+
+**Design date:** 
+
+**Executed by:**
+
+**Execution date:**
+
+**Related Requirements:** 
+
+**Preconditions:** Admin should be signed up to the system.
+
+<table>
+  <tr>
+    <th>Steps</th>
+    <th>Test Steps</th>
+    <th>Test Data</th>
+    <th>Expected Data</th>
+    <th>Actual Output</th>
+
+  </tr>
+  <tr>
+    <td>1</td>
+    <td>Reaching the login page</td>
+    <td>Admin clicks the login button</td>
+    <td>Login page is opened</td>
+    <td></td>
+  
+  </tr>
+
+  <tr>
+    <td>2</td>
+    <td>Entering the necessary data and the system</td>
+    <td>Admin types what s/he needs to enter the system</td>
+    <td>If s/he is authorized, s/he enters the webpage</td>
+    <td></td>
+  </tr>
+</table>
+
