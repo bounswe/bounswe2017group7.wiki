@@ -54,7 +54,7 @@
 </table>  
   
 
-## **Test Case ID:**  RATE_BOOK
+## **Test Case ID:**  RATING_BOOK
 
 **Test Priority:** Moderate
 
@@ -102,9 +102,66 @@
 
   <tr>
     <td>3</td>
-    <td>Rating.</td>
+    <td>Rating and Storing.</td>
     <td>"I rate it 4 points."</td>
     <td>"Your rating has been saved. Thank you for your feedback."</td>
+    <td></td>
+  </tr>
+  
+  
+</table>  
+  
+## **Test Case ID:**  COMMENTING_BOOK
+
+**Test Priority:** Moderate
+
+**Test Scenario:** User wants to leave a comment about a book.
+
+**Test Purpose:** To test if the bot can save the comment that is posted by the user.
+
+**Designed by:** 
+
+**Design date:** 
+
+**Executed by:**
+
+**Execution date:**
+
+**Related Requirements:** 
+
+**Preconditions:** User is logged in to the Telegram account, and starts a conversation with the chatbot.
+
+<table>
+  <tr>
+    <th>Steps</th>
+    <th>Test Steps</th>
+    <th>Test Data</th>
+    <th>Expected Data</th>
+    <th>Actual Output</th>
+
+  </tr>
+  <tr>
+    <td>1</td>
+    <td>Specifying the action.</td>
+    <td>"I want to leave a comment about a book."</td>
+    <td>"OK. Which book would you like to leave a comment about?"</td>
+    <td></td>
+  
+  </tr>
+
+  <tr>
+    <td>2</td>
+    <td>Specifying the book.</td>
+    <td>"The book is called, "The Restaurant at the End of the Universe" by Douglas Adams."</td>
+    <td>"OK. You can write your comment now."</td>
+    <td></td>
+  </tr>
+
+  <tr>
+    <td>3</td>
+    <td>Commenting and Storing.</td>
+    <td>User writes the comment about the book.</td>
+    <td>"Your comment has been saved. Thank you for your feedback."</td>
     <td></td>
   </tr>
   
