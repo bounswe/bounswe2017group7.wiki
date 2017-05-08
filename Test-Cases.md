@@ -6,9 +6,9 @@
 
 **Test Purpose:** To test if the bot returns the book that is asked by the user.
 
-**Designed by:** 
+**Designed by:** Ahmet Cihat Toplutaş
 
-**Design date:** 
+**Design date:** 08.05.2017
 
 **Executed by:**
 
@@ -62,9 +62,9 @@
 
 **Test Purpose:** To test if the bot can save the rating that is posted by the user.
 
-**Designed by:** 
+**Designed by:** Ahmet Cihat Toplutaş
 
-**Design date:** 
+**Design date:** 08.05.2017
 
 **Executed by:**
 
@@ -119,9 +119,9 @@
 
 **Test Purpose:** To test if the bot can save the comment that is posted by the user.
 
-**Designed by:** 
+**Designed by:** Ahmet Cihat Toplutaş
 
-**Design date:** 
+**Design date:** 08.05.2017
 
 **Executed by:**
 
