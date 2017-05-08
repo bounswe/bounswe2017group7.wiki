@@ -478,8 +478,16 @@
   <tr>
     <td>2</td>
     <td>Filling the node adding page.</td>
-    <td>Admin writes the name of the node, creates templates, actions and replies of this node. After filling clicks on save button.</td>
-    <td>Node is added to the conversation graph.</td>
+    <td>Admin writes the name of the node, creates templates, actions and replies of this node.</td>
+    <td>If modified fields are valid they set as specified.</td>
+    <td></td>
+  </tr>
+
+<tr>
+    <td>3</td>
+    <td>Saving the node adding page.</td>
+    <td>Admin clicks on save button.</td>
+    <td>The node is successfully added to conversation graph.</td>
     <td></td>
   </tr>
 </table>  
@@ -528,6 +536,13 @@
     <td>2</td>
     <td>Filling the node editing page.</td>
     <td>Admin modifies some or all the followings; the name of the node, templates, actions and replies of this node. After filling clicks on save button.</td>
+    <td>If modified fields are valid they set as specified.</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>3</td>
+    <td>Saving the node editing page.</td>
+    <td>Admin clicks on save button.</td>
     <td>The node is edited.</td>
     <td></td>
   </tr>
