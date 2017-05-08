@@ -262,3 +262,59 @@
     <td></td>
   </tr>
 </table>
+## **Test Case ID:** NEW_TEMPLATE
+
+**Test Priority:** High
+
+**Test Scenario:** Admin can create a new template.
+
+**Test Purpose:** Tests if the admin successfully create a new template.
+
+**Designed by: Ebru Zorlu
+
+**Design date:** 
+
+**Executed by:**
+
+**Execution date:**
+
+**Related Requirements:** 
+
+**Preconditions:** Admin is logged in to the admin panel.
+
+<table>
+  <tr>
+    <th>Steps</th>
+    <th>Test Steps</th>
+    <th>Test Data</th>
+    <th>Expected Data</th>
+    <th>Actual Output</th>
+
+  </tr>
+  <tr>
+    <td>1</td>
+    <td>Creating new template.</td>
+    <td>Admin clicks add new template. </td>
+    <td>In admin panel a template box is opened. </td>
+    <td></td>
+  
+  </tr>
+
+  <tr>
+    <td>2</td>
+    <td>Typing variables and actions.</td>
+    <td>S/he types the template giving proper variables and actions.</td>
+    <td>New template is created.</td>
+    <td></td>
+  </tr>
+
+  <tr>
+    <td>3</td>
+    <td>After finishing typing template, admin should save it.</td>
+    <td>S/he clicks save.</td>
+    <td>New template added succesfully. </td>
+    <td></td>
+  </tr>
+  
+  
+</table>
