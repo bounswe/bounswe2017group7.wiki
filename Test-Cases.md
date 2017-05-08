@@ -20,11 +20,11 @@
 
 <table>
   <tr>
-    <th width="80">Steps</th>
-    <th width="130">Test Steps</th>
-    <th width="70">Test Data</th>
-    <th width="70">Expected Data</th>
-    <th width="70">Actual Output</th>
+    <th>Steps</th>
+    <th>Test Steps</th>
+    <th>Test Data</th>
+    <th>Expected Data</th>
+    <th>Actual Output</th>
 
   </tr>
   <tr>
