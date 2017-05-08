@@ -185,7 +185,7 @@
 
 **Execution date:**
 
-**Related Requirements:** 
+**Related Requirements:**  1.2.2.1, 1.2.2.1.1
 
 **Preconditions:** Admin should be signed up to the system.
 
@@ -232,7 +232,7 @@
 
 **Execution date:**
 
-**Related Requirements:** 
+**Related Requirements:** 1.2.2.1.2
 
 **Preconditions:** Admin should have an invitation code.
 
@@ -335,7 +335,7 @@
 
 **Execution date:**
 
-**Related Requirements:** 
+**Related Requirements:** 1.2.2.2, 1.2.2.2.1, 1.2.2.2.2, 1.2.2.2.3
 
 **Preconditions:** Having a valid admin account.
 
