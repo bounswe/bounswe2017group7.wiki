@@ -548,6 +548,55 @@
   </tr>
 </table>  
 
+## **Test Case ID:** DELETE_NODE
+
+**Test Priority:** Moderate
+
+**Test Scenario:** Admin wants to delete a node from conversation graph.
+
+**Test Purpose:** To test if the admins can delete nodes from the conversation graph.
+
+**Designed by:** Ali Goksu Ozkan 
+
+**Design date:** 08.05.2017
+
+**Executed by:**
+
+**Execution date:**
+
+**Related Requirements:** 1.2.2.3.1.2.
+
+**Preconditions:** Having a valid admin account and logging into the website with that account, viewing the conversation graph.
+
+<table>
+  <tr>
+    <th>Steps</th>
+    <th>Test Steps</th>
+    <th>Test Data</th>
+    <th>Expected Data</th>
+    <th>Actual Output</th>
+
+  </tr>
+  <tr>
+    <td>1</td>
+    <td>Deleting a node</td>
+    <td>Admin clicks on delete the node which is wanted to be deleted.</td>
+    <td>A dialog opens and asks admin "Do you want to delete this node?".</td>
+    <td></td>
+  
+  </tr>
+
+  <tr>
+    <td>2</td>
+    <td>Completing the deletion</td>
+    <td>Admin clicks yes on confirmation dialog.</td>
+    <td>The node is successfully deleted from the conversation graph.</td>
+    <td></td>
+  </tr>
+
+</table>  
+
+
 ## **Test Case ID:** DELETE_TEMPLATE
 
 **Test Priority:** Moderate
