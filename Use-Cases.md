@@ -106,7 +106,7 @@
 
 **Postconditions:** An existing node has been edited. 
  
-### 8. Delete Node    
+### 9. Delete Node    
 **Actor(s):** Admin  
 **Goal:** Deleting a node from the conversation graph.   
 **Preconditions:**  Having logged in to the system and viewing the conversation graph.  
@@ -117,7 +117,7 @@
 
 **Postconditions:** A node has been deleted from the conversation graph.  
 
-### 9. Search Node    
+### 10. Search Node    
 **Actor(s):** Admin  
 **Goal:** Searching a node from the conversation graph.   
 **Preconditions:**  Having logged in to the system and viewing the conversation graph.  
