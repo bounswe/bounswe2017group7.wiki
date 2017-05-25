@@ -31,7 +31,7 @@
     <td>1</td>
     <td>Searching a book</td>
     <td>"Can you find me an action book?"</td>
-    <td>"I have found 1723 action books. Do you want to add any more spesifications or do you want to see the results?"</td>
+    <td>"I have found 1723 action books. Do you want to add any more specifications or do you want to see the results?"</td>
     <td></td>
   
   </tr>
@@ -40,7 +40,7 @@
     <td>2</td>
     <td>Reducing the search results.</td>
     <td>"Yes. Show me the one's that are written by Michael Crichton."</td>
-    <td>"I have found 17 action books that are written by Michael Crichton. Do you want to add any more spesifications or do you want to see the results?"</td>
+    <td>"I have found 17 action books that are written by Michael Crichton. Do you want to add any more specifications or do you want to see the results?"</td>
     <td></td>
   </tr>
 
