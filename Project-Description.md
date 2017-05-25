@@ -1,5 +1,5 @@
 # Book-o-Bot 
-####Spring 2017
+#### Spring 2017
 ***
 This project aims to create a platform for book lovers where they interact with the platform in
 form of the natural language. That is, with the chatbot. This makes the interaction much more
@@ -52,7 +52,7 @@ can use Google Book API.
 As expected, open source software with appropriate use permissions may be used, so long as it
 is properly attributed and documented.
 ***
-##References
+## References
 1. Linked data - connect distributed data across the web, 2016. http://linkeddata.org/.
 2. Web annotation data model. https://www.w3.org/TR/annotation-model/, 2016. Accessed:
 2016-04-14.
