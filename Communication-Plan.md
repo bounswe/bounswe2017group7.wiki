@@ -58,6 +58,6 @@
 
 
 ***
-Customers : the instructor of the course, Suzan Üsküdarlı and our assistant, Arda Çelebi<br>
-Team members : Ahmet Cihat Toplutaş, Akın Arpacıoğlu, Ali Göksu Özkan, Çağdaş Tombul,  Ebru Zorlu,
+**Customers:** the instructor of the course, Suzan Üsküdarlı and our assistant, Arda Çelebi<br>
+**Team members:** Ahmet Cihat Toplutaş, Akın Arpacıoğlu, Ali Göksu Özkan, Çağdaş Tombul,  Ebru Zorlu,
 Fatih Mehmet Kiriş, Irmak Kavasoğlu, Melih Mutlu, Seçkin Tayfun, Salih Sevgican
