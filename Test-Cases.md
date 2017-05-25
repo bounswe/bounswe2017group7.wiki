@@ -256,14 +256,14 @@
     <td>1</td>
     <td>Searching a book</td>
     <td>"Can you find me an action book?"</td>
-    <td>"I have found 1723 action books. Do you want to add any more spesifications or do you want to see the results?"</td>
+    <td>"I have found 1723 action books. Do you want to add any more specifications or do you want to see the results?"</td>
   
   </tr>
 
   <tr>
     <td>2</td>
     <td>Try to narrow down the results.</td>
-    <td>"I want to add more spesifications"</td>
+    <td>"I want to add more specifications"</td>
     <td>"Sure. What is your criterias ?"</td>
     <td></td>
   </tr>
@@ -271,9 +271,9 @@
 
   <tr>
     <td>3</td>
-    <td>Declare the spesifications</td>
+    <td>Declare the specifications</td>
     <td>"Show the ones that published after 2013, cheaper than 20 dollars and english books"</td>
-    <td>"I have found 23 action books. Do you want to add any more spesifications or do you want to see the results?"</td>
+    <td>"I have found 23 action books. Do you want to add any more specifications or do you want to see the results?"</td>
     <td></td>
   </tr>
 
@@ -770,7 +770,7 @@
 
 **Test Scenario:** Admin wants to search a node from conversation graph.
 
-**Test Purpose:** To test if the admins can search spesific nodes from the conversation graph.
+**Test Purpose:** To test if the admins can search specific nodes from the conversation graph.
 
 **Designed by:** Salih Sevgican 
 
@@ -796,8 +796,8 @@
   <tr>
     <td>1</td>
     <td>Searching a node</td>
-    <td>Admin writes the spesifications of a node in to the search area</td>
-    <td>A list of nodes which meet the spesifications appears .</td>
+    <td>Admin writes the specifications of a node in to the search area</td>
+    <td>A list of nodes which meet the specifications appears .</td>
     <td></td>
   
   </tr>
