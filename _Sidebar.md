@@ -21,7 +21,7 @@
 ## Research
 * [API Research Assignment](https://github.com/bounswe/bounswe2017group7/wiki/A-Research-on-Yoda-Speak-API)  
 
-## Meeting Notes
+## Meeting Notes for 352
 * [Meeting 1 (09.02.2017)](https://github.com/bounswe/bounswe2017group7/wiki/Meeting-Note:-09-Feb-2017)  
 * [Meeting 2 (17.02.2017)](https://github.com/bounswe/bounswe2017group7/wiki/Meeting-Note:-17-Feb-2017)  
 * [Meeting with T.A.(Customer of our project) (20.02.2017)](https://github.com/bounswe/bounswe2017group7/wiki/Notes-of-the-meeting-with-T.A.(Customer-of-our-project)-(20.02.2017))  
@@ -34,6 +34,9 @@
 * [Meeting 8 (14.04.2017)](https://github.com/bounswe/bounswe2017group7/wiki/Meeting-Note:-14-Apr-2017)  
 * [Meeting 9 (21.04.2017)](https://github.com/bounswe/bounswe2017group7/wiki/Meeting-Note:-21-Apr-2017)  
 * [Meeting 10 (5.05.2017)](https://github.com/bounswe/bounswe2017group7/wiki/Meeting-Note:-5-May-2017)  
+
+## Meeting Notes for 451
+* [Meeting 1 (26.09.2017)](https://github.com/bounswe/bounswe2017group7/wiki/Meeting-Note:-26-September-2017)
 
 ## Group Members
 * [Ahmet Cihat Toplutaş](https://github.com/bounswe/bounswe2017group7/wiki/Ahmet-Cihat-Topluta%C5%9F)
