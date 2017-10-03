@@ -2,18 +2,18 @@
 &emsp;1.1. System Requirements  
 &emsp;&emsp;1.1.1. It shall use Telegram Chatbot API to communicate with *users* via Telegram.  
 &emsp;&emsp;1.1.2. It shall use Google Books API and/or Goodreads API to gather information about books.  
-&emsp;&emsp;1.1.3. It shall have a user profile structure.  
+&emsp;&emsp;1.1.3. It shall have different types of users.  
 &emsp;&emsp;&emsp;1.1.3.1. There shall be a generic *user* type, which is the type that allows users to chat with the *bot* through Telegram.  
 &emsp;&emsp;&emsp;1.1.3.2. There shall be an *admin* type, which is the type that allows admins to manage the *conversation graphs*, edit *templates* and *nodes* and modify everything in the system.    
 &emsp;&emsp;&emsp;1.1.3.3. There shall be a *moderator* type, which is the type that allows mods to see and flag comments, see and block users.    
-&emsp;&emsp;1.1.4. It shall be able to understand the requests from the natural language. This will be done by using *templates*.     
-&emsp;&emsp;1.1.5. It shall hold a *database* for feedbacks and user information.    
+&emsp;&emsp;1.1.4. It shall be able to understand the requests from the natural language. This will be done by using an *nlp tool*.     
+&emsp;&emsp;1.1.5. It shall hold a *database* for feedbacks, user information and conversation graph data.    
 &emsp;&emsp;1.1.6. It shall have a *conversation graph* to have a general track of the conversation.    
 &emsp;1.2. User Requirements  
 &emsp;&emsp;1.2.1 There will be Telegram users, referred as '**users**'.    
 &emsp;&emsp;&emsp;1.2.1.1. User shall be able to get information about books.  
 &emsp;&emsp;&emsp;&emsp;1.2.1.1.1. User shall be able to find books.  
-&emsp;&emsp;&emsp;&emsp;&emsp;1.2.1.1.1.1. User shall be able to **filter** books by a given spesification.  
+&emsp;&emsp;&emsp;&emsp;&emsp;1.2.1.1.1.1. User shall be able to **filter** books by a given specification.  
 &emsp;&emsp;&emsp;&emsp;&emsp;&emsp;1.2.1.1.1.1.1. User should be able to search books by given *name*.  
 &emsp;&emsp;&emsp;&emsp;&emsp;&emsp;1.2.1.1.1.1.2. User should be able to search books by specified *genre*.  
 &emsp;&emsp;&emsp;&emsp;&emsp;&emsp;1.2.1.1.1.1.3. User should be able to search books by written *language* of the book.  
@@ -31,14 +31,9 @@
 &emsp;&emsp;&emsp;&emsp;&emsp;1.2.1.1.2.1. User shall be able to see the **comments** on a book.   
 &emsp;&emsp;&emsp;&emsp;&emsp;1.2.1.1.2.2. User shall be able to see the **ratings** on a book.    
 &emsp;&emsp;&emsp;1.2.1.2. User shall be able to give information about books.  
-&emsp;&emsp;&emsp;&emsp;1.2.1.2.1. User shall be able to **rate** a book by;  
-&emsp;&emsp;&emsp;&emsp;&emsp;1.2.1.2.1.1. Overall experience  
-&emsp;&emsp;&emsp;&emsp;&emsp;1.2.1.2.1.2. Translation quality  
-&emsp;&emsp;&emsp;&emsp;&emsp;1.2.1.2.1.3. Price    
+&emsp;&emsp;&emsp;&emsp;1.2.1.2.1. User shall be able to **rate** a book.  
 &emsp;&emsp;&emsp;&emsp;1.2.1.2.2. User shall be able to **comment** on a book.  
-&emsp;&emsp;&emsp;1.2.1.3 User shall be able to get user recommendation.  
-&emsp;&emsp;&emsp;&emsp;1.2.1.3.1 User can get user recommendations by their book ratings.  
-&emsp;&emsp;&emsp;&emsp;1.2.1.3.2 User can see recommended users' book ratings and comments.  
+&emsp;&emsp;&emsp;1.2.1.3 User shall be able to get book recommendations.    
 &emsp;&emsp;1.2.2. There will be admin users, referred as '**admins**'.    
 &emsp;&emsp;&emsp;1.2.2.1. Admins should be able to **login** to the system.   
 &emsp;&emsp;&emsp;&emsp;1.2.2.1.1. If the admin already has an account, s/he shall fill the username and password section to login.  
@@ -52,9 +47,9 @@
 &emsp;&emsp;&emsp;&emsp;&emsp;1.2.2.3.1.1. Admins shall be able to *add* new nodes.  
 &emsp;&emsp;&emsp;&emsp;&emsp;1.2.2.3.1.2. Admins shall be able to *remove* nodes.  
 &emsp;&emsp;&emsp;&emsp;&emsp;1.2.2.3.1.3. Admins shall be able to *edit* nodes.
-&emsp;&emsp;&emsp;&emsp;&emsp;1.2.2.3.1.4. Admins shall be able to *search* for spesific nodes.        
-&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;1.2.2.3.1.3.1. Admins shall be able to manage **templates** of a node.  
-&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;1.2.2.3.1.3.1.1. Admins shall be able to *add* new templates to a node.  
+&emsp;&emsp;&emsp;&emsp;&emsp;1.2.2.3.1.4. Admins shall be able to *search* for specific nodes.        
+&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;1.2.2.3.1.3.1. Admins shall be able to train the nlp for a specific node.  
+&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;1.2.2.3.1.3.1.1. Admins shall be able to *add* new templates for a node.  
 &emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;1.2.2.3.1.3.1.2. Admins shall be able to *remove* templates from a node.  
 &emsp;&emsp;&emsp;&emsp;&emsp;&emsp;1.2.2.3.1.3.2. Admins shall be able to manage the **reply** of a node.  
 &emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;1.2.2.3.1.3.2.1 Admins shall be able to edit the *reply sentence*.  
@@ -104,6 +99,10 @@
 &emsp;&emsp;2.6.1. Bot shall work on any mobile device that has the Telegram app.  
 &emsp;&emsp;2.6.2. Bot shall work on any device that can connect to Telegram web app via any browser.  
 &emsp;&emsp;2.6.3. Admin panel shall work on any device that has a browser.     
+&emsp;2.7. **User Satisfaction**  
+&emsp;&emsp;2.6.1. Bot shall keep track of its book recommendations.  
+&emsp;&emsp;2.6.2. Bot shall check the previous book recommendations for any ratings from the user.  
+&emsp;&emsp;2.6.3. Bot shall get the satisfaction ratio using the ratings for previously recommended books.     
 
 ***
 
