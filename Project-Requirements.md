@@ -100,9 +100,9 @@
 &emsp;&emsp;2.6.2. Bot shall work on any device that can connect to Telegram web app via any browser.  
 &emsp;&emsp;2.6.3. Admin panel shall work on any device that has a browser.     
 &emsp;2.7. **User Satisfaction**  
-&emsp;&emsp;2.6.1. Bot shall keep track of its book recommendations.  
-&emsp;&emsp;2.6.2. Bot shall check the previous book recommendations for any ratings from the user.  
-&emsp;&emsp;2.6.3. Bot shall get the satisfaction ratio using the ratings for previously recommended books.     
+&emsp;&emsp;2.7.1. Bot shall keep track of its book recommendations.  
+&emsp;&emsp;2.7.2. Bot shall check the previous book recommendations for any ratings from the user.  
+&emsp;&emsp;2.7.3. Bot shall get the satisfaction ratio using the ratings for previously recommended books.     
 
 ***
 
