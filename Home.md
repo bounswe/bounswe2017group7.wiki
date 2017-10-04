@@ -14,7 +14,7 @@ We are 10 computer engineering students. Meet the team!
 * [Salih Sevgican](https://github.com/bounswe/bounswe2017group7/wiki/Salih-Sevgican) 
 
 ## Old Members
-* Ahmet Cihat Toplutaş
-* Çağdaş Tombul
-* Ebru Zorlu
-* Fatih Mehmet Kiriş
+* [Ahmet Cihat Toplutaş](https://github.com/bounswe/bounswe2017group7/wiki/Ahmet-Cihat-Topluta%C5%9F)
+* [Çağdaş Tombul](https://github.com/bounswe/bounswe2017group7/wiki/%C3%87a%C4%9Fda%C5%9F-Tombul)
+* [Ebru Zorlu](https://github.com/bounswe/bounswe2017group7/wiki/Ebru-Zorlu)
+* [Fatih Mehmet Kiriş](https://github.com/bounswe/bounswe2017group7/wiki/Fatih-Mehmet-Kiri%C5%9F)
