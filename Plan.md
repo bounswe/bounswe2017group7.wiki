@@ -2,10 +2,10 @@ Here you can find our newest implementation plan.
 
 
 Html
-[Plan](https://drive.google.com/open?id=0B0eWR-ukoSWVSks4R0l2UTA5Y1k)
+[Plan](http://htmlpreview.github.io/?https://github.com/sevgicansalih/toShowHTML/blob/master/Updated%20Implementation%20Plan2.htm)
 
 Xml
-[Plan](https://drive.google.com/open?id=0B0eWR-ukoSWVQVp1Qm5QaDMzdms)
+[Plan](https://drive.google.com/open?id=0B0eWR-ukoSWVOTlLMWEwY1dKT3c)
 
 [Gantt Chart for First Semester(CmpE352)](https://drive.google.com/open?id=0B0eWR-ukoSWVUFozdkZfQ1hBcVE)  
 
