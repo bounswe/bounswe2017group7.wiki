@@ -1,6 +1,6 @@
 # Meeting Note: 05 October 2017
 
-**Attendees:** Akin Arpacioglu, Irmak Kavasoğlu, Melih Mutlu, Salih Sevgican, Seckin Cahliyan, Sevda Copur, Taha Kucukkitirci. 
+**Attendees:** Akin Arpacioglu, Irmak Kavasoğlu, Ismet Koralay, Melih Mutlu, Salih Sevgican, Seckin Cahliyan, Sevda Copur, Taha Kucukkitirci. 
   
 **Place:** Eta student lounge.
 ***
