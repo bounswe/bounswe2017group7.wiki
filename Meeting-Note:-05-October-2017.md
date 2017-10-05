@@ -34,3 +34,4 @@
 * NlpService will belong to Taha.
 * Akin and Ismet will do Amazon.
 * Web page will belong to Salih, Seckin, Berke.
+* We forgot to add buttons for Telegram API. Add it to requirements. (Irmak)
