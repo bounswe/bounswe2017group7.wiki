@@ -7,6 +7,9 @@
 &emsp;&emsp;&emsp;1.1.3.2. There shall be an *admin* type, which is the type that allows admins to manage the *conversation graphs*, edit *templates* and *nodes* and modify everything in the system.    
 &emsp;&emsp;&emsp;1.1.3.3. There shall be a *moderator* type, which is the type that allows mods to see and flag comments, see and block users.    
 &emsp;&emsp;1.1.4. It shall be able to understand the requests from the natural language. This will be done by using an *nlp tool*.     
+&emsp;&emsp;&emsp;1.1.4.1 It should provide the user with button options to choose from.
+&emsp;&emsp;&emsp;1.1.4.2 It should provide the user with photos of books.
+&emsp;&emsp;&emsp;1.1.4.3 It should provide the user with hyper links of the books.  
 &emsp;&emsp;1.1.5. It shall hold a *database* for feedbacks, user information and conversation graph data.    
 &emsp;&emsp;1.1.6. It shall have a *conversation graph* to have a general track of the conversation.    
 &emsp;1.2. User Requirements  
