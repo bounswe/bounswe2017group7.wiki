@@ -37,6 +37,7 @@
 
 ## Meeting Notes for 451
 * [Meeting 1 (26.09.2017)](https://github.com/bounswe/bounswe2017group7/wiki/Meeting-Note:-26-September-2017)
+* [Meeting 2 (05.10.2017)](https://github.com/bounswe/bounswe2017group7/wiki/Meeting-Note:-05-October-2017)
 
 ## Group Members
 
