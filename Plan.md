@@ -1,14 +1,16 @@
-Here you can find our initial plan draft. It should be improved.
+Here you can find our newest implementation plan. 
 
 
-Project Libre
-[Plan](https://drive.google.com/open?id=0BwBC9_NlVjAYcEZud1BwREJ3eWM)
+Html
+[Plan](https://drive.google.com/open?id=0B0eWR-ukoSWVSks4R0l2UTA5Y1k)
 
+Xml
+[Plan](https://drive.google.com/open?id=0B0eWR-ukoSWVQVp1Qm5QaDMzdms)
 
-PDF
-[Plan](https://drive.google.com/open?id=0BwBC9_NlVjAYbXBMZFZSQ05jMkU)
+[Gantt Chart for First Semester(CmpE352)](https://drive.google.com/open?id=0B0eWR-ukoSWVUFozdkZfQ1hBcVE)  
 
-[Gantt Chart](https://drive.google.com/file/d/0B0-Hx8Mgu2CIOUhvLVJtWm5wNm8/view?usp=sharing)  
+[Gantt Chart for Second Semester(CmpE451)](https://drive.google.com/open?id=0B0eWR-ukoSWVWmNIYnEyejk3aUk)  
+
 
 Milestones  
 * 1: Requirements are approved by the customer.
