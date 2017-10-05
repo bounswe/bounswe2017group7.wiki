@@ -14,6 +14,7 @@ Milestones
 * 1: Requirements are approved by the customer.
 * 2: Sequence, class , use case diagrams are completed.
 * 3: Implementation is planned, divided into tasks and assigned to people.
-* 4: Website is completed, Telegram part is ready for use.
-* 5: Tests are finished.
-* 6: Project presentations is ready and project can be delivered.
+* 4: Book bot works fine for getting information purposes. (End of October)
+* 5: Book bot works fine for giving information purposes. (End of November)
+* 6: Book bot is able to recommend books. (Project is finished)
+* 7: Project presentations is ready and project can be delivered.
