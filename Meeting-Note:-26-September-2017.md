@@ -1,6 +1,6 @@
 # Meeting Note: 26 September 2017
 
-**Attendees:** Akin Arpacioglu, Berke Can Gurer, Irmak Kavasoğlu, Melih Mutlu, Salih Sevgican, Seckin Cahliyan, Sevda Copur, Taha Kucukkitirci. 
+**Attendees:** Akin Arpacioglu, Berke Can Gurer, Irmak Kavasoğlu, Melih Mutlu, Salih Sevgican, Seckin Cahliyan, Sevda Copur, Taha Küçükkatırcı. 
   
 **Place:** Eta student lounge.
 ***
