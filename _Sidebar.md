@@ -49,3 +49,4 @@
 * [Salih Sevgican](https://github.com/bounswe/bounswe2017group7/wiki/Salih-Sevgican) 
 * [Taha Küçükkatırcı](https://github.com/bounswe/bounswe2017group7/wiki/Taha-K%C3%BC%C3%A7%C3%BCkkat%C4%B1rc%C4%B1)
 * [İsmet Koralay](https://github.com/bounswe/bounswe2017group7/wiki/%C4%B0smet-Koralay) 
+* [Sevda Çopur](https://github.com/bounswe/bounswe2017group7/wiki/Sevda-%C3%87opur)
