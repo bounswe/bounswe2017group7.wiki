@@ -11,6 +11,9 @@
 * [Sequence Diagrams](https://github.com/bounswe/bounswe2017group7/wiki/Sequence-Diagrams)
 * [Implementation Plan](https://github.com/bounswe/bounswe2017group7/wiki/Plan)
 
+## Project Reports
+[Project Report 1 (Milestone 1)](https://github.com/bounswe/bounswe2017group7/blob/master/Project%20Report/book-bot-project-report.pdf)
+
 ## Mockups
 * [Admin Mockup](https://github.com/bounswe/bounswe2017group7/wiki/Mockups)
 * [User Mockup](https://github.com/bounswe/bounswe2017group7/wiki/User-Mockup)
