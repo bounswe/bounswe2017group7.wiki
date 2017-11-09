@@ -17,7 +17,7 @@ Class A2
 
 ***
 
-**Issue #** —      **Assignees** —            **Soft Deadlines**
+**Issue #** —      **Assignees** —            **Soft Deadlines**  
 1-		Taha			16.11.2017  
 2-		Salih			16.11.2017  
 3-		Taha			20.11.2017  
