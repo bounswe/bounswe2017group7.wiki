@@ -1,10 +1,11 @@
-Attendees
-Taha, Melih, Salih, Ali, Akin, Ismet, Seckin
+**Attendees:** 
+Taha, Melih, Salih, Ali, Akin, Ismet, Seckin.
 
-Place
+**Place:**
 Class A2
+***
 
-Issues/TO DO’s — Assignees  — Deadlines
+**Issues/TO DO’s**
 1- Training the wit.api with the database template-intent
 2-Giving info structure/Goodreads and Google Books — speed issue
 3- Learning How to generate answer with wit.api — Does it make the process easier?
@@ -12,6 +13,8 @@ Issues/TO DO’s — Assignees  — Deadlines
 5- Running the app on the AWS
 6- Training the wit api with the chatting data with the help of feedback
 7- Creating admin and moderator types for admin panel 
+
+***
 
 Issue # —      Assignees —            Soft Deadlines
 1-		Taha			16.11.2017
