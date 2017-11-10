@@ -41,7 +41,7 @@
 ## Meeting Notes for 451
 * [Meeting 1 (26.09.2017)](https://github.com/bounswe/bounswe2017group7/wiki/Meeting-Note:-26-September-2017)
 * [Meeting 2 (05.10.2017)](https://github.com/bounswe/bounswe2017group7/wiki/Meeting-Note:-05-October-2017)
-
+* [Meeting 3 (09.11.2017)](https://github.com/bounswe/bounswe2017group7/wiki/Meeting-Note-%E2%80%94-9-11-2017)
 ## Group Members
 
 * [Akın Arpacıoğlu](https://github.com/bounswe/bounswe2017group7/wiki/Ak%C4%B1n-Arpac%C4%B1o%C4%9Flu)
