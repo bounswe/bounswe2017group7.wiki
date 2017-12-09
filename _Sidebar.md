@@ -13,6 +13,7 @@
 
 ## Project Reports
 [Project Report 1 (Milestone 1)](https://github.com/bounswe/bounswe2017group7/blob/master/Project%20Report/book-bot-project-report.pdf)
+[Project Report 2 (Milestone 2)](https://github.com/bounswe/bounswe2017group7/blob/master/project_report_2/project_report_2.pdf)
 
 ## Mockups
 * [Admin Mockup](https://github.com/bounswe/bounswe2017group7/wiki/Mockups)
