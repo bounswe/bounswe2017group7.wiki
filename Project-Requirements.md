@@ -19,17 +19,10 @@
 &emsp;&emsp;&emsp;&emsp;&emsp;1.2.1.1.1.1. User shall be able to **filter** books by a given specification.  
 &emsp;&emsp;&emsp;&emsp;&emsp;&emsp;1.2.1.1.1.1.1. User should be able to search books by given *name*.  
 &emsp;&emsp;&emsp;&emsp;&emsp;&emsp;1.2.1.1.1.1.2. User should be able to search books by specified *genre*.  
-&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;1.2.1.1.1.1.3. User should be able to search books by written *language* of the book.  
-&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;1.2.1.1.1.1.4. User should be able to search books being *priced* lower, higher, or around a given price value.   
-&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;1.2.1.1.1.1.5. User should be able to search books by specified *author*.   
-&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;1.2.1.1.1.1.6. User should be able to search books by an exact *publish date* or around a given date.  
-&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;1.2.1.1.1.1.7. User should be able to search books by specified *publisher*.  
-&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;1.2.1.1.1.1.8. User should be able to search the current *newest* books.  
-&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;1.2.1.1.1.1.9. User should be able to search the current *bestseller* books.   
+&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;1.2.1.1.1.1.3. User should be able to search books by specified *author*.   
 &emsp;&emsp;&emsp;&emsp;&emsp;1.2.1.1.1.2. Found books shall be **sorted** by;  
 &emsp;&emsp;&emsp;&emsp;&emsp;&emsp;1.2.1.1.4.1. Popularity    
 &emsp;&emsp;&emsp;&emsp;&emsp;&emsp;1.2.1.1.4.2. Alphabetically  
-&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;1.2.1.1.4.3. Publish date  
 &emsp;&emsp;&emsp;&emsp;1.2.1.1.2. User shall be able to get feedback about a book.  
 &emsp;&emsp;&emsp;&emsp;&emsp;1.2.1.1.2.1. User shall be able to see the **comments** on a book.   
 &emsp;&emsp;&emsp;&emsp;&emsp;1.2.1.1.2.2. User shall be able to see the **ratings** on a book.    
@@ -40,10 +33,8 @@
 &emsp;&emsp;1.2.2. There will be admin users, referred as '**admins**'.    
 &emsp;&emsp;&emsp;1.2.2.1. Admins should be able to **login** to the system.   
 &emsp;&emsp;&emsp;&emsp;1.2.2.1.1. If the admin already has an account, s/he shall fill the username and password section to login.  
-&emsp;&emsp;&emsp;&emsp;1.2.2.1.2. If the admin is new, s/he shall enter the system by using a admin **invitation code**.  
 &emsp;&emsp;&emsp;1.2.2.2. Admins shall be able to check their **account settings**.  
 &emsp;&emsp;&emsp;&emsp;1.2.2.2.1. Admins shall be able to change their password.  
-&emsp;&emsp;&emsp;&emsp;1.2.2.2.2. Admins shall be able to change their profile photo.  
 &emsp;&emsp;&emsp;&emsp;1.2.2.2.3. Admins shall be able to change their name and surname.  
 &emsp;&emsp;&emsp;1.2.2.3. Admins shall be able to edit the **conversation graph**.      
 &emsp;&emsp;&emsp;&emsp;1.2.2.3.1. Admins shall be able to manage **nodes**.  
@@ -71,11 +62,9 @@
 &emsp;&emsp;1.2.3. There will be moderator users, referred as '**mods**'.  
 &emsp;&emsp;&emsp;1.2.3.1. Mods should be able to **login** to the system.   
 &emsp;&emsp;&emsp;&emsp;1.2.3.1.1. If the mod already has an account, s/he shall fill the username and password section to login.  
-&emsp;&emsp;&emsp;&emsp;1.2.3.1.2. If the mod is new, s/he shall enter the system by using a admin **invitation code**.  
 &emsp;&emsp;&emsp;1.2.3.2. Mods shall be able to check their **account settings**.  
 &emsp;&emsp;&emsp;&emsp;1.2.3.2.1. Mods shall be able to change their password.  
-&emsp;&emsp;&emsp;&emsp;1.2.3.2.2. Mods shall be able to change their profile photo.  
-&emsp;&emsp;&emsp;&emsp;1.2.3.2.3. Mods shall be able to change their name and surname.  
+&emsp;&emsp;&emsp;&emsp;1.2.3.2.2. Mods shall be able to change their name and surname.  
 &emsp;&emsp;&emsp;1.2.3.3. Mods shall be able to see/allow/block users or comments.  
 &emsp;&emsp;&emsp;&emsp;1.2.3.3.1. Mods shall be able to see all the comments made by Telegram Users.  
 &emsp;&emsp;&emsp;&emsp;1.2.3.3.2. Mods shall be able to flag comments.  
